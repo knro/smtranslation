@@ -47,6 +47,8 @@ const context = {
 	// Guide: Manual Pulse dialog (Guide card > arrow button)
 	"ekos.collapse_guide.manual_pulse":
 		"Title of the dialog that sends single guide pulses to the mount by hand.",
+	"ekos.dark_frame":
+		"Label of the Dark Frame switch row in the Focus, Align and Guide settings, also the title of its tooltip. The option subtracts a matching dark frame (or defect map) from each image; 'Dark Library' is the app's tool for creating them. Short: it sits left of a switch.",
 	"ekos.modal_goto_sync.heading":
 		"Title of the mount dialog that slews to or syncs on a target. \"Slew\" moves the mount to the target without plate solving (use the same word as ekos.collapse_align.action_slew); \"Sync\" tells the mount it is pointing at the target.",
 	"ekos.modal_goto_sync.sent_to":
