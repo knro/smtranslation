@@ -2522,6 +2522,8 @@ const ja = {
 			"Ekosプロファイルを確認してください。続行するにはEkosがオンラインである必要があります",
 		confirm_ekos_running_question:
 			"この機能にはEkosプロファイルが実行されている必要があります。デフォルトプロファイルを開始しますか？",
+		ekos_expert_only:
+			"このページはエキスパートモードでのみ表示されます。開くにはEkosをエキスパートに切り替えてください。",
 		action_in_progress: "アクション進行中",
 		action_completed: "アクションが正常に完了しました",
 		confirm: "応答を確認",

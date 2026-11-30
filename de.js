@@ -2543,6 +2543,8 @@ const de = {
 			"Bitte prüfen Sie das Ekos Profil. Ekos muss online sein um fortsetzen zu können",
 		confirm_ekos_running_question:
 			"Diese Funktionalität erfordert, dass das Ekos-Profil ausgeführt wird. Möchten Sie das Standardprofil starten?",
+		ekos_expert_only:
+			"Diese Seite gibt es nur im Modus Experte. Schalten Sie Ekos auf Experte, um sie zu öffnen.",
 		action_in_progress: "Vorgang gestartet",
 		action_completed: "Vorgang war erfolgreich",
 		confirm: "Antwort bestätigen",

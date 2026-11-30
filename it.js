@@ -2598,6 +2598,8 @@ const it = {
 			"Controlla il profilo Ekos. Ekos deve essere online per continuare",
 		confirm_ekos_running_question:
 			"Questa funzionalità richiede che il profilo Ekos sia in esecuzione. Vuoi che avvii il profilo predefinito?",
+		ekos_expert_only:
+			"Questa pagina esiste solo in modalità Esperto. Passa Ekos a Esperto per aprirla.",
 		action_in_progress: "Azione in corso",
 		action_completed: "Azione completata con successo",
 		confirm: "Conferma risposta",
