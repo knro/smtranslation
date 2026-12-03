@@ -479,6 +479,10 @@ const context = {
 		"Tooltip on the Immediate radio button in Scheduler settings > Aborted Job. \"The delay set below\" is the seconds field of the Reschedule Errors row.",
 	"setting_tips.scheduler.reschedule_errors":
 		"Tooltip on the Reschedule Errors row in Scheduler settings > Aborted Job: a checkbox and a delay in seconds. \"As chosen above\" refers to the None / Queue / Immediate choice.",
+
+	// Remote Desktop screen, for a rig reached over the internet (through the relay) rather than on the local network
+	"connect.device_scanner.remote_desktop_needs_ultimate":
+		"Shown in place of the remote desktop on the Remote Desktop screen, when the rig is reached over the internet and the account's plan is EkosLive Pro: only EkosLive Ultimate includes remote desktop there. Keep \"EkosLive Ultimate\" (the plan's name) untranslated. One sentence.",
 };
 
 export default context;
