@@ -1163,6 +1163,7 @@ const fr = {
 			remote_subscribe: "S'abonner",
 			remote_no_devices: "Aucun StellarMate n'est encore lié à votre compte.",
 			remote_unavailable: "Non disponible sur un appareil distant.",
+			remote_desktop_needs_ultimate: "Le bureau à distance sur un appareil distant nécessite EkosLive Ultimate.",
 			remote_connecting: "Connexion...",
 			remote_ready: "Prêt",
 			remote_offline: "Hors ligne. Activez l'accès à distance sur l'appareil.",

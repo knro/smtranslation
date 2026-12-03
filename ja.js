@@ -1147,6 +1147,7 @@ const ja = {
 			remote_subscribe: "購読する",
 			remote_no_devices: "アカウントにリンクされた StellarMate はまだありません。",
 			remote_unavailable: "リモートデバイスでは利用できません。",
+			remote_desktop_needs_ultimate: "リモートデバイスでリモートデスクトップを使うには EkosLive Ultimate が必要です。",
 			remote_connecting: "接続中...",
 			remote_ready: "準備完了",
 			remote_offline: "オフラインです。デバイスでリモートアクセスを有効にしてください。",

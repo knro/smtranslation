@@ -1168,6 +1168,7 @@ const es = {
 			remote_subscribe: "Suscribirse",
 			remote_no_devices: "Todavía no hay ningún StellarMate vinculado a tu cuenta.",
 			remote_unavailable: "No disponible en un dispositivo remoto.",
+			remote_desktop_needs_ultimate: "El escritorio remoto en un dispositivo remoto requiere EkosLive Ultimate.",
 			remote_connecting: "Conectando...",
 			remote_ready: "Listo",
 			remote_offline: "Sin conexión. Activa el acceso remoto en el dispositivo.",
