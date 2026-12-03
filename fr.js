@@ -2564,6 +2564,8 @@ const fr = {
 			"Veuillez vérifier le profil Ekos. Ekos doit être en ligne pour continuer",
 		confirm_ekos_running_question:
 			"Cette fonctionnalité nécessite l'exécution du profil Ekos. Voulez-vous démarrer le profil par défaut ?",
+		ekos_expert_only:
+			"Cette page n'existe qu'en mode Expert. Passez Ekos en mode Expert pour l'ouvrir.",
 		action_in_progress: "Action en cours",
 		action_completed: "Action terminée avec succès",
 		confirm: "Confirmer la réponse",

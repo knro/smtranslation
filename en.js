@@ -2597,6 +2597,8 @@ const en = {
 			"Please check the Ekos profile. Ekos must be online to continue",
 		confirm_ekos_running_question:
 			"This functionality requires Ekos Profile to be running. Would you like me to start the default profile?",
+		ekos_expert_only:
+			"This page is only in Expert mode. Switch Ekos to Expert to open it.",
 		action_in_progress: "Action in progress",
 		action_completed: "Action completed successfully",
 		confirm: "Confirm Response",

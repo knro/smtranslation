@@ -2437,6 +2437,8 @@
 		confirm_ekos_running: "请检查 Ekos 配置文件。Ekos 必须在线才能继续",
 		confirm_ekos_running_question:
 			"此功能需要 Ekos 配置文件正在运行。要我启动默认配置文件吗？",
+		ekos_expert_only:
+			"此页面仅在专家模式下可用。请将 Ekos 切换到专家模式以打开它。",
 		action_in_progress: "操作正在进行中",
 		action_completed: "操作成功完成",
 		confirm: "确认响应",
