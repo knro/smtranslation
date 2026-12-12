@@ -2157,6 +2157,10 @@ const en = {
 
 		update_available: "New Updates Available",
 
+		delta_updates: "System Update",
+
+		rollback: "Restore a Previous Version",
+
 		btn_vnc: "Desktop (VNC)",
 		btn_web_manager: "Web Manager",
 		btn_restart: "Restart",

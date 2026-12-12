@@ -132,6 +132,12 @@ const context = {
 	"device.remote_desktop.update_password":
 		"Button in the remote desktop screen header and title of the screen that changes the remote desktop password. Short (about 30 characters).",
 
+	// Device tab: StellarMate OS updates (delta updates and going back to an earlier OS version)
+	"status.delta_updates":
+		"Title of the screen that downloads and installs a new StellarMate OS version on the device. It is the operating system of the StellarMate, not the App. Short (about 25 characters).",
+	"status.rollback":
+		"Title of the screen that puts the StellarMate back on an OS version it ran before an update. Not a factory reset: the user's files stay. Short (about 30 characters).",
+
 	// Capture: rotator tool (Tools > Rotator on the Capture card)
 	"ekos.collapse_camera.rotator_control.moving":
 		"Status chip in the rotator tool header while the rotator is turning. One word, very short (about 10 characters).",

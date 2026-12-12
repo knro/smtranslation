@@ -2140,6 +2140,8 @@ const fr = {
 
 		wifiBand: "Bande WiFi",
 		update_available: "Nouvelles mises à jour disponibles",
+		delta_updates: "Mise à jour du système",
+		rollback: "Restaurer une version précédente",
 		btn_vnc: "Bureau (VNC)",
 		btn_web_manager: "Gestionnaire Web",
 		btn_restart: "Redémarrer",

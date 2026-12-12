@@ -2119,6 +2119,8 @@ const de = {
 
 		wifiBand: "WiFi Band",
 		update_available: "Neue Updates verfügbar",
+		delta_updates: "Systemupdate",
+		rollback: "Vorherige Version wiederherstellen",
 		btn_vnc: "Desktop (VNC)",
 		btn_web_manager: "Web Manager",
 		btn_restart: "Neustart",

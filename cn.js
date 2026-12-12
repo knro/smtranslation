@@ -2048,6 +2048,8 @@
 
 		wifiBand: "WiFi 频段",
 		update_available: "可用更新",
+		delta_updates: "系统更新",
+		rollback: "恢复到以前的版本",
 		update_unavailable: "暂不可用更新",
 		update_in_progress: "更新中",
 		btn_vnc: "远程桌面 (VNC)",

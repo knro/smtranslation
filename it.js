@@ -2152,6 +2152,10 @@ const it = {
 
 		update_available: "Nuovi aggiornamenti disponibili",
 
+		delta_updates: "Aggiornamento di sistema",
+
+		rollback: "Ripristina una versione precedente",
+
 		btn_vnc: "Desktop (VNC)",
 		btn_web_manager: "Gestore web",
 		btn_restart: "Riavvia",

@@ -2150,6 +2150,10 @@ const es = {
 
 		update_available: "Nuevas Actualizaciones Disponibles",
 
+		delta_updates: "Actualización del sistema",
+
+		rollback: "Restaurar una versión anterior",
+
 		btn_vnc: "Escritorio (VNC)",
 		btn_web_manager: "Administrador Web",
 		btn_restart: "Reiniciar",

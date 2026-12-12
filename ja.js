@@ -2105,6 +2105,8 @@ const ja = {
 
 		wifiBand: "WiFi バンド",
 		update_available: "新規利用可能な更新",
+		delta_updates: "システムアップデート",
+		rollback: "以前のバージョンに戻す",
 		btn_vnc: "デスクトップ (VNC)",
 		btn_web_manager: "Web マネージャー",
 		btn_restart: "再起動",
