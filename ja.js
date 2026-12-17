@@ -1041,6 +1041,7 @@ const ja = {
 		login_mismatch:
 			"認証に失敗しました。アプリのパスワードがオンラインの stellarmate.com のパスワードと異なります。正しいオンライン パスワードでアプリを再登録してください。",
 		register_using_key: "シリアル番号を使用してデバイスを登録する",
+		register_session_expired: "サインインの有効期限が切れました。もう一度サインインしてから、StellarMateを登録してください。",
 		old_stellarmate_heading: "更新が必要です!",
 		old_stellarmate_description:
 			"古いバージョンの StellarMate OS を使用しているようです。このアプリを引き続き使用するには,StellarMate の最新バージョンにアップグレードする必要があります。",

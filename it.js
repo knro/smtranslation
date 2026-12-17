@@ -1063,6 +1063,7 @@ const it = {
 		login_mismatch:
 			"Autenticazione fallita. La password dell'app è diversa dalla password online di stellarmate.com. Registra nuovamente l'app con la password online corretta.",
 		register_using_key: "Registra dispositivo usando il numero di serie",
+		register_session_expired: "La sessione è scaduta. Accedi di nuovo, quindi registra il tuo StellarMate.",
 		old_stellarmate_heading: "Aggiornamento richiesto!",
 		old_stellarmate_description:
 			"Sembra che tu stia usando una versione precedente di StellarMate OS. Devi aggiornare alla versione più recente di StellarMate per continuare a usare questa app.",

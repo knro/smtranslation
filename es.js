@@ -1062,6 +1062,7 @@ const es = {
 		login_mismatch:
 			"Fallo la autentificacion. La clave de la aplicacion es diferente de la clave en linea de stellarmate.com. Registre la APP de nuevo con la clave correcta.",
 		register_using_key: "Registrar dispositivo usando número de serie",
+		register_session_expired: "Tu sesión ha caducado. Inicia sesión de nuevo y luego registra tu StellarMate.",
 		old_stellarmate_heading: "¡Actualizacion requerida!",
 		old_stellarmate_description:
 			"Parece que esta utilizando una version anterior del S.O. StellarMate. Debe actualizar a la version mas reciente de StellarMate para continuar usando esta App.",

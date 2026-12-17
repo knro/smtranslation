@@ -1060,6 +1060,7 @@ const fr = {
 		login_mismatch:
 			"Authentification échouée. Le mot de passe de l'application est différent du mot de passe en ligne de stellarmate.com. Enregistrez à nouveau l'application avec le mot de passe en ligne correct.",
 		register_using_key: "Enregistrer l'appareil à l'aide du numéro de série",
+		register_session_expired: "Votre session a expiré. Veuillez vous reconnecter, puis enregistrer votre StellarMate.",
 		old_stellarmate_heading: "Mise à jour requise!",
 		old_stellarmate_description:
 			"Vous semblez utiliser une ancienne version de StellarMate OS. Vous devez passer à la version la plus récente de StellarMate pour continuer à utiliser cette application.",
