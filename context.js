@@ -490,6 +490,10 @@ const context = {
 	"connect.device_scanner.remote_desktop_needs_ultimate":
 		"Shown in place of the remote desktop on the Remote Desktop screen, when the rig is reached over the internet and the account's plan is EkosLive Pro: only EkosLive Ultimate includes remote desktop there. Keep \"EkosLive Ultimate\" (the plan's name) untranslated. One sentence.",
 
+	// Register StellarMate screen (Setup)
+	"connect.register_session_expired":
+		"Warning notification when registering a StellarMate fails because the user's stellarmate.com sign-in has run out and could not be renewed. The App then signs the user out and shows the sign-in page, so \"sign in again\" is the next step. \"StellarMate\" is the device: keep it untranslated. Two short sentences.",
+
 	// Stella
 	"stella.ekos_expert_only":
 		"Stella's reply when the user asks it to open an Ekos page (e.g. the Dark Library) while Ekos is in Basic mode, which has none of them. \"Expert\" is the Basic / Expert mode switch in the Ekos header (general.expert): use the same word.",
