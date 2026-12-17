@@ -1060,6 +1060,7 @@ const de = {
 		login_mismatch:
 			"Login fehlgeschlagen. Das App-Passwort unterscheidet sich vom Online-Passwort von stellarmate.com. Registrieren Sie die App erneut mit dem richtigen Online-Passwort.",
 		register_using_key: "Registriere das Gerät über seine Seriennummer",
+		register_session_expired: "Deine Anmeldung ist abgelaufen. Bitte melde dich erneut an und registriere dann deinen StellarMate.",
 		old_stellarmate_heading: "Aktualisierung erforderlich!",
 		old_stellarmate_description:
 			"Sie verwenden anscheinend eine ältere Version von StellarMate OS. Sie müssen auf die neueste Version von StellarMate aktualisieren.",

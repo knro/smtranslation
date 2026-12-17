@@ -1025,6 +1025,7 @@
 		login_mismatch:
 			"认证失败。App 密码与 stellarmate.com 上设定的密码不一致，请使用正确密码重新注册。",
 		register_using_key: "使用序列号注册设备",
+		register_session_expired: "登录已过期。请重新登录，然后注册您的StellarMate。",
 		old_stellarmate_heading: "版本过旧。请更新!",
 		old_stellarmate_description:
 			"您正在使用 StellarMate OS 的旧版本。若想继续使用本应用，请务必更新至  StellarMate 的最新版本。",
