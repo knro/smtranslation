@@ -2499,12 +2499,23 @@ const fr = {
 		power: "Puissance",
 		gps_antenna: "Antenne GPS",
 		active_gps_antenna: "Antenne GPS active",
+		active_gps_antenna_tooltip:
+			"Activez cette option si l'antenne GPS branchée sur le contrôleur est une antenne active (alimentée). Laissez-la désactivée pour une antenne passive.",
+		gps_recovery: "Récupération GPS automatique",
+		gps_recovery_tooltip:
+			"Si le GPS n'a pas de position 10 secondes après la connexion du contrôleur, le contrôleur réinitialise le module GPS et attend une position jusqu'à 60 secondes.",
+		gps_recovery_warning_title: "Votre équipement perd l'alimentation pendant la récupération",
+		gps_recovery_warning:
+			"Les sorties 12V, résistances chauffantes, variable et USB 3 s'éteignent pour réduire le bruit électrique, jusqu'à environ une minute, puis reviennent comme avant. Les ports USB 2 restent allumés.",
 		active_antenna: "Antenne active",
 		passive_antenna: "Antenne passive",
 		power_sleep: "L'alimentation est en mode veille. Appuyez pour réveiller.",
 		power_off: "Éteindre",
 		power_off_tooltip:
-			"Éteindre tous les ports lorsque le profil d'équipement est déconnecté.",
+			"Les sorties 12V, résistances chauffantes et variable suivent le profil d'équipement : celles que vous avez allumées s'allument au démarrage du profil, avant ses autres pilotes, et toutes s'éteignent à son arrêt pour économiser l'énergie. Désactivé, les sorties restent telles quelles.",
+		power_on_delay: "Délai de mise sous tension",
+		power_on_delay_tooltip:
+			"Secondes d'attente après l'allumage des sorties avant le démarrage des autres pilotes du profil, pour que votre équipement soit prêt. Enregistré dans tous les profils d'équipement. Utilisé seulement avec « Éteindre » activé : sinon les sorties sont déjà allumées.",
 		leds: "LEDs",
 		max_voltage: "Tension maximale",
 		auto_dew: "Anti-buée auto",

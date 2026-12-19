@@ -2534,13 +2534,24 @@ const en = {
 		power: "Power",
 		gps_antenna: "GPS Antenna",
 		active_gps_antenna: "Active GPS Antenna",
+		active_gps_antenna_tooltip:
+			"Turn on if the GPS antenna connected to the controller is an active (powered) antenna. Leave off for a passive antenna.",
+		gps_recovery: "Automatic GPS Recovery",
+		gps_recovery_tooltip:
+			"If the GPS has no fix 10 seconds after the controller connects, the controller resets the GPS module and waits up to 60 seconds for a fix.",
+		gps_recovery_warning_title: "Your equipment loses power during recovery",
+		gps_recovery_warning:
+			"The 12V, dew heater, variable and USB 3 outputs turn off to cut electrical noise, for up to about a minute, then come back as they were. The USB 2 ports stay on.",
 		active_antenna: "Active Antenna",
 		passive_antenna: "Passive Antenna",
 		power_sleep: "Power is in sleep mode. Tap to wake up.",
 		power_off: "Power Off",
 
 		power_off_tooltip:
-			"Power Off all ports when equipment profile is disconnected.",
+			"The 12V, dew heater and variable outputs follow the equipment profile: the ones you switched on turn on when the profile starts, before its other drivers, and all of them turn off when it stops, to save power. When off, the outputs stay as they are.",
+		power_on_delay: "Power On Delay",
+		power_on_delay_tooltip:
+			"Seconds to wait after the outputs turn on before the profile's other drivers start, so your equipment is ready. Saved in all equipment profiles. Only used with Power Off on: otherwise the outputs are already on.",
 		leds: "LEDs",
 		max_voltage: "Max Voltage",
 		auto_dew: "Auto Dew",

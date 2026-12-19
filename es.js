@@ -2535,12 +2535,23 @@ const es = {
 		power_off: "Apagado",
 		gps_antenna: "Antena GPS",
 		active_gps_antenna: "Antena GPS activa",
+		active_gps_antenna_tooltip:
+			"Actívelo si la antena GPS conectada al controlador es una antena activa (alimentada). Déjelo desactivado para una antena pasiva.",
+		gps_recovery: "Recuperación automática del GPS",
+		gps_recovery_tooltip:
+			"Si el GPS no tiene posición 10 segundos después de conectar el controlador, el controlador reinicia el módulo GPS y espera una posición hasta 60 segundos.",
+		gps_recovery_warning_title: "Su equipo se queda sin alimentación durante la recuperación",
+		gps_recovery_warning:
+			"Las salidas de 12V, calentadores, variable y USB 3 se apagan para reducir el ruido eléctrico, hasta un minuto aproximadamente, y luego vuelven a su estado anterior. Los puertos USB 2 siguen encendidos.",
 		active_antenna: "Antena activa",
 		passive_antenna: "Antena pasiva",
 		power_sleep:
 			"El dispositivo está en modo de suspensión. Toca para reactivarlo.",
 		power_off_tooltip:
-			"Apague todos los puertos cuando el perfil del equipo esté desconectado.",
+			"Las salidas de 12V, calentadores y variable siguen al perfil del equipo: las que encendió se encienden al iniciar el perfil, antes de sus otros controladores, y todas se apagan al detenerlo para ahorrar energía. Desactivado, las salidas quedan como están.",
+		power_on_delay: "Retardo de encendido",
+		power_on_delay_tooltip:
+			"Segundos de espera tras encender las salidas antes de que arranquen los otros controladores del perfil, para que su equipo esté listo. Se guarda en todos los perfiles del equipo. Solo se usa con «Apagado» activado: si no, las salidas ya están encendidas.",
 		leds: "LEDs",
 		max_voltage: "Voltaje máximo",
 		auto_dew: "Rocío automático",

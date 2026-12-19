@@ -2478,12 +2478,23 @@ const de = {
 		power: "Energie",
 		gps_antenna: "GPS-Antenne",
 		active_gps_antenna: "Aktive GPS-Antenne",
+		active_gps_antenna_tooltip:
+			"Einschalten, wenn die am Controller angeschlossene GPS-Antenne eine aktive (gespeiste) Antenne ist. Bei einer passiven Antenne ausgeschaltet lassen.",
+		gps_recovery: "Automatische GPS-Wiederherstellung",
+		gps_recovery_tooltip:
+			"Hat das GPS 10 Sekunden nach dem Verbinden des Controllers keinen Fix, setzt der Controller das GPS-Modul zurück und wartet bis zu 60 Sekunden auf einen Fix.",
+		gps_recovery_warning_title: "Ihre Geräte verlieren während der Wiederherstellung den Strom",
+		gps_recovery_warning:
+			"Die 12V-, Taukappen-, variablen und USB-3-Ausgänge werden bis zu etwa einer Minute abgeschaltet, um elektrisches Rauschen zu verringern, und dann wie vorher wiederhergestellt. Die USB-2-Ports bleiben an.",
 		active_antenna: "Aktive Antenne",
 		passive_antenna: "Passive Antenne",
 		power_sleep: "Stromversorgung im Schlafmodus. Tippen zum Aufwecken.",
 		power_off: "Ausschalten",
 		power_off_tooltip:
-			"Alle Ports ausschalten, wenn das Geräteprofil getrennt wird.",
+			"Die 12V-, Taukappen- und variablen Ausgänge folgen dem Geräteprofil: Die eingeschalteten gehen beim Start des Profils an, vor seinen anderen Treibern, und alle gehen beim Beenden aus, um Strom zu sparen. Ausgeschaltet bleiben die Ausgänge, wie sie sind.",
+		power_on_delay: "Einschaltverzögerung",
+		power_on_delay_tooltip:
+			"Sekunden, die nach dem Einschalten der Ausgänge gewartet wird, bevor die anderen Treiber des Profils starten, damit die Geräte bereit sind. Wird in allen Geräteprofilen gespeichert. Nur wirksam, wenn „Ausschalten“ an ist: sonst sind die Ausgänge schon an.",
 		leds: "LEDs",
 		max_voltage: "Maximale Spannung",
 		auto_dew: "Auto Tau",

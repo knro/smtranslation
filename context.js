@@ -7,6 +7,24 @@
 // This file is not loaded by the apps. It only exists for translators and for the i18n test.
 
 const context = {
+	// Power dashboard, Settings card (SM Pro controllers)
+	"controller.active_gps_antenna_tooltip":
+		"Tooltip of the Active GPS Antenna switch on the Power dashboard. On = an active (powered) antenna is connected, off = a passive one. One or two short sentences.",
+	"controller.gps_recovery":
+		"Label of a switch on the Power dashboard (SM Pro X controller), shown above Active GPS Antenna. When on, the controller tries to recover a GPS that has no fix. Short (about 25 characters).",
+	"controller.gps_recovery_tooltip":
+		"Tooltip of the Automatic GPS Recovery switch: what the controller does when the GPS has no fix after it connects. Keep the numbers.",
+	"controller.gps_recovery_warning_title":
+		"Bold first line of the orange warning block in the Automatic GPS Recovery tooltip. One short sentence.",
+	"controller.gps_recovery_warning":
+		"Text of the orange warning block in the Automatic GPS Recovery tooltip, under controller.gps_recovery_warning_title. 12V, dew heater, variable, USB 3 and USB 2 are the controller's output ports.",
+	"controller.power_off_tooltip":
+		"Tooltip of the Power Off switch on the Power dashboard: the outputs follow the equipment profile (on when it starts, off when it stops).",
+	"controller.power_on_delay":
+		"Label of a number setting (seconds) on the Power dashboard, under Power Off. Short (about 25 characters).",
+	"controller.power_on_delay_tooltip":
+		"Tooltip of Power On Delay. \"Power Off\" is the switch above it (controller.power_off): use the same words.",
+
 	// Align
 	"ekos.collapse_align.error_plot":
 		"Title of the Align graph that plots the plate-solving error of each solve. Short (about 20 characters).",

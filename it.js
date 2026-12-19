@@ -2534,13 +2534,24 @@ const it = {
 		power: "Potenza",
 		gps_antenna: "Antenna GPS",
 		active_gps_antenna: "Antenna GPS attiva",
+		active_gps_antenna_tooltip:
+			"Attivare se l'antenna GPS collegata al controller è un'antenna attiva (alimentata). Lasciare disattivato per un'antenna passiva.",
+		gps_recovery: "Ripristino GPS automatico",
+		gps_recovery_tooltip:
+			"Se il GPS non ha un fix 10 secondi dopo la connessione del controller, il controller reimposta il modulo GPS e attende un fix fino a 60 secondi.",
+		gps_recovery_warning_title: "L'attrezzatura resta senza alimentazione durante il ripristino",
+		gps_recovery_warning:
+			"Le uscite 12V, fasce anticondensa, variabile e USB 3 si spengono per ridurre il rumore elettrico, fino a circa un minuto, poi tornano come prima. Le porte USB 2 restano accese.",
 		active_antenna: "Antenna attiva",
 		passive_antenna: "Antenna passiva",
 		power_sleep: "L'alimentazione è in modalità sleep. Tocca per riattivare.",
 		power_off: "Spegni",
 
 		power_off_tooltip:
-			"Spegni tutte le porte quando il profilo attrezzatura è disconnesso.",
+			"Le uscite 12V, fasce anticondensa e variabile seguono il profilo attrezzatura: quelle accese si accendono all'avvio del profilo, prima degli altri driver, e tutte si spengono quando si arresta, per risparmiare energia. Se disattivato, le uscite restano come sono.",
+		power_on_delay: "Ritardo di accensione",
+		power_on_delay_tooltip:
+			"Secondi di attesa dopo l'accensione delle uscite prima dell'avvio degli altri driver del profilo, perché l'attrezzatura sia pronta. Salvato in tutti i profili attrezzatura. Usato solo con «Spegni» attivo: altrimenti le uscite sono già accese.",
 		leds: "LED",
 		max_voltage: "Tensione massima",
 		auto_dew: "Auto Dew",

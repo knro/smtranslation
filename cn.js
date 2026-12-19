@@ -2377,11 +2377,23 @@
 		power: "功率",
 		gps_antenna: "GPS 天线",
 		active_gps_antenna: "主动 GPS 天线",
+		active_gps_antenna_tooltip:
+			"如果连接到控制器的 GPS 天线是有源（供电）天线，请打开。无源天线请保持关闭。",
+		gps_recovery: "GPS 自动恢复",
+		gps_recovery_tooltip:
+			"如果控制器连接 10 秒后 GPS 仍未定位，控制器将重置 GPS 模块，并最多等待 60 秒定位。",
+		gps_recovery_warning_title: "恢复期间设备将断电",
+		gps_recovery_warning:
+			"12V、加热带、可变电压和 USB 3 输出将断电以减少电气噪声，最长约一分钟，之后恢复到之前的状态。USB 2 端口保持通电。",
 		active_antenna: "主动天线",
 		passive_antenna: "被动天线",
 		power_sleep: "电源处于睡眠模式。点击唤醒。",
 		power_off: "关机",
-		power_off_tooltip: "断开设备配置文件时，关闭所有端口的电源。",
+		power_off_tooltip:
+			"12V、加热带和可变电压输出跟随设备配置文件：启动配置文件时，您打开的输出会在其他驱动启动前通电；停止时全部断电以节省电量。关闭此项时，输出保持当前状态。",
+		power_on_delay: "通电延迟",
+		power_on_delay_tooltip:
+			"输出通电后等待的秒数，然后才启动配置文件的其他驱动，让设备准备就绪。保存在所有设备配置文件中。仅在打开“关机”时使用：否则输出已经通电。",
 		leds: "LED 灯",
 		max_voltage: "最大电压",
 		auto_dew: "自动防露",
