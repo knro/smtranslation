@@ -105,6 +105,22 @@ const de = {
 		history: "Verlauf",
 		basic: "Basis",
 		expert: "Experte",
+		unified: "Einheitlich",
+		rotator: "Rotator",
+		switch_camera: "Kamera wechseln (optischer Zug)",
+		switch_camera_busy: "Beenden Sie die Aufnahme, um die Kamera zu wechseln",
+		card_settings: "{0}-Einstellungen",
+		show_cards: "Karten einblenden",
+		hide_cards: "Karten ausblenden",
+		graphs: "Diagramme",
+		prep: "Vorb.",
+		run: "Läuft",
+		stage: "Phase",
+		total_error: "Gesamtfehler",
+		altitude_error: "Höhenfehler",
+		azimuth_error: "Azimutfehler",
+		stop_capture_title: "Aufnahme stoppen?",
+		stop_capture_body: "Das laufende Bild geht verloren. Bereits aufgenommene Bilder bleiben gespeichert.",
 		position: "Position",
 		restore: "Restore",
 		backup: "Backup",
@@ -439,6 +455,7 @@ const de = {
 			"Navigieren Sie jederzeit zu einem beliebigen Arbeitsablaufschritt.",
 		title_toggle_mode: "Modus wechseln",
 		description_toggle_mode: "Wechseln Sie zwischen Experten- und Basismodus.",
+		description_choose_layout: "Wählen Sie die Ekos-Ansicht unter Einstellungen › Präferenzen: Basis oder Einheitlich.",
 
 		title_paa_controls: "Steuerung der Polarausrichtung",
 		description_paa_controls:
@@ -1820,6 +1837,7 @@ const de = {
 			east: "Osten",
 			mount_rotation: "Rotation montieren",
 			refresh: "Aktualisierung",
+			move_star: "Stern bewegen",
 			getting_closer: "Näher dran",
 			moving_away: "Entfernt sich",
 			waiting_for_update: "Warte auf nächste Aktualisierung",
@@ -2283,6 +2301,7 @@ const de = {
 		sounds: "Geräusche",
 		cloud_storage: "Cloud-Speicher",
 		preferences: "Einstellungen",
+		ekos_layout: "Ekos-Ansicht",
 		floating_stella: "Stella Assistent",
 
 		limit_cloud_storage:
@@ -3092,6 +3111,18 @@ const de = {
 				"Einen abgebrochenen Auftrag nach der unten eingestellten Wartezeit sofort erneut ausführen, wenn seine Bedingungen es noch erlauben.",
 			reschedule_errors:
 				"Auch Aufträge, die mit einem Fehler endeten, nicht nur abgebrochene, nach der Wahl oben erneut ausführen. Die Zahl ist die Wartezeit in Sekunden, bevor ein abgebrochener oder fehlgeschlagener Auftrag wieder laufen darf.",
+		},
+		mount: {
+			train:
+				"Der optische Zug, dessen Montierung diese Seite einrichtet. Schwenks, die Grenzwerte und der Meridian Flip gelten für diese Montierung.",
+			time_source:
+				"Woher Datum und Uhrzeit der Montierung kommen. KStars: KStars sendet beim Verbinden seine Uhrzeit an die Montierung. Die Montierung: KStars übernimmt stattdessen Datum und Uhrzeit der Montierung (oder ihres GPS). Ohne Haken gleichen KStars und die Montierung die Uhrzeit gar nicht ab.",
+			location_source:
+				"Woher der Standort kommt. KStars: KStars sendet beim Verbinden seinen Standort an die Montierung. Die Montierung: KStars übernimmt stattdessen den Standort der Montierung (oder ihres GPS). Ohne Haken gleichen KStars und die Montierung den Standort gar nicht ab.",
+			alt_limits:
+				"Die niedrigste und die höchste Höhe in Grad über dem Horizont, auf die die Montierung zeigen darf. Ekos lehnt einen Schwenk zu einem Ziel außerhalb ab und stoppt die Montierung, wenn sie sich darüber hinaus bewegt oder nachführt.",
+			ha_limit:
+				"Wie weit (in Stunden) die Montierung über den Meridian hinaus nachführen darf. Dort stoppt Ekos die Montierung und schaltet die Nachführung aus, damit das Teleskop nicht an die Säule stößt. Stellen Sie den Wert später als den Meridian Flip ein, sonst stoppt die Montierung, bevor sie flippen kann.",
 		},
 	},
 };

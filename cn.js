@@ -105,6 +105,22 @@
 		history: "历史记录",
 		basic: "基础",
 		expert: "专家",
+		unified: "统一",
+		rotator: "旋转器",
+		switch_camera: "切换相机（光路）",
+		switch_camera_busy: "停止拍摄后才能切换相机",
+		card_settings: "{0}设置",
+		show_cards: "显示卡片",
+		hide_cards: "隐藏卡片",
+		graphs: "图表",
+		prep: "准备",
+		run: "运行",
+		stage: "阶段",
+		total_error: "总误差",
+		altitude_error: "高度误差",
+		azimuth_error: "方位角误差",
+		stop_capture_title: "停止拍摄？",
+		stop_capture_body: "正在拍摄的照片将丢失。已拍摄的照片仍会保存。",
 		position: "位置",
 		restore: "重置",
 		backup: "备份",
@@ -437,6 +453,7 @@
 		description_basic_controls: "可随时导航至任何工作流程步骤。",
 		title_toggle_mode: "模式切换",
 		description_toggle_mode: "在专家和基础模式之间切换。",
+		description_choose_layout: "在“设置”›“偏好设置”中选择 Ekos 布局：基础或统一。",
 
 		title_paa_controls: "极轴对齐控制",
 		description_paa_controls:
@@ -1755,6 +1772,7 @@
 			east: "东",
 			mount_rotation: "赤道仪旋转角度",
 			refresh: "刷新",
+			move_star: "移动星点",
 			getting_closer: "正在接近",
 			moving_away: "正在远离",
 			waiting_for_update: "等待下一次更新",
@@ -2192,6 +2210,7 @@
 		sounds: "声音",
 		cloud_storage: "云存储",
 		preferences: "偏好设置",
+		ekos_layout: "Ekos 布局",
 		floating_stella: "Stella 助手",
 
 		limit_cloud_storage:
@@ -2935,6 +2954,18 @@
 				"若限制条件仍然满足，在下方设置的延迟后立即重新运行已中止的任务。",
 			reschedule_errors:
 				"按上面的选择，同样重新运行出错结束的任务，而不仅是中止的任务。数值是中止或出错的任务可以再次运行前的等待秒数。",
+		},
+		mount: {
+			train:
+				"本页设置的赤道仪所在的光学组。指向、限制和中天翻转都作用于该赤道仪。",
+			time_source:
+				"赤道仪日期和时间的来源。KStars：连接时 KStars 将自己的时钟发送给赤道仪。赤道仪：KStars 改为采用赤道仪（或其 GPS）的日期和时间。取消勾选后，KStars 与赤道仪完全不同步时间。",
+			location_source:
+				"观测地点位置的来源。KStars：连接时 KStars 将自己的位置发送给赤道仪。赤道仪：KStars 改为采用赤道仪（或其 GPS）的位置。取消勾选后，KStars 与赤道仪完全不同步位置。",
+			alt_limits:
+				"赤道仪可以指向的最低和最高高度（地平线以上的度数）。Ekos 会拒绝指向超出范围的目标，并在赤道仪移动或跟踪超出范围时将其停止。",
+			ha_limit:
+				"赤道仪越过子午线后可以继续跟踪的范围（小时）。到达时 Ekos 会停止赤道仪并关闭跟踪，以免望远镜撞到立柱。请设得比中天翻转更晚，否则赤道仪会在翻转前停止。",
 		},
 	},
 };

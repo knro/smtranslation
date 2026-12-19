@@ -7,6 +7,56 @@
 // This file is not loaded by the apps. It only exists for translators and for the i18n test.
 
 const context = {
+	// Ekos Unified mode (3.5)
+	"general.unified":
+		"Option of the Ekos layout setting (Settings › Preferences › Ekos layout): every Ekos module on one screen, a column of module cards beside the image. The other option is general.basic, the guided step-by-step mode. Very short (about 10 characters).",
+	"settings.ekos_layout":
+		"Label of a two-option setting in Settings › Preferences that chooses how the Ekos tab looks: general.basic or general.unified. Short (about 20 characters).",
+	"general.rotator":
+		"Label under an icon in Unified mode's right-hand rail that opens the field rotator's quick control. One word, very short (about 10 characters).",
+	"general.switch_camera":
+		"Accessible name and list title of the arrow beside the camera's name in the top status bar: picks which optical train (and so which camera) Capture uses.",
+	"general.switch_camera_busy":
+		"Shown instead of general.switch_camera while the arrow is disabled because the camera is capturing.",
+	"general.card_settings":
+		"Accessible name of the settings (tune) icon in a Unified mode card's title row: opens that module's settings page over the image. {0} is the module's name (Capture, Focus, Align, Guide, Scheduler).",
+	"general.show_cards":
+		"Accessible name of the button on top of Unified mode's folded icon strip: opens the column of module cards (Capture, Focus, ...) over the image again.",
+	"general.hide_cards":
+		"Accessible name of the arrow button under Unified mode's module cards: folds the card column to a thin strip of icons so the whole image shows.",
+	"ekos.collapse_polar.move_star":
+		"Second choice of the polar alignment refresh's method on Unified mode's Polar Alignment card, beside \"Plate Solve\": the user moves a star to correct the error instead of the app plate-solving each frame (Ekos' \"Move Star & Calc Error\"). Short, it shares a two-option switch.",
+	"tourGuide.description_choose_layout":
+		"Text of the guided tour's \"Mode Switch\" step (tourGuide.title_toggle_mode) in the Ekos tab: tells the user the Ekos layout is now chosen in Settings › Preferences, between general.basic and general.unified. Replaces tourGuide.description_toggle_mode, which older app versions still show. Use the same names as general.basic, general.unified and the Settings and Preferences screens.",
+	"setting_tips.mount.train":
+		"Tooltip beside \"Train\" in Ekos' Mount settings page: which optical train's mount the page sets up.",
+	"setting_tips.mount.time_source":
+		"Tooltip beside \"Time source\" in Ekos' Mount settings page (a dropdown with KStars or the mount's name, and a check box). Explains both choices and the check box.",
+	"setting_tips.mount.location_source":
+		"Tooltip beside \"Location source\" in Ekos' Mount settings page (a dropdown with KStars or the mount's name, and a check box). Explains both choices and the check box.",
+	"setting_tips.mount.alt_limits":
+		"Tooltip beside \"Enable Alt Limits\" (with Min and Max in degrees) in Ekos' Mount settings page: what the altitude limits do.",
+	"setting_tips.mount.ha_limit":
+		"Tooltip beside \"Max. HA (hours)\" in Ekos' Mount settings page: the hour angle past the meridian at which Ekos stops the mount.",
+	"general.graphs":
+		"Label under an icon at the bottom of Unified mode's right-hand rail: shows or hides a small panel over the image with the Align, Focus or Guide module's latest frame and its graph (error plot, HFR curve, drift chart). Short, one word if possible.",
+	"general.prep":
+		"Name under the middle of the Guide card's three status lights (Idle, Prep, Run): lit while the guider prepares (calibrates). Very short (about 6 characters), an abbreviation is fine.",
+	"general.run":
+		"Name under the last of the Guide card's three status lights (Idle, Prep, Run): lit while guiding runs. Very short (about 6 characters).",
+	"general.stage":
+		"Label of a row on Unified mode's Polar Alignment card: which stage polar alignment is at (e.g. Capturing, Solving). Short (about 12 characters).",
+	"general.total_error":
+		"Label of a row on Unified mode's Polar Alignment card: the polar alignment error, both axes together, as an angle. Short (about 18 characters).",
+	"general.altitude_error":
+		"Label of a row on Unified mode's Polar Alignment card: the polar alignment error in altitude, as an angle. Short (about 18 characters).",
+	"general.azimuth_error":
+		"Label of a row on Unified mode's Polar Alignment card: the polar alignment error in azimuth, as an angle. Short (about 18 characters).",
+	"general.stop_capture_title":
+		"Title of the question asked when Stop is pressed on Unified mode's Capture card while a capture session runs. One short question.",
+	"general.stop_capture_body":
+		"Body of that question: stopping loses the photo being exposed, the photos already taken are kept. One or two short sentences.",
+
 	// Power dashboard, Settings card (SM Pro controllers)
 	"controller.active_gps_antenna_tooltip":
 		"Tooltip of the Active GPS Antenna switch on the Power dashboard. On = an active (powered) antenna is connected, off = a passive one. One or two short sentences.",

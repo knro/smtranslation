@@ -105,6 +105,22 @@ const ja = {
 		history: "履歴",
 		basic: "基本",
 		expert: "エキスパート",
+		unified: "統合",
+		rotator: "ローテーター",
+		switch_camera: "カメラを切り替え（オプティカルトレイン）",
+		switch_camera_busy: "カメラを切り替えるには撮影を停止してください",
+		card_settings: "{0}の設定",
+		show_cards: "カードを表示",
+		hide_cards: "カードを隠す",
+		graphs: "グラフ",
+		prep: "準備",
+		run: "実行",
+		stage: "段階",
+		total_error: "総誤差",
+		altitude_error: "高度誤差",
+		azimuth_error: "方位角誤差",
+		stop_capture_title: "撮影を停止しますか？",
+		stop_capture_body: "撮影中の画像は失われます。撮影済みの画像は保存されたままです。",
 		position: "位置",
 		restore: "Restore",
 		backup: "Backup",
@@ -431,6 +447,7 @@ const ja = {
 			"いつでも任意のワークフローステップに移動できます。",
 		title_toggle_mode: "モード切り替え",
 		description_toggle_mode: "エキスパートモードと基本モードを切り替えます。",
+		description_choose_layout: "Ekosのレイアウトは「設定」›「環境設定」で選択します：基本または統合。",
 
 		title_paa_controls: "極軸合わせコントロール",
 		description_paa_controls: "極軸合わせと架台パークを切り替えます",
@@ -1807,6 +1824,7 @@ const ja = {
 			east: "東",
 			mount_rotation: "架台回転",
 			refresh: "更新",
+			move_star: "星を移動",
 			getting_closer: "近づいています",
 			moving_away: "離れています",
 			waiting_for_update: "次の更新を待機中",
@@ -2261,6 +2279,7 @@ const ja = {
 		sounds: "サウンド",
 		cloud_storage: "クラウド ストレージ",
 		preferences: "設定",
+		ekos_layout: "Ekosのレイアウト",
 		floating_stella: "ステラ アシスタント",
 
 		limit_cloud_storage:
@@ -3046,6 +3065,18 @@ const ja = {
 				"制約がまだ満たされていれば、下で設定した待ち時間の後すぐに中止されたジョブを再実行します。",
 			reschedule_errors:
 				"中止されたジョブだけでなく、エラーで終わったジョブも上の選択に従って再実行します。数値は、中止またはエラーになったジョブが再び実行できるまでの待ち時間（秒）です。",
+		},
+		mount: {
+			train:
+				"このページで設定するマウントを持つ光学トレインです。導入、制限、子午線反転はこのマウントに適用されます。",
+			time_source:
+				"マウントの日付と時刻の取得元です。KStars：接続時に KStars が自分の時刻をマウントに送ります。マウント：代わりに KStars がマウント（またはその GPS）の日付と時刻を使います。チェックを外すと、KStars とマウントは時刻をまったく同期しません。",
+			location_source:
+				"観測地の位置の取得元です。KStars：接続時に KStars が自分の位置をマウントに送ります。マウント：代わりに KStars がマウント（またはその GPS）の位置を使います。チェックを外すと、KStars とマウントは位置をまったく同期しません。",
+			alt_limits:
+				"マウントが向けてよい最低・最高の高度（地平線からの度）です。範囲外の天体への導入は Ekos が拒否し、移動や追尾で範囲を超えるとマウントを止めます。",
+			ha_limit:
+				"子午線を過ぎて追尾してよい範囲（時間）です。そこに達すると Ekos はマウントを止めて追尾をオフにし、鏡筒がピラーに当たらないようにします。子午線反転より後に設定してください。そうしないと反転する前にマウントが止まります。",
 		},
 	},
 };

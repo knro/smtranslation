@@ -104,6 +104,22 @@ const it = {
 		history: "Cronologia",
 		basic: "Base",
 		expert: "Esperto",
+		unified: "Unificata",
+		rotator: "Rotatore",
+		switch_camera: "Cambia fotocamera (treno ottico)",
+		switch_camera_busy: "Interrompi l'acquisizione per cambiare fotocamera",
+		card_settings: "Impostazioni {0}",
+		show_cards: "Mostra schede",
+		hide_cards: "Nascondi schede",
+		graphs: "Grafici",
+		prep: "Prep.",
+		run: "Attivo",
+		stage: "Fase",
+		total_error: "Errore totale",
+		altitude_error: "Errore di altezza",
+		azimuth_error: "Errore di azimut",
+		stop_capture_title: "Interrompere l'acquisizione?",
+		stop_capture_body: "La foto in corso va persa. Le foto già scattate restano salvate.",
 		position: "Posizione",
 		restore: "Ripristina",
 		backup: "Backup",
@@ -436,6 +452,7 @@ const it = {
 			"Naviga a qualsiasi passo del flusso di lavoro in qualsiasi momento.",
 		title_toggle_mode: "Cambio modalità",
 		description_toggle_mode: "Passa tra modalità Esperto e Base.",
+		description_choose_layout: "Scegli la vista di Ekos in Impostazioni › Preferenze: Base o Unificata.",
 
 		title_paa_controls: "Controlli allineamento polare",
 		description_paa_controls:
@@ -1843,6 +1860,7 @@ const it = {
 			east: "Est",
 			mount_rotation: "Rotazione montatura",
 			refresh: "Aggiorna",
+			move_star: "Sposta stella",
 			getting_closer: "Ti stai avvicinando",
 			moving_away: "Ti stai allontanando",
 			waiting_for_update: "In attesa del prossimo aggiornamento",
@@ -2334,6 +2352,7 @@ const it = {
 		sounds: "Suoni",
 		cloud_storage: "Archiviazione cloud",
 		preferences: "Preferenze",
+		ekos_layout: "Vista di Ekos",
 		floating_stella: "Assistente Stella",
 
 		limit_cloud_storage:
@@ -3147,6 +3166,18 @@ const it = {
 				"Riesegui subito un lavoro interrotto, dopo l'attesa impostata sotto, se i suoi vincoli lo permettono ancora.",
 			reschedule_errors:
 				"Riesegui anche i lavori terminati con un errore, non solo quelli interrotti, secondo la scelta sopra. Il numero è l'attesa in secondi prima che un lavoro interrotto o fallito possa ripartire.",
+		},
+		mount: {
+			train:
+				"Il treno ottico di cui questa pagina imposta la montatura. I puntamenti, i limiti e il capovolgimento al meridiano valgono per quella montatura.",
+			time_source:
+				"Da dove arrivano data e ora della montatura. KStars: KStars invia il suo orologio alla montatura quando si collega. La montatura: KStars prende invece data e ora della montatura (o del suo GPS). Togli la spunta perché KStars e la montatura non sincronizzino affatto l'ora.",
+			location_source:
+				"Da dove arriva la posizione del sito. KStars: KStars invia la sua posizione alla montatura quando si collega. La montatura: KStars prende invece la posizione della montatura (o del suo GPS). Togli la spunta perché KStars e la montatura non sincronizzino affatto la posizione.",
+			alt_limits:
+				"L'altezza minima e massima, in gradi sopra l'orizzonte, a cui la montatura può puntare. Ekos rifiuta un puntamento verso un oggetto fuori da questi limiti e ferma la montatura se li supera muovendosi o inseguendo.",
+			ha_limit:
+				"Fin dove, in ore, la montatura può inseguire oltre il meridiano. Lì Ekos ferma la montatura e spegne l'inseguimento, così il telescopio non urta la colonna. Impostalo più tardi del capovolgimento al meridiano, altrimenti la montatura si ferma prima di potersi capovolgere.",
 		},
 	},
 };

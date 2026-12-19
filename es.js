@@ -105,6 +105,22 @@ const es = {
 		history: "Historial",
 		basic: "Básico",
 		expert: "Experto",
+		unified: "Unificado",
+		rotator: "Rotador",
+		switch_camera: "Cambiar de cámara (tren óptico)",
+		switch_camera_busy: "Detenga la captura para cambiar de cámara",
+		card_settings: "Ajustes de {0}",
+		show_cards: "Mostrar tarjetas",
+		hide_cards: "Ocultar tarjetas",
+		graphs: "Gráficos",
+		prep: "Prep.",
+		run: "Activo",
+		stage: "Etapa",
+		total_error: "Error total",
+		altitude_error: "Error de altitud",
+		azimuth_error: "Error de acimut",
+		stop_capture_title: "¿Detener la captura?",
+		stop_capture_body: "Se pierde la foto en curso. Las fotos ya tomadas se conservan.",
 		position: "Posición",
 		restore: "Restore",
 		backup: "Backup",
@@ -441,6 +457,7 @@ const es = {
 			"Navegue a cualquier paso del flujo de trabajo en cualquier momento.",
 		title_toggle_mode: "Cambiar modo",
 		description_toggle_mode: "Cambiar entre los modos Experto y Básico.",
+		description_choose_layout: "Elija la vista de Ekos en Configuración › Preferencias: Básico o Unificado.",
 
 		title_paa_controls: "Controles de alineación polar",
 		description_paa_controls: "Alternar alineación polar y aparcar montura",
@@ -1843,6 +1860,7 @@ const es = {
 			east: "Este",
 			mount_rotation: "Rotacion Montura",
 			refresh: "Refresco",
+			move_star: "Mover estrella",
 			getting_closer: "Acercándose",
 			moving_away: "Alejándose",
 			waiting_for_update: "Esperando la próxima actualización",
@@ -2331,6 +2349,7 @@ const es = {
 		sounds: "Sonidos",
 		cloud_storage: "Almacenamiento en la Nube",
 		preferences: "Preferencias",
+		ekos_layout: "Vista de Ekos",
 		floating_stella: "Asistente Stella",
 
 		limit_cloud_storage:
@@ -3149,6 +3168,18 @@ const es = {
 				"Volver a ejecutar un trabajo abortado enseguida, tras la espera fijada abajo, si sus restricciones aún lo permiten.",
 			reschedule_errors:
 				"Volver a ejecutar también los trabajos que terminaron con error, no solo los abortados, según la opción de arriba. El número es la espera en segundos antes de que un trabajo abortado o fallido pueda volver a ejecutarse.",
+		},
+		mount: {
+			train:
+				"El tren óptico cuya montura configura esta página. Los apuntados, los límites y el giro por paso del meridiano se aplican a esa montura.",
+			time_source:
+				"De dónde vienen la fecha y la hora de la montura. KStars: KStars envía su reloj a la montura al conectar. La montura: KStars toma en su lugar la fecha y la hora de la montura (o de su GPS). Desmarque la casilla para que KStars y la montura no sincronicen la hora en absoluto.",
+			location_source:
+				"De dónde viene la ubicación del sitio. KStars: KStars envía su ubicación a la montura al conectar. La montura: KStars toma en su lugar la ubicación de la montura (o de su GPS). Desmarque la casilla para que KStars y la montura no sincronicen la ubicación en absoluto.",
+			alt_limits:
+				"La altitud más baja y más alta, en grados sobre el horizonte, a la que puede apuntar la montura. Ekos rechaza un apuntado a un objetivo fuera de ellas y detiene la montura si se mueve o sigue más allá.",
+			ha_limit:
+				"Hasta dónde, en horas, puede seguir la montura pasado el meridiano. Al llegar, Ekos detiene la montura y apaga el seguimiento para que el telescopio no choque con el pilar. Póngalo más tarde que el giro por paso del meridiano, o la montura se detendrá antes de poder girar.",
 		},
 	},
 };

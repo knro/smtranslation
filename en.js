@@ -105,6 +105,22 @@ const en = {
 		history: "History",
 		basic: "Basic",
 		expert: "Expert",
+		unified: "Unified",
+		rotator: "Rotator",
+		switch_camera: "Switch camera (optical train)",
+		switch_camera_busy: "Stop capturing to switch the camera",
+		card_settings: "{0} settings",
+		show_cards: "Show cards",
+		hide_cards: "Hide cards",
+		graphs: "Graphs",
+		prep: "Prep",
+		run: "Run",
+		stage: "Stage",
+		total_error: "Total error",
+		altitude_error: "Altitude error",
+		azimuth_error: "Azimuth error",
+		stop_capture_title: "Stop capturing?",
+		stop_capture_body: "The photo being taken is lost. Photos already taken stay saved.",
 		position: "Position",
 		restore: "Restore",
 		backup: "Backup",
@@ -436,6 +452,7 @@ const en = {
 		description_basic_controls: "Navigate to any workflow step at any time.",
 		title_toggle_mode: "Mode Switch",
 		description_toggle_mode: "Switch between Expert & Basic modes.",
+		description_choose_layout: "Choose the Ekos layout in Settings › Preferences: Basic or Unified.",
 
 		title_paa_controls: "Polar Alignment controls",
 		description_paa_controls:
@@ -1858,6 +1875,7 @@ const en = {
 			east: "East",
 			mount_rotation: "Mount Rotation",
 			refresh: "Refresh",
+			move_star: "Move Star",
 			getting_closer: "Getting closer",
 			moving_away: "Moving away",
 			waiting_for_update: "Waiting for next update",
@@ -2336,6 +2354,7 @@ const en = {
 		sounds: "Sounds",
 		cloud_storage: "Cloud Storage",
 		preferences: "Preferences",
+		ekos_layout: "Ekos layout",
 		floating_stella: "Stella Assistant",
 
 		limit_cloud_storage:
@@ -3186,6 +3205,18 @@ const en = {
 				"Run an aborted job again right away, after the delay set below, if its constraints still allow it.",
 			reschedule_errors:
 				"Also run jobs that ended with an error again, not only aborted ones, as chosen above. The number is how many seconds to wait before an aborted or failed job may run again.",
+		},
+		mount: {
+			train:
+				"The optical train whose mount this page sets up. Slews, the limits and the meridian flip apply to that mount.",
+			time_source:
+				"Where the mount's date and time come from. KStars: KStars sends its clock to the mount when it connects. The mount: KStars takes the mount's (or its GPS's) date and time instead. Uncheck the box to keep KStars and the mount from syncing the time at all.",
+			location_source:
+				"Where the site's location comes from. KStars: KStars sends its location to the mount when it connects. The mount: KStars takes the mount's (or its GPS's) location instead. Uncheck the box to keep KStars and the mount from syncing the location at all.",
+			alt_limits:
+				"The lowest and highest altitude, in degrees above the horizon, the mount may point at. Ekos refuses a slew to a target outside them, and stops the mount if it moves or tracks past them.",
+			ha_limit:
+				"How far past the meridian, in hours, the mount may track. When it gets there, Ekos stops the mount and turns tracking off so the telescope does not hit the pier. Set it later than the meridian flip, or the mount stops before it can flip.",
 		},
 	},
 };

@@ -105,6 +105,22 @@ const fr = {
 		history: "Historique",
 		basic: "Basique",
 		expert: "Expert",
+		unified: "Unifié",
+		rotator: "Rotateur",
+		switch_camera: "Changer de caméra (train optique)",
+		switch_camera_busy: "Arrêtez la capture pour changer de caméra",
+		card_settings: "Paramètres : {0}",
+		show_cards: "Afficher les cartes",
+		hide_cards: "Masquer les cartes",
+		graphs: "Graphiques",
+		prep: "Prép.",
+		run: "Actif",
+		stage: "Étape",
+		total_error: "Erreur totale",
+		altitude_error: "Erreur d'altitude",
+		azimuth_error: "Erreur d'azimut",
+		stop_capture_title: "Arrêter la capture ?",
+		stop_capture_body: "La photo en cours est perdue. Les photos déjà prises restent enregistrées.",
 		position: "Position",
 		restore: "Restore",
 		backup: "Backup",
@@ -438,6 +454,7 @@ const fr = {
 			"Naviguez vers n'importe quelle étape du flux de travail à tout moment.",
 		title_toggle_mode: "Changer de mode",
 		description_toggle_mode: "Basculer entre les modes Expert et Basique.",
+		description_choose_layout: "Choisissez la disposition d'Ekos dans Paramètres › Préférences : Basique ou Unifié.",
 
 		title_paa_controls: "Contrôles d'alignement polaire",
 		description_paa_controls:
@@ -1833,6 +1850,7 @@ const fr = {
 			east: "Est",
 			mount_rotation: "Rotation de la Monture",
 			refresh: "Rafraîchir",
+			move_star: "Déplacer l'étoile",
 			getting_closer: "Vous vous rapprochez",
 			moving_away: "Vous vous éloignez",
 			waiting_for_update: "En attente de la prochaine mise à jour",
@@ -2299,6 +2317,7 @@ const fr = {
 		sounds: "Activer le Son",
 		cloud_storage: "Stockage en ligne",
 		preferences: "Préférences",
+		ekos_layout: "Disposition d'Ekos",
 		floating_stella: "Assistant Stella",
 
 		limit_cloud_storage:
@@ -3113,6 +3132,18 @@ const fr = {
 				"Relancer immédiatement une tâche abandonnée, après le délai réglé ci-dessous, si ses contraintes le permettent encore.",
 			reschedule_errors:
 				"Relancer aussi les tâches terminées en erreur, pas seulement celles abandonnées, selon le choix ci-dessus. Le nombre est le délai en secondes avant qu'une tâche abandonnée ou en erreur puisse reprendre.",
+		},
+		mount: {
+			train:
+				"Le train optique dont cette page règle la monture. Les pointages, les limites et le retournement au méridien s'appliquent à cette monture.",
+			time_source:
+				"D'où viennent la date et l'heure de la monture. KStars : KStars envoie son horloge à la monture à la connexion. La monture : KStars prend plutôt la date et l'heure de la monture (ou de son GPS). Décochez la case pour que KStars et la monture ne synchronisent pas du tout l'heure.",
+			location_source:
+				"D'où vient la position du site. KStars : KStars envoie sa position à la monture à la connexion. La monture : KStars prend plutôt la position de la monture (ou de son GPS). Décochez la case pour que KStars et la monture ne synchronisent pas du tout la position.",
+			alt_limits:
+				"L'altitude la plus basse et la plus haute, en degrés au-dessus de l'horizon, que la monture peut viser. Ekos refuse un pointage vers une cible hors de ces limites et arrête la monture si elle les dépasse en mouvement ou en suivi.",
+			ha_limit:
+				"Jusqu'où, en heures, la monture peut suivre au-delà du méridien. Arrivé là, Ekos arrête la monture et coupe le suivi pour que le télescope ne heurte pas le pied. Réglez-le plus tard que le retournement au méridien, sinon la monture s'arrête avant de pouvoir se retourner.",
 		},
 	},
 };
