@@ -2641,6 +2641,9 @@ const en = {
 		clear_chat: "Clear chat",
 		clear_chat_confirm:
 			"This will permanently delete your conversation history with Stella.",
+		memory_line: "Older messages cleared from cache",
+		clear_memory: "Clear memory",
+		clear_memory_failure: "Could not clear Stella's memory",
 		try_asking: "Try asking",
 		show_suggestions: "Show suggestions",
 		thinking: "Stella is thinking…",

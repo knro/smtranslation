@@ -565,6 +565,12 @@ const context = {
 	// Stella
 	"stella.ekos_expert_only":
 		"Stella's reply when the user asks it to open an Ekos page (e.g. the Dark Library) while Ekos is in Basic mode, which has none of them. \"Expert\" is the Basic / Expert mode switch in the Ekos header (general.expert): use the same word.",
+	"stella.memory_line":
+		"Label on a thin red line in the Stella chat. It sits above the oldest message Stella still remembers (its memory of the chat). Messages above the line stay on screen, but Stella no longer uses them when it answers. \"Cache\" is that memory. One short line.",
+	"stella.clear_memory":
+		"Button in the Stella chat header and menu. It makes Stella forget the chat so far, and the red line (stella.memory_line) moves below the last message. The messages stay on screen; stella.clear_chat is the one that deletes them. Very short (about 15 characters).",
+	"stella.clear_memory_failure":
+		"Error notification when pressing Clear memory (stella.clear_memory) fails, for example with no connection. Stella is the assistant's name: keep it untranslated. One short sentence.",
 };
 
 export default context;
