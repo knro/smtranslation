@@ -40,6 +40,46 @@ const context = {
 		"Tooltip beside \"Max. HA (hours)\" in Ekos' Mount settings page: the hour angle past the meridian at which Ekos stops the mount.",
 	"general.graphs":
 		"Label under an icon at the bottom of Unified mode's right-hand rail: shows or hides a small panel over the image with the Align, Focus or Guide module's latest frame and its graph (error plot, HFR curve, drift chart). Short, one word if possible.",
+	"general.accessories":
+		"Label under an icon in Unified mode's right-hand rail, and the title of the page it opens: the controls of the rig's extra devices (dome, dust cap, light box, polar aligner, relays). One word, short (about 12 characters).",
+	"ekos.relays.heading":
+		"Title of a card on the Accessories page: the outputs of a relay board (e.g. Waveshare, Dragonfly) that switch power or other equipment on and off. Short (about 15 characters).",
+	"ekos.relays.pulse":
+		"Button on the Relays card; the time follows in brackets, e.g. \"Pulse (500 ms)\": turns the output on for that time only. Very short (about 10 characters).",
+	"ekos.relays.turn_off":
+		"The same button while the output is on: turns it off now. A verb, short (about 12 characters).",
+	"ekos.relays.unknown":
+		"Under a relay's name on the Relays card: the device has not told yet whether the output is on or off. Short (about 25 characters).",
+	"ekos.relays.failed":
+		"Under a relay's name on the Relays card: the device refused the last switch. Short (about 30 characters).",
+	"ekos.relays.roof_note":
+		"Under a relay's name on the Relays card, in place of using its switch: the observatory's roof driver uses this output, so the roof is moved from the Dome card (ekos.collapse_dome) of the same page. Short (about 45 characters).",
+	"ekos.relays.pulse_time":
+		"Label of a number field while the Relays card is edited: how long the output stays on, in milliseconds. Short (about 15 characters).",
+	"ekos.relays.pulse_note":
+		"Note under those fields; 0 is the value to enter for an output that stays on until it is turned off. Two short sentences.",
+	"ekos.relays.ask":
+		"Label of a check box while the Relays card is edited: show a question before this relay is switched on or off. Short (about 25 characters).",
+	"ekos.relays.confirm_on":
+		"Title of a question with Cancel and Yes. {0}: the relay's name as the user wrote it, e.g. \"Mount power\".",
+	"ekos.relays.confirm_off":
+		"As ekos.relays.confirm_on, for turning it off.",
+	"ekos.polar_aligner.heading":
+		"Title of a card on the Accessories page and on the Polar Alignment card: a motorized base (e.g. MLAstro RPA, Avalon UPAS) that turns the mount in azimuth and altitude to correct its polar alignment. Short (about 20 characters).",
+	"ekos.polar_aligner.step":
+		"First option of a two-option switch on the Polar Aligner card: each tap on an arrow moves the device by the chosen step size. The other option is ekos.polar_aligner.hold. Very short (about 10 characters).",
+	"ekos.polar_aligner.hold":
+		"Second option of that switch: the device keeps moving while an arrow is held down (jogging). A verb, press and hold. Very short (about 12 characters).",
+	"ekos.polar_aligner.step_size":
+		"Label on the Polar Aligner card over the choice of how far one tap moves the device, as an angle (1', 5', 30', 1°). Short (about 18 characters).",
+	"ekos.polar_aligner.speed":
+		"Label on the Polar Aligner card of the device's motor speed; the unit follows in brackets when the device gives one. Short (about 15 characters).",
+	"ekos.polar_aligner.set_home":
+		"Button on the Polar Aligner card: makes the device's current position its home (zero) position. Home is a position of the motors, not the app's home page. Short (about 15 characters).",
+	"ekos.polar_aligner.return_home":
+		"Button beside ekos.polar_aligner.set_home: moves the device back to its home position. Short (about 15 characters).",
+	"ekos.polar_aligner.hold_note":
+		"Warning on the Polar Aligner card while ekos.polar_aligner.hold is chosen. To coast: the motors take a moment to stop, so the device moves on a little after the arrow is released. Two short sentences.",
 	"general.prep":
 		"Name under the middle of the Guide card's three status lights (Idle, Prep, Run): lit while the guider prepares (calibrates). Very short (about 6 characters), an abbreviation is fine.",
 	"general.run":
