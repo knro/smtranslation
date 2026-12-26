@@ -156,6 +156,7 @@
 		no_data_found: "未找到数据",
 		track: "跟踪",
 		jobs: "工作",
+		job_progress: "工作 {0}/{1}",
 		category: "类别",
 		profile: "档案",
 		arcmin: "角分",

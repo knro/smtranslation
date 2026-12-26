@@ -156,6 +156,7 @@ const de = {
 		no_data_found: "keine Daten gefunden",
 		track: "Nachführen",
 		jobs: "Aufträge",
+		job_progress: "Auftrag {0}/{1}",
 		category: "Kategorien",
 		profile: "Profil",
 		arcmin: "Bogenminuten",

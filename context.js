@@ -20,6 +20,8 @@ const context = {
 		"Shown instead of general.switch_camera while the arrow is disabled because the camera is capturing.",
 	"general.card_settings":
 		"Accessible name of the settings (tune) icon in a Unified mode card's title row: opens that module's settings page over the image. {0} is the module's name (Capture, Focus, Align, Guide, Scheduler).",
+	"general.job_progress":
+		"In the title row of Unified mode's Capture and Scheduler cards while a job runs: {0} is the running job's place in the list, {1} how many jobs there are (\"Job 2/3\"). Singular of general.jobs. Very short (about 10 characters): Capture adds the job's photos after it (\"Job 2/3 · 4/5\").",
 	"general.show_cards":
 		"Accessible name of the button on top of Unified mode's folded icon strip: opens the column of module cards (Capture, Focus, ...) over the image again.",
 	"general.hide_cards":

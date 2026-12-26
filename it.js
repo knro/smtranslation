@@ -155,6 +155,7 @@ const it = {
 		no_data_found: "Nessun dato trovato",
 		track: "Traccia",
 		jobs: "Lavori",
+		job_progress: "Lavoro {0}/{1}",
 		category: "Categorie",
 		profile: "Profilo",
 		arcmin: "arcmin",

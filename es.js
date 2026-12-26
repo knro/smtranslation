@@ -156,6 +156,7 @@ const es = {
 		no_data_found: "Datos no encontrados",
 		track: "Pista",
 		jobs: "Trabajos",
+		job_progress: "Trabajo {0}/{1}",
 		category: "Categorías",
 		profile: "Perfil",
 		arcmin: "arcmin",

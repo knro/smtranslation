@@ -156,6 +156,7 @@ const ja = {
 		no_data_found: "データなし",
 		track: "追尾",
 		jobs: "ジョブ",
+		job_progress: "ジョブ {0}/{1}",
 		category: "カテゴリー",
 		profile: "プロファイル",
 		arcmin: "arcmin",

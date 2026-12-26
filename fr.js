@@ -156,6 +156,7 @@ const fr = {
 		no_data_found: "Aucune donnée trouvée",
 		track: "Suivre",
 		jobs: "Tâches",
+		job_progress: "Tâche {0}/{1}",
 		category: "Catégories",
 		profile: "Profil",
 		arcmin: "arcmin",
