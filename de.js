@@ -1,5 +1,6 @@
 const de = {
 	general: {
+		more: "Mehr",
 		more_settings: "Weitere Einstellungen",
 		home: "Zuhause",
 		next: "Weiter",
@@ -110,8 +111,6 @@ const de = {
 		switch_camera: "Kamera wechseln (optischer Zug)",
 		switch_camera_busy: "Beenden Sie die Aufnahme, um die Kamera zu wechseln",
 		card_settings: "{0}-Einstellungen",
-		show_cards: "Karten einblenden",
-		hide_cards: "Karten ausblenden",
 		graphs: "Diagramme",
 		accessories: "Zubehör",
 		prep: "Vorb.",
@@ -1373,6 +1372,18 @@ const de = {
 		date_time: "Datum & Uhrzeit",
 	},
 	ekos: {
+		steps: {
+			polar: "Polar",
+			skipped: "Ausgelassen",
+			off_by: "{0} Abw.",
+			next_step: "Weiter: {0}",
+			show_log: "Protokoll zeigen",
+			purpose_polar: "Die Montierungsachse auf den Pol ausrichten. Nach dem Umstellen oder bei geänderter Last wiederholen.",
+			purpose_focus: "Die Sterne so scharf wie möglich stellen.",
+			purpose_align: "Das Ziel im Bild zentrieren.",
+			purpose_guide: "Das Ziel für lange Belichtungen ruhig halten.",
+			purpose_capture: "Die Fotos aufnehmen.",
+		},
 		heading: "Ekos",
 		tgl_mount: "Montieren",
 		tgl_solution_bar: "Lösungsleiste",

@@ -1,5 +1,6 @@
 ﻿﻿const cn = {
 	general: {
+		more: "更多",
 		more_settings: "更多设置",
 		home: "主页",
 		next: "下一项",
@@ -110,8 +111,6 @@
 		switch_camera: "切换相机（光路）",
 		switch_camera_busy: "停止拍摄后才能切换相机",
 		card_settings: "{0}设置",
-		show_cards: "显示卡片",
-		hide_cards: "隐藏卡片",
 		graphs: "图表",
 		accessories: "配件",
 		prep: "准备",
@@ -1327,6 +1326,18 @@
 		date_time: "日期和时间",
 	},
 	ekos: {
+		steps: {
+			polar: "极轴",
+			skipped: "已跳过",
+			off_by: "偏差 {0}",
+			next_step: "下一步：{0}",
+			show_log: "查看日志",
+			purpose_polar: "将赤道仪的极轴对准天极。移动赤道仪或更换负载后请重新校准。",
+			purpose_focus: "让星点尽可能清晰。",
+			purpose_align: "将目标置于画面中央。",
+			purpose_guide: "长时间曝光时保持目标稳定。",
+			purpose_capture: "开始拍摄照片。",
+		},
 		heading: "Ekos",
 		tgl_mount: "赤道仪",
 		tgl_solution_bar: "解析状态栏",

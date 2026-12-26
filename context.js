@@ -8,6 +8,8 @@
 
 const context = {
 	// Ekos Unified mode (3.5)
+	"general.more":
+		"Title of the folded section at the foot of a Focus, Align or Guide card in the Ekos tab: a few more fields and buttons. Not \"More settings\": a Settings button stands just above it and opens another page. One word (about 10 characters).",
 	"general.unified":
 		"Option of the Ekos layout setting (Settings › Preferences › Ekos layout): every Ekos module on one screen, a column of module cards beside the image. The other option is general.basic, the guided step-by-step mode. Very short (about 10 characters).",
 	"settings.ekos_layout":
@@ -20,12 +22,28 @@ const context = {
 		"Shown instead of general.switch_camera while the arrow is disabled because the camera is capturing.",
 	"general.card_settings":
 		"Accessible name of the settings (tune) icon in a Unified mode card's title row: opens that module's settings page over the image. {0} is the module's name (Capture, Focus, Align, Guide, Scheduler).",
+	"ekos.steps.polar":
+		"Polar Alignment's name under its round dial on the image's left edge (Unified mode): one word, about 9 characters at most.",
+	"ekos.steps.skipped":
+		"Under a module's dial: the user chose Skip for this step. About 12 characters at most.",
+	"ekos.steps.off_by":
+		"Under the Polar Alignment and Align dials once done: how far off the result is. {0} is an angle such as 0.8′ or 12″. About 12 characters at most.",
+	"ekos.steps.next_step":
+		"Title of the hint beside a dial that offers the next step of the night. {0} is the module's name (Focus, Align ...).",
+	"ekos.steps.show_log":
+		"Button under a problem (a module stopped by itself): opens Ekos' log.",
+	"ekos.steps.purpose_polar":
+		"What Polar Alignment is for, in the next step's hint. The load is what the mount carries: telescope and accessories. Do not say a permanent pier can skip it: a change of weight moves the axis there too.",
+	"ekos.steps.purpose_focus":
+		"What focusing is for, in the next step's hint: one short line.",
+	"ekos.steps.purpose_align":
+		"What Align (plate solving, then centering) is for, in the next step's hint: one short line.",
+	"ekos.steps.purpose_guide":
+		"What guiding is for, in the next step's hint: one short line.",
+	"ekos.steps.purpose_capture":
+		"What Capture is for, in the next step's hint: one short line.",
 	"general.job_progress":
 		"In the title row of Unified mode's Capture and Scheduler cards while a job runs: {0} is the running job's place in the list, {1} how many jobs there are (\"Job 2/3\"). Singular of general.jobs. Very short (about 10 characters): Capture adds the job's photos after it (\"Job 2/3 · 4/5\").",
-	"general.show_cards":
-		"Accessible name of the button on top of Unified mode's folded icon strip: opens the column of module cards (Capture, Focus, ...) over the image again.",
-	"general.hide_cards":
-		"Accessible name of the arrow button under Unified mode's module cards: folds the card column to a thin strip of icons so the whole image shows.",
 	"ekos.collapse_polar.move_star":
 		"Second choice of the polar alignment refresh's method on Unified mode's Polar Alignment card, beside \"Plate Solve\": the user moves a star to correct the error instead of the app plate-solving each frame (Ekos' \"Move Star & Calc Error\"). Short, it shares a two-option switch.",
 	"tourGuide.description_choose_layout":

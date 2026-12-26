@@ -1,5 +1,6 @@
 const it = {
 	general: {
+		more: "Altro",
 		home: "Home",
 		next: "Avanti",
 		ok: "OK",
@@ -109,8 +110,6 @@ const it = {
 		switch_camera: "Cambia fotocamera (treno ottico)",
 		switch_camera_busy: "Interrompi l'acquisizione per cambiare fotocamera",
 		card_settings: "Impostazioni {0}",
-		show_cards: "Mostra schede",
-		hide_cards: "Nascondi schede",
 		graphs: "Grafici",
 		accessories: "Accessori",
 		prep: "Prep.",
@@ -1383,6 +1382,18 @@ const it = {
 		date_time: "Data e ora",
 	},
 	ekos: {
+		steps: {
+			polar: "Polare",
+			skipped: "Saltato",
+			off_by: "errore {0}",
+			next_step: "Prossimo: {0}",
+			show_log: "Mostra il registro",
+			purpose_polar: "Punta l'asse della montatura verso il polo. Ripetilo se sposti la montatura o ne cambi il carico.",
+			purpose_focus: "Rendi le stelle il più nitide possibile.",
+			purpose_align: "Centra l'obiettivo nell'immagine.",
+			purpose_guide: "Tieni fermo l'obiettivo nelle lunghe esposizioni.",
+			purpose_capture: "Scatta le foto.",
+		},
 		heading: "Ekos",
 		tgl_mount: "MONTATURA",
 		tgl_solution_bar: "BARRA SOLUZIONE",

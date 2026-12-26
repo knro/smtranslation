@@ -1,5 +1,6 @@
 const en = {
 	general: {
+		more: "More",
 		more_settings: "More settings",
 		home: "Home",
 		next: "Next",
@@ -110,8 +111,6 @@ const en = {
 		switch_camera: "Switch camera (optical train)",
 		switch_camera_busy: "Stop capturing to switch the camera",
 		card_settings: "{0} settings",
-		show_cards: "Show cards",
-		hide_cards: "Hide cards",
 		graphs: "Graphs",
 		accessories: "Accessories",
 		prep: "Prep",
@@ -1393,6 +1392,18 @@ const en = {
 		date_time: "Date & Time",
 	},
 	ekos: {
+		steps: {
+			polar: "Polar",
+			skipped: "Skipped",
+			off_by: "{0} off",
+			next_step: "Next: {0}",
+			show_log: "Show the log",
+			purpose_polar: "Point the mount's axis at the pole. Do it again after moving the mount or changing its load.",
+			purpose_focus: "Get the stars as sharp as they go.",
+			purpose_align: "Center your target in the frame.",
+			purpose_guide: "Hold the target still for long exposures.",
+			purpose_capture: "Take the photos.",
+		},
 		heading: "Ekos",
 		tgl_mount: "MOUNT",
 		tgl_solution_bar: "SOLUTION BAR",

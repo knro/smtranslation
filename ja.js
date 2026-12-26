@@ -1,5 +1,6 @@
 const ja = {
 	general: {
+		more: "その他",
 		more_settings: "その他の設定",
 		home: "ホーム",
 		next: "次",
@@ -110,8 +111,6 @@ const ja = {
 		switch_camera: "カメラを切り替え（オプティカルトレイン）",
 		switch_camera_busy: "カメラを切り替えるには撮影を停止してください",
 		card_settings: "{0}の設定",
-		show_cards: "カードを表示",
-		hide_cards: "カードを隠す",
 		graphs: "グラフ",
 		accessories: "アクセサリー",
 		prep: "準備",
@@ -1355,6 +1354,18 @@ const ja = {
 		date_time: "日付と時刻",
 	},
 	ekos: {
+		steps: {
+			polar: "極軸",
+			skipped: "スキップ",
+			off_by: "誤差 {0}",
+			next_step: "次：{0}",
+			show_log: "ログを表示",
+			purpose_polar: "架台の極軸を天の極に向けます。架台を動かしたり、載せる機材を変えたりしたら、やり直してください。",
+			purpose_focus: "星をできるだけシャープにします。",
+			purpose_align: "ターゲットを画面の中央に合わせます。",
+			purpose_guide: "長時間露光のためにターゲットを追尾し続けます。",
+			purpose_capture: "写真を撮影します。",
+		},
 		heading: "Ekos",
 		tgl_mount: "架台",
 		tgl_solution_bar: "ソリューション バー",
