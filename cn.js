@@ -1103,6 +1103,15 @@
 			enter_new_password: "输入新密码",
 			confirm_new_password: "确认新密码"
 		},
+		two_step: {
+			title: "两步登录",
+			app_text: "打开您的身份验证器应用，输入其中显示的 EkosLive 验证码。",
+			app_label: "6 位验证码",
+			backup_text: "输入您保存的一个备用验证码。每个验证码只能使用一次。",
+			backup_label: "备用验证码",
+			use_backup: "使用备用验证码",
+			use_app: "使用身份验证器应用",
+		},
 		device_manager: {
 			alert_confirm_remove_title: "确认移除",
 			alert_confirm_remove_body: "确定移除该设备？",

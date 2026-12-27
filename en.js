@@ -1146,6 +1146,15 @@ const en = {
 			enter_new_password: "Enter new password",
 			confirm_new_password: "Confirm new password"
 		},
+		two_step: {
+			title: "Two-step sign-in",
+			app_text: "Open your authenticator app and type the code it shows for EkosLive.",
+			app_label: "6-digit code",
+			backup_text: "Type one of the backup codes you saved. Each code works once.",
+			backup_label: "Backup code",
+			use_backup: "Use a backup code",
+			use_app: "Use the authenticator app",
+		},
 		device_manager: {
 			alert_confirm_remove_title: "Confirm Removal",
 			alert_confirm_remove_body:

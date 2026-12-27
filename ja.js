@@ -1121,6 +1121,15 @@ const ja = {
 			enter_new_password: "新しいパスワードを入力",
 			confirm_new_password: "新しいパスワードを確認"
 		},
+		two_step: {
+			title: "2段階サインイン",
+			app_text: "認証アプリを開き、EkosLive 用に表示されているコードを入力してください。",
+			app_label: "6桁のコード",
+			backup_text: "保存したバックアップコードを1つ入力してください。各コードは1回だけ使えます。",
+			backup_label: "バックアップコード",
+			use_backup: "バックアップコードを使う",
+			use_app: "認証アプリを使う",
+		},
 		device_manager: {
 			alert_confirm_remove_title: "削除の確認",
 			alert_confirm_remove_body: "このデバイスを削除してもよろしいですか?",
