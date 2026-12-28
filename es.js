@@ -1964,6 +1964,7 @@ const es = {
 			dde: "dDE",
 			arcsec: '"',
 			pix: "PIX",
+			pixel_scale: "Escala de píxel",
 			rot: "ROT",
 			fov: "FOV",
 		},

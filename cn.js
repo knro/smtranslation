@@ -1874,6 +1874,7 @@
 			dde: "赤纬偏差",
 			arcsec: '"',
 			pix: "像素",
+			pixel_scale: "像素比例",
 			rot: "旋转角",
 			fov: "视场",
 		},

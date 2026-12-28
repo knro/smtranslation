@@ -1929,6 +1929,7 @@ const ja = {
 			dde: "dDE",
 			arcsec: '"',
 			pix: "PIX",
+			pixel_scale: "ピクセルスケール",
 			rot: "ROT",
 			fov: "FOV",
 		},

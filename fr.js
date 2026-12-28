@@ -1958,6 +1958,7 @@ const fr = {
 			dde: "dDE",
 			arcsec: '"',
 			pix: "PIX",
+			pixel_scale: "Échantillonnage",
 			rot: "ROT",
 			fov: "FOV",
 			error: "Erreur",

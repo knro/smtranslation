@@ -292,6 +292,9 @@ const context = {
 	"ekos.collapse_camera.rotator_control.pa_east_of_north":
 		"Abbreviation for \"East of North\", shown as \"PA · E of N\" in the middle of the rotator dial: the position angle is measured from north towards east. Very short (about 8 characters).",
 
+	"ekos.solution_bar.pixel_scale":
+		"Label above a small tile on the Ekos tab's Align card, beside Rotation and FOV: how much sky one camera pixel covers, e.g. 2.35\"/px (arcseconds per pixel). Use the term astrophotographers use. Short (about 15 characters), or the tiles wrap to two rows.",
+
 	// Community > Bookings > Messages: conversations between EkosLive users
 	"community.messages.messages":
 		"Third tab of Community > Bookings, next to My Bookings and My Observatories: the user's conversations with other EkosLive users. Short (about 15 characters).",
