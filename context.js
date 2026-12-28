@@ -625,6 +625,46 @@ const context = {
 	// Stella
 	"stella.ekos_expert_only":
 		"Stella's reply when the user asks it to open an Ekos page (e.g. the Dark Library) while Ekos is in Basic mode, which has none of them. \"Expert\" is the Basic / Expert mode switch in the Ekos header (general.expert): use the same word.",
+
+	// Sky map: Schedule (3.5)
+	"ekos.scheduler.target_notice.blocked_title":
+		"Title of the notice at the foot of the Sky map or Targets after Schedule was tapped on a target: the target was not added, the line under it says why. {0} is the target's name, such as M 31. Short, two lines at most.",
+	"ekos.scheduler.target_notice.ready_title":
+		"Title of the notice at the foot of the Sky map or Targets after Schedule was tapped on a target: the target is filled in the Scheduler's form, but no job is added yet. {0} is the target's name. Short.",
+	"ekos.scheduler.target_notice.adding_title":
+		"Title of the notice at the foot of the Sky map or Targets after Schedule was tapped on a target, for the moment until KStars confirms it. {0} is the target's name. Short.",
+	"ekos.scheduler.target_notice.added_title":
+		"Title of the notice at the foot of the Sky map or Targets after Schedule was tapped on a target, once KStars has its job. {0} is the target's name. Short.",
+	"ekos.scheduler.target_notice.failed_title":
+		"Title of the notice at the foot of the Sky map or Targets after Schedule was tapped on a target, when KStars added no job. {0} is the target's name. Keep KStars untranslated. Short.",
+	"ekos.scheduler.target_notice.blocked_offline":
+		"Under target_notice.blocked_title: why. Keep KStars untranslated. One short sentence.",
+	"ekos.scheduler.target_notice.blocked_access":
+		"Under target_notice.blocked_title: why, for a renter whose access to the rig leaves out the Scheduler. One short sentence.",
+	"ekos.scheduler.target_notice.blocked_running":
+		"Under target_notice.blocked_title: why, and what to do. A job is a target with its sequence (ekos.scheduler.add_job). Two short sentences.",
+	"ekos.scheduler.target_notice.needs_sequence":
+		"Under target_notice.ready_title when no sequence file is chosen. The button target_notice.choose_sequence stands under it. One sentence.",
+	"ekos.scheduler.target_notice.with_sequence":
+		"Under target_notice.ready_title when a sequence file is chosen. {0} is its file name, such as Ha_300s.esq. The button ekos.scheduler.add_job stands under it.",
+	"ekos.scheduler.target_notice.no_answer":
+		"Under target_notice.failed_title when KStars gave no reason. Its log is Ekos' log. Two short sentences.",
+	"ekos.scheduler.target_notice.place":
+		"First part of the line under target_notice.added_title: the new job's place in the Scheduler's list. {0} is its place, {1} how many jobs there are. The line's parts are joined by a middle dot.",
+	"ekos.scheduler.target_notice.captures":
+		"Part of the line under target_notice.added_title, after a middle dot: what the job captures. {0} is a sequence file's name. Lower case where the language allows.",
+	"ekos.scheduler.target_notice.starts":
+		"Part of the line under target_notice.added_title, after a middle dot: when the job starts. {0} is a date and time, such as 16/12 18:10. Lower case where the language allows.",
+	"ekos.scheduler.target_notice.press_start":
+		"Last part of the line under target_notice.added_title, after a middle dot: nothing runs until the user starts the Scheduler in the Ekos tab. Use the Start button's word (general.start). Lower case where the language allows.",
+	"ekos.scheduler.target_notice.choose_sequence":
+		"Button of target_notice.ready_title: opens the Scheduler in the Ekos tab, where the sequence file is chosen. Short (about 20 characters).",
+	"ekos.scheduler.target_notice.change_sequence":
+		"Button of target_notice.ready_title when a sequence file is already chosen: opens the Scheduler to choose another. Short (about 20 characters).",
+	"ekos.scheduler.target_notice.undo":
+		"Button of target_notice.added_title: takes the job just added out of the Scheduler again. One word (about 12 characters).",
+	"ekos.scheduler.target_notice.show_jobs":
+		"Button of target_notice.added_title: opens the Ekos tab with its Jobs panel. Short (about 16 characters).",
 };
 
 export default context;
