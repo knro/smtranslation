@@ -721,6 +721,26 @@ const context = {
 		"Settings, Push Notification page (Pushover, a separate phone app that receives the alerts). Shown when there is no answer from ekoslive.com.",
 	"ekosLivePro.pushover.error_test":
 		"Settings, Push Notification page (Pushover, a separate phone app that receives the alerts). Shown when a test sent with the button failed.",
+	"ekosLivePro.pushover.this_device":
+		"Settings, Push Notification page (alerts on this phone or tablet by the StellarMate App itself, or by Pushover, a separate phone app). Label of the switch at the top that turns alerts in this app on or off. The device is the phone or tablet the app runs on.",
+	"ekosLivePro.pushover.use_pushover":
+		"Settings, Push Notification page (alerts on this phone or tablet by the StellarMate App itself, or by Pushover, a separate phone app). Button that shows how to set up Pushover.",
+	"ekosLivePro.pushover.pushover_hint":
+		"Settings, Push Notification page (alerts on this phone or tablet by the StellarMate App itself, or by Pushover, a separate phone app). Under the heading Pushover, above the button use_pushover, while alerts come without it.",
+	"ekosLivePro.pushover.send_by":
+		"Settings, Push Notification page (alerts on this phone or tablet by the StellarMate App itself, or by Pushover, a separate phone app). Heading above the choices by_app, Pushover and by_both, shown when both are set up.",
+	"ekosLivePro.pushover.by_app":
+		"Settings, Push Notification page (alerts on this phone or tablet by the StellarMate App itself, or by Pushover, a separate phone app). Choice under send_by: the StellarMate App.",
+	"ekosLivePro.pushover.by_both":
+		"Settings, Push Notification page (alerts on this phone or tablet by the StellarMate App itself, or by Pushover, a separate phone app). Choice under send_by: this app and Pushover.",
+	"ekosLivePro.pushover.by_hint":
+		"Settings, Push Notification page (alerts on this phone or tablet by the StellarMate App itself, or by Pushover, a separate phone app). Small note under the choices of send_by.",
+	"ekosLivePro.pushover.open_settings":
+		"Settings, Push Notification page (alerts on this phone or tablet by the StellarMate App itself, or by Pushover, a separate phone app). Button under error_permission that opens the phone's own settings of the app.",
+	"ekosLivePro.pushover.error_permission":
+		"Settings, Push Notification page (alerts on this phone or tablet by the StellarMate App itself, or by Pushover, a separate phone app). Shown when the phone's settings do not let StellarMate show notifications.",
+	"ekosLivePro.pushover.error_device":
+		"Settings, Push Notification page (alerts on this phone or tablet by the StellarMate App itself, or by Pushover, a separate phone app). Shown when alerts could not be turned on with this_device.",
 };
 
 export default context;
