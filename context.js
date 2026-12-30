@@ -668,6 +668,59 @@ const context = {
 		"Button of target_notice.added_title: takes the job just added out of the Scheduler again. One word (about 12 characters).",
 	"ekos.scheduler.target_notice.show_jobs":
 		"Button of target_notice.added_title: opens the Ekos tab with its Jobs panel. Short (about 16 characters).",
+
+	"ekosLivePro.pushover.intro":
+		"Settings, Push Notification page (Pushover, a separate phone app that receives the alerts). The page's first line.",
+	"ekosLivePro.pushover.step_install":
+		"Settings, Push Notification page (Pushover, a separate phone app that receives the alerts). First setup step, above the button that opens pushover.net. Pushover is a paid app: free trial, then paid once.",
+	"ekosLivePro.pushover.get_pushover":
+		"Settings, Push Notification page (Pushover, a separate phone app that receives the alerts). Button that opens pushover.net.",
+	"ekosLivePro.pushover.step_key":
+		"Settings, Push Notification page (Pushover, a separate phone app that receives the alerts). Second setup step, above the key field. \"User key\" is Pushover's own term.",
+	"ekosLivePro.pushover.save_and_test":
+		"Settings, Push Notification page (Pushover, a separate phone app that receives the alerts). Button under the key field: saves the key, then sends a test alert.",
+	"ekosLivePro.pushover.connected":
+		"Settings, Push Notification page (Pushover, a separate phone app that receives the alerts). Shown once a key is saved. {0} is the key's last 4 characters.",
+	"ekosLivePro.pushover.send_alerts":
+		"Settings, Push Notification page (Pushover, a separate phone app that receives the alerts). Switch that turns all alerts on or off.",
+	"ekosLivePro.pushover.what_to_send":
+		"Settings, Push Notification page (Pushover, a separate phone app that receives the alerts). Heading above the choices failures, problems and everything.",
+	"ekosLivePro.pushover.failures":
+		"Settings, Push Notification page (Pushover, a separate phone app that receives the alerts). Choice: the fewest alerts.",
+	"ekosLivePro.pushover.failures_hint":
+		"Settings, Push Notification page (Pushover, a separate phone app that receives the alerts). Explains the failures choice. The Scheduler is the Ekos module that runs jobs.",
+	"ekosLivePro.pushover.problems":
+		"Settings, Push Notification page (Pushover, a separate phone app that receives the alerts). Choice: failures plus warnings and errors.",
+	"ekosLivePro.pushover.problems_hint":
+		"Settings, Push Notification page (Pushover, a separate phone app that receives the alerts). Explains the problems choice, which adds to the one above it.",
+	"ekosLivePro.pushover.everything":
+		"Settings, Push Notification page (Pushover, a separate phone app that receives the alerts). Choice: the most alerts.",
+	"ekosLivePro.pushover.everything_hint":
+		"Settings, Push Notification page (Pushover, a separate phone app that receives the alerts). Explains the everything choice, which adds to the one above it.",
+	"ekosLivePro.pushover.custom":
+		"Settings, Push Notification page (Pushover, a separate phone app that receives the alerts). Shown when the switches on the website match none of the three choices.",
+	"ekosLivePro.pushover.send_test":
+		"Settings, Push Notification page (Pushover, a separate phone app that receives the alerts). Button.",
+	"ekosLivePro.pushover.change_key":
+		"Settings, Push Notification page (Pushover, a separate phone app that receives the alerts). Button that shows the key field again.",
+	"ekosLivePro.pushover.online_note":
+		"Settings, Push Notification page (Pushover, a separate phone app that receives the alerts). Small note at the foot of the page.",
+	"ekosLivePro.pushover.test_title":
+		"Settings, Push Notification page (Pushover, a separate phone app that receives the alerts). Title of the test alert, on the phone.",
+	"ekosLivePro.pushover.test_message":
+		"Settings, Push Notification page (Pushover, a separate phone app that receives the alerts). Text of the test alert, on the phone.",
+	"ekosLivePro.pushover.test_sent":
+		"Settings, Push Notification page (Pushover, a separate phone app that receives the alerts). Shown after the test was sent.",
+	"ekosLivePro.pushover.saved_test_failed":
+		"Settings, Push Notification page (Pushover, a separate phone app that receives the alerts). Shown when the key was saved but the test failed.",
+	"ekosLivePro.pushover.error_key":
+		"Settings, Push Notification page (Pushover, a separate phone app that receives the alerts). Shown when Pushover refuses the key: mistyped, or no phone is signed in to that Pushover account.",
+	"ekosLivePro.pushover.error_sign_in":
+		"Settings, Push Notification page (Pushover, a separate phone app that receives the alerts). Shown when EkosLive refuses the account's sign-in.",
+	"ekosLivePro.pushover.error_network":
+		"Settings, Push Notification page (Pushover, a separate phone app that receives the alerts). Shown when there is no answer from ekoslive.com.",
+	"ekosLivePro.pushover.error_test":
+		"Settings, Push Notification page (Pushover, a separate phone app that receives the alerts). Shown when a test sent with the button failed.",
 };
 
 export default context;
