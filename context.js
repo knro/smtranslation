@@ -203,6 +203,108 @@ const context = {
 	"community.booking.free_hours":
 		"Title above buttons listing the stretches of the night still free after other bookings, such as \"7:00 PM - 9:00 PM\". Tapping one moves the hours slider into it. Short.",
 
+	// Community: paid rentals, imaging jobs, reviews and chat files
+	"community.booking.status_awaiting_payment":
+		"Status of a booking the owner approved and the renter has not paid yet. Short, shown in a small pill.",
+	"community.booking.imaging_job":
+		"A kind of rental: the observatory takes photos for the renter by itself, and the renter never controls the equipment. Shown as a label.",
+	"community.booking.takes_imaging_jobs":
+		"Mark on an observatory card, and the name of the filter that lists only such observatories. See community.booking.imaging_job. Short.",
+	"community.booking.job_photos":
+		"{0} is how many photos were taken so far, {1} how many were ordered.",
+	"community.booking.job_expected":
+		"{0} is a date and time.",
+	"community.booking.reviews_average":
+		"Average stars and, in brackets, the number of reviews, e.g. \"4.5 of 5 (12)\".",
+	"community.booking.session_ending":
+		"Warning to somebody using a rented observatory. {0} is a number from 1 to 10.",
+	"community.messages.file_too_big":
+		"{0} is a number of megabytes.",
+	"community.messages.file_removed":
+		"{0} is a file name. Chat files are deleted after 12 months.",
+	"community.booking.status_completed":
+		"Status of a booking whose time is over. Short, shown in a small pill.",
+	"community.booking.pay_renter":
+		"To the person who rents an observatory, on the booking page, above the pay_on_website button.",
+	"community.booking.pay_owner":
+		"To the observatory's owner, on the booking page, while the renter has not paid yet.",
+	"community.booking.pay_on_website":
+		"Button that opens the website ekoslive.com, where the renter pays.",
+	"community.booking.open_website":
+		"Button that opens this booking on the website ekoslive.com.",
+	"community.booking.job_about_owner":
+		"To the observatory's owner, on the page of a booking that is an imaging job.",
+	"community.booking.job_about_renter":
+		"To the renter, on the page of a booking that is an imaging job.",
+	"community.booking.job_approve_on_website":
+		"To the owner, in place of the Approve button's action, until they looked at the job in their schedule on the website.",
+	"community.booking.job_load_failed":
+		"Shown on the booking page in place of the imaging job's progress.",
+	"community.booking.job_state_waiting":
+		"State of an imaging job: approved, the observatory's equipment has not taken it yet.",
+	"community.booking.job_state_queued":
+		"State of an imaging job: the observatory has it and will start by itself.",
+	"community.booking.job_state_running":
+		"State of an imaging job: photos are being taken now.",
+	"community.booking.job_state_closing":
+		"State of an imaging job: the photos are taken, the observatory parks and closes.",
+	"community.booking.job_state_done":
+		"State of an imaging job: finished.",
+	"community.booking.job_state_failed":
+		"State of an imaging job: it ended without a single photo.",
+	"community.booking.job_on_hold":
+		"State of an imaging job: stopped for now by bad weather, it goes on later.",
+	"community.booking.reviews":
+		"Title of the section with what renters wrote about an observatory.",
+	"community.booking.no_reviews":
+		"In the reviews section of an observatory without reviews.",
+	"community.booking.reviews_failed":
+		"In the reviews section, when loading failed.",
+	"community.booking.more_reviews":
+		"Button under the reviews that loads older ones.",
+	"community.booking.review_title":
+		"Title of the card where a renter rates the observatory with stars after the rental.",
+	"community.booking.your_review":
+		"Title of the same card once the review is sent; shows what the user wrote.",
+	"community.booking.review_placeholder":
+		"Hint in the empty text box of a review.",
+	"community.booking.review_public":
+		"Under the review text box, before sending.",
+	"community.booking.send_review":
+		"Button that publishes the review.",
+	"community.booking.answer_failed":
+		"Error after sending a review or the survey failed.",
+	"community.booking.survey_title":
+		"Title of a short private survey after a rental.",
+	"community.booking.survey_happy_renter":
+		"Survey question to the renter, answered with Yes or No.",
+	"community.booking.survey_happy_owner":
+		"Survey question to the observatory's owner, answered with Yes or No.",
+	"community.booking.survey_issues":
+		"Label of the survey's text box.",
+	"community.booking.survey_private":
+		"Under the survey, before sending.",
+	"community.booking.survey_send":
+		"Button that sends the survey.",
+	"community.booking.survey_thanks":
+		"Shown in place of the survey once it is sent.",
+	"community.booking.survey_on_website":
+		"Shown in place of the survey when it can only be answered on the website.",
+	"community.booking.session_ending_soon":
+		"The same warning as session_ending, in the last minute.",
+	"community.messages.attach_file":
+		"Accessibility name of the paperclip button next to the message box.",
+	"community.messages.file_types":
+		"Error after picking a file of another kind in a chat.",
+	"community.messages.too_many_files":
+		"Error after picking too many files in a chat. {0} is a number.",
+	"community.messages.file_failed":
+		"Error after tapping a file in a chat.",
+	"community.messages.report_sent":
+		"Thanks after reporting somebody from a chat to the moderators.",
+	"community.messages.report_failed":
+		"Error after reporting somebody from a chat failed.",
+
 	// Community: booking hours page, almanac bar (tap a band or a sun to show its name and times)
 	"community.booking.sunset":
 		"Name of the sun icon on the almanac bar where the sun sets. Shown as \"Sunset: 6:20 PM\" under the bar. Short.",
