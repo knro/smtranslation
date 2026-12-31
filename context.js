@@ -1085,6 +1085,8 @@ const context = {
 	"ekos.scheduler.target_notice.show_jobs":
 		"Button of target_notice.added_title: opens the Ekos tab with its Jobs panel. Short (about 16 characters).",
 
+	"ekosLivePro.pushover.paid_only":
+		"Settings, Push Notification page of the app and of the EkosLive website, for an account on the free plan. Heading of the blue notice at the top; the page's switches are locked. Pro and Ultimate are the names of the paid EkosLive plans.",
 	"ekosLivePro.pushover.intro":
 		"Settings, Push Notification page (where alerts of the imaging session arrive: this phone or tablet, or Pushover, a separate phone app). Blue notice at the top, until alerts are turned on somewhere.",
 	"ekosLivePro.pushover.step_install":
