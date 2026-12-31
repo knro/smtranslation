@@ -1290,6 +1290,800 @@ const context = {
 		"EkosLive website, Ekos dashboard. How far the target is. {0} is an angle such as 12.5′.",
 	"dashboard.horizon_picking":
 		"EkosLive website, Ekos dashboard. On the sky map while the user's own horizon is drawn point by point. {0} is how many points there are.",
+	"general.unknown":
+		"Shown where a value is not known, such as an equipment type, a country or an INDI driver.",
+	"general.enabled":
+		"One side of an Enabled/Disabled switch (Device › Logging). One word.",
+	"general.disabled":
+		"The other side of the Enabled/Disabled switch, see general.enabled. One word.",
+	"general.default":
+		"The ordinary choice in a list, such as the default Wi-Fi channel or color scheme.",
+	"general.not_set":
+		"Shown where nothing has been chosen yet, such as an empty file path or an unanswered field.",
+	"general.error_message":
+		"A short error message. {0} is the technical reason, usually in English.",
+	"general.try_again_later":
+		"Message when a request failed for an unknown reason.",
+	"general.something_wrong":
+		"Stella's answer when a request failed.",
+	"general.press_enter_to_save":
+		"Hint under the device name field: the keyboard's Enter key saves it.",
+	"general.new_profile":
+		"Last row of the equipment profile list: creates a new profile.",
+	"general.length":
+		"Length of a piece of equipment, before \"(mm)\". One word.",
+	"general.serial":
+		"Two uses, both short: the serial (USB cable) connection mode of a device, and a USB device's serial number.",
+	"general.port":
+		"A device's port: the USB serial port or the network port. One word.",
+	"general.auxiliary":
+		"A device or camera with an extra role, besides the main and guide ones. One word.",
+	"validations.passwords_do_not_match":
+		"Error when the two typed passwords differ.",
+	"validations.password_requirements":
+		"Error when a new password misses one of the listed rules (length, uppercase letter, number ...).",
+	"validations.password_set_failed":
+		"Error when saving the new EkosLive password failed.",
+	"notifications.error_occurred":
+		"Message when a cloud backup could not start.",
+	"notifications.upload_error":
+		"Message when sending a backup to the cloud failed.",
+	"notifications.restore_failed":
+		"Title of the message when restoring a backup failed.",
+	"notifications.restore_failed_body":
+		"Text under notifications.restore_failed when the device gave no reason.",
+	"notifications.image_saved":
+		"Message after a camera image was saved to the phone's photos.",
+	"notifications.image_save_failed":
+		"Message when a camera image could not be saved to the phone. {0} is the technical reason.",
+	"achievements.explorer":
+		"Description of the achievement achievements.complete_tour_guide.",
+	"about.copyright_title":
+		"Heading of a folded section on the About page with the copyright text.",
+	"stella.executing":
+		"Button text while Stella carries out a request.",
+	"stella.command_done":
+		"Stella's message after a command succeeded.",
+	"stella.command_failed":
+		"Stella's message after a command failed.",
+	"stella.request_failed":
+		"Message when Stella's server gave an error. {0} is the technical reason, in English.",
+	"stella.executing_scheduler":
+		"Message when Stella starts the Ekos Scheduler (Planificateur, Planer, Programadora ...).",
+	"stella.recording_error":
+		"Title of the message when a voice request could not be recorded.",
+	"stella.recording_no_permission":
+		"Text under stella.recording_error on an iPhone, where the microphone permission is the usual cause.",
+	"stella.recording_failed":
+		"Text under stella.recording_error on Android.",
+	"stella.recording_stop_failed":
+		"Text under stella.recording_error when stopping gave an error but the recording did stop.",
+	"stella.audio_upload_failed":
+		"Message when the recorded voice could not be sent to Stella.",
+	"connect.sign_in_with":
+		"Sign-in button. {0} is a company or product name: StellarMate, Google, Apple or EkosLive.",
+	"connect.or":
+		"Stands alone between two groups of sign-in buttons. One word in capitals.",
+	"connect.no_skip":
+		"Button that skips setting an EkosLive password.",
+	"connect.select_devices":
+		"Heading above the list of drivers when making an equipment profile.",
+	"connect.imaging_camera":
+		"Label before three buttons: Primary, Guide, Auxiliary.",
+	"connect.camera_permission.required":
+		"Shown when the camera cannot be used to scan the QR code on a StellarMate.",
+	"connect.camera_permission.enable":
+		"Smaller text under connect.camera_permission.required.",
+	"connect.camera_permission.requesting":
+		"Shown while the phone asks for the camera permission.",
+	"connect.camera_permission.starting":
+		"Shown while the phone's camera starts.",
+	"connect.camera_permission.failed":
+		"Shown when the phone's camera did not start.",
+	"connect.last_scanned":
+		"Label above the text of the QR code read last.",
+	"connect.pause_scan":
+		"Button that pauses the QR code scanner. One word.",
+	"connect.profile_manager.families_found":
+		"Result of a driver search. {0} is a number of driver families.",
+	"connect.profile_manager.delete_confirm":
+		"Question before deleting an equipment profile. {0} is the profile's name.",
+	"connect.profile_manager.unnamed":
+		"Error when saving an equipment profile without a name.",
+	"connect.profile_manager.name_exists":
+		"Error when another equipment profile already has the typed name.",
+	"connect.profile_manager.name_example":
+		"Example shown in the empty profile name field.",
+	"connect.profile_manager.devices_found":
+		"Result of a search among a profile's devices. {0} is a number.",
+	"connect.profile_manager.no_drivers_matching":
+		"Shown when a driver search found nothing. {0} is the typed text.",
+	"connect.profile_manager.no_drivers":
+		"Shown when the driver list is empty.",
+	"connect.profile_manager.driver_search":
+		"Placeholder of the driver search field.",
+	"connect.profile_manager.tap_driver":
+		"Hint above the driver list.",
+	"connect.profile_manager.no_devices":
+		"Shown in a profile without devices; the driver list is on the left.",
+	"connect.profile_manager.system_drivers":
+		"Option of connect.profile_manager.driver_source: the INDI drivers installed with the system.",
+	"connect.profile_manager.driver_source":
+		"Label of a list that chooses which installation the INDI drivers come from.",
+	"connect.port_selector.in_use_by":
+		"Under a serial port another device already uses. {0} is that device's name.",
+	"connect.port_selector.pick_another":
+		"Warning when the chosen serial port is taken. {0} is the other device's name.",
+	"connect.port_selector.baud_rate":
+		"Label of the serial connection speed.",
+	"connect.port_selector.host_placeholder":
+		"Placeholder of a device's network address field.",
+	"connect.port_selector.select_serial_port":
+		"Title of the list of serial ports.",
+	"connect.port_selector.search_ports":
+		"Placeholder of the search field in the serial port list.",
+	"hardware.vendor_id":
+		"Detail of a USB device: the maker's number.",
+	"hardware.product_id":
+		"Detail of a USB device: the product's number.",
+	"hardware.bus_number":
+		"Detail of a USB device: which USB bus it is on. Very short.",
+	"hardware.device_number":
+		"Detail of a USB device: its number on the USB bus. Very short.",
+	"hardware.product":
+		"Detail of a USB device: the product's name.",
+	"hardware.family":
+		"Detail of a USB device: the group its INDI driver belongs to, such as CCDs or Focusers.",
+	"hardware.interface_class":
+		"Detail of a USB device: the USB interface class number.",
+	"hardware.vendor_id_encoded":
+		"Detail of a USB device: the maker's name as the system encodes it.",
+	"hardware.storage_device":
+		"Detail of a USB stick or disk: its system name.",
+	"hardware.storage_size":
+		"Detail of a USB stick or disk: its size.",
+	"controller.port_name":
+		"Name of a 12V power output until the user renames it. {0} is its number. Short.",
+	"controller.gadget":
+		"Name of the variable voltage output until the user renames it: any small device can be connected. One word.",
+	"controller.voltage_warning":
+		"Warning after raising the over-voltage limit.",
+	"controller.over_voltage":
+		"Message when an output cannot be turned on because the supply voltage is too high.",
+	"settings.theme":
+		"Label of the app's color theme setting: settings.theme_dark or targets.night (red, for dark adaptation).",
+	"settings.theme_dark":
+		"Option of settings.theme: the ordinary dark theme. Very short.",
+	"settings.scheme_classic":
+		"One of the sky map's color schemes in KStars. The others are Star Chart, Night and Default.",
+	"settings.scheme_chart":
+		"One of the sky map's color schemes in KStars: black stars on white, as a printed star chart.",
+	"settings.current_plan":
+		"Label before the user's EkosLive plan.",
+	"settings.plan_free":
+		"The EkosLive plan that costs nothing.",
+	"settings.plan_yearly":
+		"An EkosLive plan paid by the year. {0} is Pro or Ultimate.",
+	"settings.plan_monthly":
+		"An EkosLive plan paid by the month. {0} is Pro or Ultimate.",
+	"settings.account":
+		"Heading of the settings about the user's account.",
+	"skymap.import_failed":
+		"Error when a horizon file could not be read. {0} is the reason.",
+	"skymap.comets_failed":
+		"Error when the comet list could not be downloaded. {0} is the reason.",
+	"skymap.object_locked":
+		"Hint over the sky map while it follows an object.",
+	"targets.favorites":
+		"Name of the built-in list of favorite targets.",
+	"targets.my_searches":
+		"Name of the built-in list of targets the user searched for.",
+	"targets.search_example":
+		"Placeholder of the target search field, with an example object name.",
+	"targets.hours":
+		"A number of hours beside a slider. {0} is the number.",
+	"targets.add_object_to":
+		"Title of the list of target lists. {0} is an object's name, such as M 31.",
+	"cloud.item_count":
+		"Under a folder in the gallery. {0} is how many files and folders it holds.",
+	"cloud.ser_failed":
+		"Error when a SER video cannot be played. SER is a file format.",
+	"postprocessing.strength":
+		"Label of a slider from 0 to 1: how strongly a processing step works.",
+	"postprocessing.max_magnitude":
+		"Label of a slider: the faintest catalog star used for color calibration.",
+	"postprocessing.match_radius":
+		"Label of a slider: how close a detected star must be to a catalog star, in arcseconds (\").",
+	"postprocessing.amount":
+		"Label of a slider from 0 to 1: how much noise is removed.",
+	"postprocessing.chroma_denoise":
+		"Label of a slider: how much color noise is removed.",
+	"postprocessing.denoise_hard":
+		"Option of the denoise method (hard thresholding). One word.",
+	"postprocessing.denoise_soft":
+		"Option of the denoise method (soft thresholding). One word.",
+	"postprocessing.rejection_method":
+		"Label over the buttons that choose how outlier pixels are rejected while stacking.",
+	"postprocessing.low_sigma":
+		"Label of a slider: rejection limit below the median, in sigma.",
+	"postprocessing.high_sigma":
+		"Label of a slider: rejection limit above the median, in sigma.",
+	"postprocessing.weighting":
+		"Label over the buttons that choose how much each frame counts in the stack.",
+	"postprocessing.weight_equal":
+		"Option of postprocessing.weighting: every frame counts the same. One short word.",
+	"postprocessing.weight_stars":
+		"Option of postprocessing.weighting: by the number of stars found. One short word.",
+	"postprocessing.method_mean":
+		"Option of postprocessing.rejection_method: the plain average. One short word.",
+	"postprocessing.align_solve":
+		"Option for aligning frames by plate solving. One short word.",
+	"postprocessing.mean_description":
+		"Explains the \"mean\" stacking method. A \"sub\" is one of the frames being stacked.",
+	"postprocessing.rej_description":
+		"Explains the \"rej\" (sigma clipping) stacking method.",
+	"postprocessing.windsor_description":
+		"Explains the \"windsor\" (winsorized sigma clipping) stacking method.",
+	"postprocessing.imagemm_description":
+		"Explains the \"imagemm\" stacking method.",
+	"postprocessing.equal_description":
+		"Explains postprocessing.weight_equal.",
+	"postprocessing.hfr_description":
+		"Explains weighting by HFR, the size of the stars.",
+	"postprocessing.numstars_description":
+		"Explains postprocessing.weight_stars.",
+	"postprocessing.hot_pixels_description":
+		"Under the switch postprocessing.stack_hot_pixels.",
+	"postprocessing.cold_pixels_description":
+		"Under the switch postprocessing.stack_cold_pixels, beside postprocessing.hot_pixels_description.",
+	"postprocessing.align_reference":
+		"Label over the file that all frames are aligned to.",
+	"postprocessing.autostretch":
+		"Heading of the automatic brightness stretch settings.",
+	"postprocessing.clipping":
+		"Label of a slider: how much of the shadows the autostretch cuts off.",
+	"postprocessing.curve":
+		"The brightness curve of the stretch step. Also a button, so one word.",
+	"postprocessing.curve_hint":
+		"How to use the curve editor; one line of small text.",
+	"postprocessing.operation_failed":
+		"Error when a processing step failed and gave no reason.",
+	"postprocessing.unknown_error":
+		"Stands inside a message, as {1} of postprocessing.step_failed_body, when no reason was given. Lower case.",
+	"ekos.histogram.shadows":
+		"Label of the black point of the image histogram. One word.",
+	"ekos.histogram.midtones":
+		"Label of the middle point of the image histogram. One word.",
+	"ekos.histogram.highlights":
+		"Label of the white point of the image histogram. One word.",
+	"ekos.collapse_dome.light_intensity":
+		"Label of the light panel's brightness.",
+	"ekos.collapse_dome.unparking":
+		"State of the dome: leaving its park position. One word.",
+	"ekos.collapse_dome.unparked":
+		"State of the dome: not parked, ready to move. One word.",
+	"ekos.collapse_dome.shutter_opening":
+		"State of the dome's shutter while it opens. One word.",
+	"ekos.collapse_dome.shutter_closing":
+		"State of the dome's shutter while it closes. One word.",
+	"ekos.collapse_dome.shutter_open":
+		"State of the dome's shutter: it is open. One word, not the command.",
+	"ekos.collapse_dome.shutter_closed":
+		"State of the dome's shutter: it is closed. One word, not the command.",
+	"ekos.collapse_align.mount_model.model_section":
+		"Heading over the mount model's points and training.",
+	"ekos.collapse_align.mount_model.nearest":
+		"Name of a mount model method that uses the closest sync point.",
+	"ekos.collapse_align.mount_model.nearest_hint":
+		"Small text under ekos.collapse_align.mount_model.nearest.",
+	"ekos.collapse_align.mount_model.svd_hint":
+		"Small text under the mount model method SVD.",
+	"ekos.collapse_align.mount_model.inbuilt":
+		"Name of the mount model method built into the driver.",
+	"ekos.collapse_align.mount_model.inbuilt_hint":
+		"Small text under ekos.collapse_align.mount_model.inbuilt.",
+	"ekos.collapse_align.mount_model.spk_hint":
+		"Small text under the mount model method SPK: for many points spread over the sky.",
+	"ekos.collapse_align.mount_model.point_of":
+		"Progress of building the mount model. {0} is the current point, {1} how many there are.",
+	"ekos.collapse_align.mount_model.slewing_to":
+		"The mount moves to the next model point. {0} is its name, {1} its right ascension, {2} its declination.",
+	"ekos.collapse_align.mount_model.min_altitude":
+		"Label of the lowest altitude for model points, in degrees.",
+	"ekos.collapse_align.manualRotator.rotate_right":
+		"Instruction for turning the camera by hand, clockwise.",
+	"ekos.collapse_align.manualRotator.rotate_left":
+		"Instruction for turning the camera by hand, counterclockwise.",
+	"ekos.polar_aligner.first":
+		"In a small round stage mark: the first capture or rotation. At most 3 characters.",
+	"ekos.polar_aligner.second":
+		"In a small round stage mark: the second capture or rotation. At most 3 characters.",
+	"ekos.polar_aligner.third":
+		"In a small round stage mark: the third capture. At most 3 characters.",
+	"ekos.capture_limits.guide_limits":
+		"Title of a Capture settings tab: when to stop because of poor guiding.",
+	"ekos.capture_limits.focus_limits":
+		"Title of a Capture settings tab: when to focus again.",
+	"ekos.capture_limits.last_autofocus":
+		"Option for the reference star size (HFR): the one measured by the last autofocus.",
+	"ekos.capture_limits.fixed":
+		"Option for the reference star size (HFR): a fixed value typed by the user.",
+	"ekos.capture_limits.median_measure":
+		"Option for the reference star size (HFR): the median of the measured frames.",
+	"ekos.capture_file.exp_short":
+		"Checkbox: the exposure as a bare number in the file name, beside general.exposure (with its unit). Very short.",
+	"ekos.capture_file.datetime":
+		"Checkbox: put the date and time in the file name.",
+	"ekos.livestacking.average":
+		"Option of the stacking method: a plain average.",
+	"ekos.livestacking.winsorized":
+		"Option of the stacking method: winsorized sigma clipping. SC stands for sigma clipping. Short.",
+	"ekos.livestacking.weight_stars":
+		"Option of ekos.livestacking.weight: by the number of stars found.",
+	"ekos.livestacking.downscale":
+		"Label of a list: make the frames smaller before stacking (2x2, 3x3 ...).",
+	"ekos.livestacking.weight":
+		"Label of a list: how much each frame counts in the stack.",
+	"ekos.livestacking.masters":
+		"Button that opens the choice of master dark and master flat files. One word.",
+	"ekos.livestacking.aborted_target":
+		"Message: live stacking stopped because the target changed.",
+	"ekos.livestacking.restarted_for":
+		"Message: live stacking started again. {0} is the target, the filter or both, or ekos.livestacking.new_job.",
+	"ekos.livestacking.new_job":
+		"Used as {0} of ekos.livestacking.restarted_for when the job has no target or filter name.",
+	"ekos.capture_presets.preset_name":
+		"Placeholder of the name field when saving a capture preset.",
+	"ekos.recording.brightness":
+		"Label of a video camera control.",
+	"ekos.recording.gamma":
+		"Label of a video camera control.",
+	"ekos.collapse_focus.advisor_update":
+		"Focus Advisor step; its text is ekos.collapse_focus.update_parameters.",
+	"ekos.collapse_focus.advisor_find_stars":
+		"Focus Advisor step; its text is ekos.collapse_focus.find_stars.",
+	"ekos.collapse_focus.advisor_coarse":
+		"Focus Advisor step; its text is ekos.collapse_focus.coarse_adjustment.",
+	"ekos.collapse_focus.advisor_fine":
+		"Focus Advisor step; its text is ekos.collapse_focus.fine_adjustment.",
+	"ekos.collapse_guide.dither_by":
+		"Before a number of pixels: how far dithering moves the mount.",
+	"ekos.collapse_guide.ai_guiding":
+		"Title of a Guide settings tab: guiding that learns the mount's errors. Short.",
+	"device.unexpected_error":
+		"Message when changing a license failed for an unknown reason.",
+	"device.confirm_release_serial_title":
+		"Title of the question device.confirm_release_serial: frees a license from this device.",
+	"device.no_log_files":
+		"Shown when the app has not written any log.",
+	"device.no_change_logs":
+		"Shown when there are no release notes.",
+	"device.app_logs":
+		"Title of the page that lists the app's own log files.",
+	"device.dslr_logs":
+		"Row and page title: log files about a DSLR camera.",
+	"device.monitor_display":
+		"Row that chooses which monitor output the device uses.",
+	"device.network_benchmark":
+		"Title of the network speed test page.",
+	"device.direct":
+		"One side of a switch, beside Auto: an Ethernet cable straight between the device and a computer. One word.",
+	"device.fetching":
+		"Shown while a value is read from the device.",
+	"device.detector":
+		"Name of a kind of INDI driver in the list of log switches: a radio or spectrum detector.",
+	"device.install.error_title":
+		"Title of messages when installing a KStars version failed.",
+	"device.install.timeout":
+		"The installation did not finish in time.",
+	"device.install.tracking_failed":
+		"The app lost sight of the installation's progress.",
+	"device.install.setup_failed":
+		"Installed, but the new version could not be made the active one.",
+	"device.install.start_failed":
+		"The installation did not start.",
+	"device.install.failed":
+		"The installation failed.",
+	"device.system_update.downloaded":
+		"Title: a StellarMate OS update is on the device.",
+	"device.system_update.downloaded_body":
+		"Text under device.system_update.downloaded.",
+	"device.system_update.restart_now":
+		"Button that restarts the StellarMate device at once.",
+	"device.system_update.reboot_failed":
+		"Title: the device did not restart.",
+	"device.system_update.reboot_failed_body":
+		"Text under device.system_update.reboot_failed.",
+	"device.system_update.download_failed":
+		"Title: the update was not downloaded.",
+	"device.system_update.download_failed_body":
+		"Text under device.system_update.download_failed.",
+	"device.system_update.starting_download":
+		"Shown under the progress bar until the first progress arrives.",
+	"device.system_update.current_version":
+		"Label over a version number, in capitals. Short.",
+	"device.system_update.new_version":
+		"Label over a version number, in capitals. Short.",
+	"device.system_update.previous_version":
+		"Label over a version number, in capitals. Short.",
+	"device.system_update.whats_new":
+		"Heading over the list of changes in an update.",
+	"device.system_update.ready":
+		"Notice: the update still needs a restart.",
+	"device.system_update.downloading":
+		"Button text while an update downloads.",
+	"device.system_update.download_install":
+		"Button that downloads and installs an update.",
+	"device.rollback.ready":
+		"Title: the previous StellarMate OS version is ready to be used after a restart.",
+	"device.rollback.ready_body":
+		"Text under device.rollback.ready.",
+	"device.rollback.failed":
+		"Title: going back to the previous version failed.",
+	"device.rollback.failed_body":
+		"Text under device.rollback.failed.",
+	"device.rollback.checking":
+		"Shown while the device looks for an older version.",
+	"device.rollback.changes_removed":
+		"Heading over changes the user will lose. {0} is the current version number.",
+	"device.rollback.changes_target":
+		"Heading over the changes of the version the user goes back to. {0} is its number.",
+	"device.rollback.no_changes":
+		"Shown when neither version has release notes.",
+	"device.rollback.restart_required":
+		"Notice: switching versions still needs a restart.",
+	"device.rollback.preparing":
+		"Button text while the previous version is prepared.",
+	"device.rollback.prepare":
+		"Button that prepares going back to the previous version.",
+	"device.rollback.none":
+		"Shown when there is no older version to go back to.",
+	"social.comment.post_failed":
+		"Error when a comment could not be sent.",
+	"social.comment.delete_confirm":
+		"Question before deleting the user's own comment.",
+	"social.comment.delete_failed":
+		"Error when a comment could not be deleted.",
+	"social.comment.write":
+		"Placeholder of the comment field under a post.",
+	"social.report_abuse.select_reason":
+		"Placeholder of the list of reasons for a report.",
+	"social.report_abuse.details_placeholder":
+		"Placeholder of the free text field of a report.",
+	"community.feed":
+		"Community menu item: the list of everyone's posts. One word, about 12 characters.",
+	"community.leaderboards.menu":
+		"Community menu item: the rankings. One word, about 12 characters.",
+	"community.anonymous":
+		"Shown instead of a user's name when there is none.",
+	"community.unknown_user":
+		"Author of a post whose account is not known.",
+	"community.no_name":
+		"Shown instead of the user's own name when it is not set.",
+	"community.sign_in_required":
+		"Error when something needs a signed-in user.",
+	"community.action_failed":
+		"Error when following, blocking or a similar action failed.",
+	"community.select_image_failed":
+		"Error when a picture could not be taken from the phone.",
+	"community.upload_failed":
+		"Title of the message when an upload failed.",
+	"community.post_view.not_found":
+		"Shown when a post no longer exists.",
+	"community.post_view.unavailable":
+		"Shown in place of a post whose data is broken.",
+	"community.post_view.engagement":
+		"Heading over the likes, comments and bookmarks of a post.",
+	"community.post_view.like":
+		"Button: like a post. One word.",
+	"community.post_view.liked":
+		"The like button after it was pressed. One word.",
+	"community.post_view.bookmark":
+		"Button: save a post to find it again. One word.",
+	"community.post_view.bookmarked":
+		"The bookmark button after it was pressed. One word.",
+	"community.post_view.equipment_profile":
+		"Button that opens the list of equipment used for a photo.",
+	"community.post_view.delete_confirm":
+		"Question before deleting the user's own post.",
+	"community.post_view.delete_failed":
+		"Error when a post could not be deleted.",
+	"community.post_view.edit_failed":
+		"Error when the page that edits a post did not open.",
+	"community.post_view.today":
+		"Age of a post beside its author: written today. Short.",
+	"community.post_view.days_ago":
+		"Age of a post in days, as short as possible. {0} is a number.",
+	"community.post_view.months_ago":
+		"Age of a post in months, as short as possible. {0} is a number.",
+	"community.post_view.years_ago":
+		"Age of a post in years, as short as possible. {0} is a number.",
+	"community.profile.update_avatar":
+		"Title of the message with the choice of a new profile picture.",
+	"community.profile.choose_option":
+		"Text under community.profile.update_avatar.",
+	"community.profile.from_library":
+		"Button: take the profile picture from the phone's photos.",
+	"community.profile.avatar_failed":
+		"Error when the new profile picture could not be sent.",
+	"community.profile.update_failed":
+		"Error when the profile could not be saved.",
+	"community.profile.name_placeholder":
+		"Placeholder of the full name field.",
+	"community.profile.background_selected":
+		"Shown after choosing a background picture that has no file name.",
+	"community.profile.avatar_selected":
+		"Shown after choosing a profile picture that has no file name.",
+	"community.profile.my_posts":
+		"Tab on the user's own profile. Short.",
+	"community.profile.my_achievements":
+		"Tab on the user's own profile. Short.",
+	"community.profile.my_bookmarks":
+		"Tab on the user's own profile: posts the user saved. Short.",
+	"community.profile.no_achievements":
+		"Shown when a user has no achievements.",
+	"community.profile.no_saved_posts":
+		"Shown when the user has saved no posts.",
+	"community.upload.step_of":
+		"Over the title of the page that makes a post. {0} is the current step, {1} how many there are.",
+	"community.upload.image_failed":
+		"Error when a photo could not be sent. {0} is the technical reason.",
+	"community.upload.update_failed":
+		"Error when changes to a post could not be saved.",
+	"community.upload.tags_placeholder":
+		"Placeholder of the tags field of a post.",
+	"community.upload.select_filter":
+		"Error when acquisition data has no filter.",
+	"community.booking.hourly_rate":
+		"What renting an observatory costs. {0} is the price of one hour, with its currency or in credits.",
+	"community.equipment.types":
+		"Title of the page with the kinds of equipment, such as cameras and mounts.",
+	"community.equipment.search_title":
+		"Title of the equipment search page.",
+	"community.equipment.details_title":
+		"Title of the window with the equipment used for a photo.",
+	"community.equipment.incomplete":
+		"Title of the message when a required field is missing.",
+	"community.equipment.model_required":
+		"Error: the name of the new device is empty.",
+	"community.equipment.choose_type":
+		"Placeholder and error of the list of equipment types.",
+	"community.equipment.manufacturer_required":
+		"Error: no manufacturer was chosen for the new device.",
+	"community.equipment.link_invalid":
+		"Error: the web address of the new device is not one. Keep http:// and https://.",
+	"community.equipment.send_failed":
+		"Error when a suggested device could not be sent.",
+	"community.equipment.model_name":
+		"Placeholder of the model name field.",
+	"community.equipment.model_name_without":
+		"Placeholder of the model name field. {0} is the manufacturer, which should not be typed again.",
+	"community.equipment.specifications":
+		"Heading over the technical data of a device.",
+	"community.equipment.sensor":
+		"Heading over the technical data of a camera's sensor.",
+	"community.equipment.tags_placeholder":
+		"Placeholder of the tags field.",
+	"community.equipment.moderator_note":
+		"Placeholder of the notes field; a moderator reads it before the device is published.",
+	"community.equipment.manufacturer_name_required":
+		"Error: the name of the new manufacturer is empty.",
+	"community.equipment.type_required":
+		"Error: a new manufacturer needs at least one kind of equipment.",
+	"community.equipment.manufacturer_failed":
+		"Error when a suggested manufacturer could not be sent.",
+	"community.equipment.manufacturer_url":
+		"Placeholder of the manufacturer's web address field.",
+	"community.equipment.comma_separated":
+		"Hint under a field that takes several values.",
+	"community.equipment.searching":
+		"Shown while a search runs.",
+	"community.equipment.load_more":
+		"Button under a list: shows more results.",
+	"community.equipment.load_error":
+		"Title when the equipment list could not be loaded.",
+	"community.equipment.types_failed":
+		"Error text. {0} is the technical reason.",
+	"community.equipment.manufacturers_failed":
+		"Error text. {0} is the technical reason.",
+	"community.equipment.models_failed":
+		"Error text. {0} is the technical reason.",
+	"community.equipment.types_offline":
+		"Error on the form that suggests a device.",
+	"community.equipment.force_refresh":
+		"Button that loads the list again from the server.",
+	"community.equipment.from_cache":
+		"Shown when the results were saved on the phone earlier.",
+	"community.equipment.min_characters":
+		"Hint while the search text is too short.",
+	"community.equipment.none_for":
+		"Shown when a search found nothing. {0} is the typed text.",
+	"community.equipment.filter_manufacturers":
+		"Placeholder of a field that narrows the list.",
+	"community.equipment.filter_models":
+		"Placeholder of a field that narrows the list.",
+	"community.equipment.view_website":
+		"Link to a device's web page.",
+	"community.equipment.center_wavelength":
+		"Data of an optical filter: the middle of the light it lets through. {0} is in nanometers.",
+	"community.observatory.settings.name_example":
+		"Placeholder of the observatory's name field.",
+	"community.observatory.settings.owner_example":
+		"Placeholder of the owner field.",
+	"community.observatory.settings.upload_images":
+		"Button that adds pictures of the observatory.",
+	"community.observatory.settings.uploading_images":
+		"The same button while the pictures are sent.",
+	"community.observatory.settings.location_info":
+		"Heading over the coordinates.",
+	"community.observatory.settings.update_location":
+		"Button that opens the map to choose another location.",
+	"community.observatory.settings.public_hint":
+		"Under the switch social.public_directory.",
+	"community.observatory.settings.share_location":
+		"Switch: show where the observatory is.",
+	"community.observatory.settings.share_location_hint":
+		"Under community.observatory.settings.share_location.",
+	"community.observatory.settings.notes":
+		"Label of the free text about the observatory. One word.",
+	"community.observatory.settings.notes_placeholder":
+		"Placeholder of community.observatory.settings.notes.",
+	"community.observatory.settings.deleting":
+		"Button text while the observatory is deleted.",
+	"community.observatory.settings.delete_confirm":
+		"Question before deleting an observatory.",
+	"community.observatory.settings.location_failed":
+		"Error when the new location could not be saved.",
+	"community.observatory.create.title":
+		"Title and button: make a new observatory.",
+	"community.observatory.create.failed":
+		"Error when the observatory could not be made.",
+	"community.observatory.create.tap_to_upload":
+		"Button that adds a picture of the observatory.",
+	"community.observatory.create.select_location":
+		"Button that opens the map.",
+	"community.observatory.create.creating":
+		"Button text while the observatory is made.",
+	"community.observatory.map.confirm_address":
+		"Heading over the country and region found for the chosen place.",
+	"community.observatory.map.map":
+		"Button: show the ordinary map. One word, beside community.observatory.map.satellite.",
+	"community.observatory.map.satellite":
+		"Button: show satellite pictures on the map. One word.",
+	"community.observatory.map.selected":
+		"Name of the pin on the map.",
+	"community.observatory.equipment.none_title":
+		"Title of the notice in a profile without equipment.",
+	"community.observatory.equipment.none_body":
+		"Text under community.observatory.equipment.none_title.",
+	"community.observatory.equipment.sync_needs":
+		"What to do first. {0} is the name of the Add Device button.",
+	"community.observatory.equipment.none_found":
+		"Title of the message when a profile without equipment is synced.",
+	"community.observatory.equipment.remove_confirm":
+		"Question before taking a device out of a profile.",
+	"community.observatory.equipment.remove_failed":
+		"Error when a device could not be taken out of a profile.",
+	"community.observatory.equipment.cannot_open":
+		"Error when a page did not open.",
+	"community.observatory.equipment.loading":
+		"Shown while the equipment list is loaded.",
+	"community.observatory.equipment.no_driver":
+		"Warning in the table: this device has no INDI driver.",
+	"community.observatory.profiles.loading":
+		"Shown while the equipment profiles are loaded.",
+	"community.observatory.profiles.none":
+		"Shown when an observatory has no equipment profiles.",
+	"community.observatory.profiles.name_placeholder":
+		"Placeholder of the new profile's name field.",
+	"community.observatory.profiles.delete_confirm":
+		"Question before deleting an observatory's equipment profile.",
+	"community.observatory.sync.title":
+		"Title of the window that copies an observatory's equipment profile to KStars.",
+	"community.observatory.sync.no_equipment":
+		"Message: a profile needs equipment before it can be synced. \\n is a new line.",
+	"community.observatory.sync.cannot":
+		"Title of the message community.observatory.sync.cannot_body.",
+	"community.observatory.sync.cannot_body":
+		"Message: syncing now would empty the KStars profile. \\n is a new line.",
+	"community.observatory.sync.clear_title":
+		"Title of the message community.observatory.sync.clear_body.",
+	"community.observatory.sync.clear_body":
+		"Question before the KStars profile is emptied. {0} is a number, {1} the list of driver names. \\n is a new line.",
+	"community.observatory.sync.existing":
+		"Choice: put the equipment in a profile KStars already has.",
+	"community.observatory.sync.existing_hint":
+		"Text under community.observatory.sync.existing.",
+	"community.observatory.sync.new":
+		"Choice: make a new KStars profile.",
+	"community.observatory.sync.new_hint":
+		"Text under community.observatory.sync.new.",
+	"community.observatory.sync.current_drivers":
+		"Label over the drivers the KStars profile has now.",
+	"community.observatory.sync.will_be_replaced":
+		"Warning under community.observatory.sync.current_drivers.",
+	"community.observatory.sync.equipment_drivers":
+		"Heading over the table of devices and their INDI drivers.",
+	"community.observatory.sync.create_and_sync":
+		"Button: makes the new KStars profile and fills it. Short.",
+	"connect.quips.q1":
+		"One of the jokes shown, one at a time, while the app connects to the device; \"...\" is added after it. Translate freely.",
+	"connect.quips.q2":
+		"A joke, see connect.quips.q1.",
+	"connect.quips.q3":
+		"A joke, see connect.quips.q1.",
+	"connect.quips.q4":
+		"A joke, see connect.quips.q1.",
+	"connect.quips.q5":
+		"A joke about Star Trek, see connect.quips.q1.",
+	"connect.quips.q6":
+		"A joke about Star Trek, see connect.quips.q1.",
+	"connect.quips.q7":
+		"A joke, see connect.quips.q1.",
+	"connect.quips.q8":
+		"A joke, see connect.quips.q1. \"Seeing\" is how steady the air is.",
+	"connect.quips.q9":
+		"A joke, see connect.quips.q1. APOD is NASA's Astronomy Picture of the Day.",
+	"connect.quips.q10":
+		"A joke about The Hitchhiker's Guide to the Galaxy, see connect.quips.q1.",
+	"connect.quips.q11":
+		"A joke, see connect.quips.q1.",
+	"connect.quips.q12":
+		"A joke, see connect.quips.q1.",
+	"connect.quips.q13":
+		"A joke, see connect.quips.q1.",
+	"connect.quips.q14":
+		"A joke, see connect.quips.q1.",
+	"connect.quips.q15":
+		"A joke, see connect.quips.q1.",
+	"connect.quips.q16":
+		"A joke about Star Trek, see connect.quips.q1.",
+	"connect.quips.q17":
+		"A joke, see connect.quips.q1.",
+	"connect.quips.q18":
+		"A joke, see connect.quips.q1.",
+	"connect.quips.q19":
+		"A joke about Star Trek's Borg, see connect.quips.q1.",
+	"device.reset_desktop":
+		"Button in the reset window: puts the device's desktop back to its original look. Short.",
+	"device.regeneration.progress":
+		"Beside a progress bar while EkosLive's data is built again. {0} is a percentage.",
+	"device.regeneration.disconnecting":
+		"First step of the EkosLive reset.",
+	"device.regeneration.resetting":
+		"A step of the EkosLive reset.",
+	"device.regeneration.restarting":
+		"A step of the EkosLive reset.",
+	"device.regeneration.waiting":
+		"A step of the EkosLive reset.",
+	"device.regeneration.starting":
+		"A step of the EkosLive reset.",
+	"device.regeneration.complete":
+		"Last step of the EkosLive reset.",
+	"device.regeneration.timed_out":
+		"Error at the end of the EkosLive reset.",
+	"optical_train.reducer_barlow":
+		"Name of a part of the optical train, over its field. Short.",
+	"connect.driver_families.Telescopes":
+		"Heading of a group of INDI drivers in the profile editor.",
+	"connect.driver_families.CCDs":
+		"Heading of a group of INDI drivers in the profile editor: cameras.",
+	"connect.driver_families.Focusers":
+		"Heading of a group of INDI drivers in the profile editor.",
+	"connect.driver_families.Filter Wheels":
+		"Heading of a group of INDI drivers in the profile editor.",
+	"connect.driver_families.Domes":
+		"Heading of a group of INDI drivers in the profile editor.",
+	"connect.driver_families.Rotators":
+		"Heading of a group of INDI drivers in the profile editor.",
+	"ekos.livestacking.weight_equal":
+		"Choice of the live stacking weight: every image counts the same. One word.",
+	"postprocessing.align_none":
+		"Choice of how images are aligned before stacking: not at all. Lower case, like postprocessing.align_solve beside it.",
+	"notifications.upload_failed":
+		"Message when the server could not store the backup sent to the cloud.",
+	"notifications.upload_successful":
+		"Message when the backup was stored in the cloud.",
 };
 
 export default context;
