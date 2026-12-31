@@ -835,6 +835,7 @@ const ja = {
 			remove_day: "この日を削除",
 			minimum_hours_note: "予約した各日の最短時間: {0}",
 			locked_hours: "オーナーが全時間帯を予約します。",
+			gap_note: "望遠鏡の準備のため、予約と予約の間に{0}分空けています。",
 			book_all_days: "選択した日をすべて予約し、ガイドラインに同意するとリクエストを送信できます。",
 			days_left_to_book: "未予約の日数: {0}",
 			accept_to_continue: "続行するには利用ガイドラインに同意してください。",

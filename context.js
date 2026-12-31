@@ -204,6 +204,8 @@ const context = {
 		"Help text under the booking calendar, after the legend for booked days. The dot is a small mark under the day number. Some hours of that night are already requested by someone, so they cannot be booked, but the other hours can.",
 	"community.booking.day_fully_booked":
 		"Shown on the hours page instead of the slider when hours other renters already requested or booked leave no free stretch long enough on that day.",
+	"community.booking.gap_note":
+		"Small note under the hours slider of a booking request. {0} is a number of minutes, always 5. We are the observatory's side: nobody can book right before or after another booking, as the telescope has to stop, park and get ready for the next renter.",
 	"community.booking.free_hours":
 		"Title above buttons listing the stretches of the night still free after other bookings, such as \"7:00 PM - 9:00 PM\". Tapping one moves the hours slider into it. Short.",
 

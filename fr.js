@@ -855,6 +855,7 @@ const fr = {
 			remove_day: "Retirer ce jour",
 			minimum_hours_note: "Heures minimum chaque jour réservé : {0}",
 			locked_hours: "Le propriétaire réserve toute la plage pour vous.",
+			gap_note: "Nous laissons {0} minutes entre les réservations pour préparer le télescope.",
 			book_all_days: "Réservez chaque jour sélectionné et acceptez les règles pour envoyer la demande.",
 			days_left_to_book: "Jours restant à réserver : {0}",
 			accept_to_continue: "Acceptez les règles d'utilisation pour continuer.",

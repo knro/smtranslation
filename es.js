@@ -855,6 +855,7 @@ const es = {
 			remove_day: "Quitar este día",
 			minimum_hours_note: "Horas mínimas en cada día reservado: {0}",
 			locked_hours: "El propietario reserva toda la franja por ti.",
+			gap_note: "Dejamos {0} minutos entre reservas para preparar el telescopio.",
 			book_all_days: "Reserva todos los días seleccionados y acepta las normas para enviar la solicitud.",
 			days_left_to_book: "Días por reservar: {0}",
 			accept_to_continue: "Acepta las normas de uso para continuar.",
