@@ -229,19 +229,129 @@ const context = {
 	"community.booking.status_completed":
 		"Status of a booking whose time is over. Short, shown in a small pill.",
 	"community.booking.pay_renter":
-		"To the person who rents an observatory, on the booking page, above the pay_on_website button.",
+		"To the person who rents an observatory, on the booking page.",
 	"community.booking.pay_owner":
 		"To the observatory's owner, on the booking page, while the renter has not paid yet.",
-	"community.booking.pay_on_website":
-		"Button that opens the website ekoslive.com, where the renter pays.",
-	"community.booking.open_website":
-		"Button that opens this booking on the website ekoslive.com.",
+	"community.booking.pay_title":
+		"Title of the card with a booking's payment.",
+	"community.booking.pay_line":
+		"{0} is an amount, {1} a number of hours, {2} the price of an hour.",
+	"community.booking.pay_state_unpaid":
+		"State of a payment.",
+	"community.booking.pay_state_expired":
+		"State of a payment: the time to pay is over.",
+	"community.booking.pay_state_held":
+		"State of a payment: EkosLive has the money and pays the owner later.",
+	"community.booking.pay_state_settling":
+		"State of a payment.",
+	"community.booking.pay_state_disputed":
+		"State of a payment: the renter reported a problem.",
+	"community.booking.pay_state_released":
+		"State of a payment.",
+	"community.booking.pay_state_refunded":
+		"State of a payment.",
+	"community.booking.pay_state_partially_refunded":
+		"State of a payment.",
+	"community.booking.pay_refunded_amount":
+		"{0} is an amount.",
+	"community.booking.pay_owner_share":
+		"To the observatory's owner. {0} is their amount, {1} a percent and {2} EkosLive's amount.",
+	"community.booking.pay_processing":
+		"PayPal has not finished the payment yet.",
+	"community.booking.pay_until_renter":
+		"{0} is a date and time.",
+	"community.booking.pay_until_owner":
+		"{0} is a date and time.",
+	"community.booking.pay_with_paypal":
+		"Button. {0} is an amount.",
+	"community.booking.pay_from_wallet":
+		"Button: pays from the user's EkosLive balance.",
+	"community.booking.pay_wallet_sure":
+		"Question after pay_from_wallet. {0} and {1} are amounts.",
+	"community.booking.pay_safe":
+		"Under the pay buttons.",
+	"community.booking.pay_release_job":
+		"While an imaging job is not finished.",
+	"community.booking.pay_release_at":
+		"{0} is a date and time.",
+	"community.booking.pay_on_hold":
+		"PayPal checks a payment, e.g. after a complaint.",
+	"community.booking.pay_confirm":
+		"Button for the renter once the rental is over.",
+	"community.booking.pay_confirm_sure":
+		"Question after pay_confirm. {0} is an amount.",
+	"community.booking.pay_report":
+		"Button for the renter.",
+	"community.booking.pay_report_hint":
+		"Hint in the empty text box of a report.",
+	"community.booking.pay_report_send":
+		"Button that sends the report.",
+	"community.booking.pay_cancel_unpaid":
+		"Question before a booking is canceled.",
+	"community.booking.pay_cancel_paid":
+		"The same question for a paid booking. {0} is the amount that goes back, {1} the whole price.",
+	"community.booking.pay_back_paypal":
+		"Under pay_cancel_paid: where the money goes.",
+	"community.booking.pay_back_wallet":
+		"As pay_back_paypal.",
+	"community.booking.pay_done":
+		"After paying.",
+	"community.booking.pay_pending":
+		"After paying, when PayPal needs more time.",
+	"community.booking.pay_closed":
+		"After coming back from PayPal too late.",
+	"community.booking.pay_not_finished":
+		"After coming back from PayPal without paying.",
+	"community.booking.pay_unsure":
+		"When the answer about a payment did not arrive.",
+	"community.booking.pay_failed":
+		"When something about a payment did not work.",
+	"community.booking.pay_load_failed":
+		"In place of the payment.",
+	"community.booking.pay_messages":
+		"Title above the messages of the renter and the owner about one rental.",
+	"community.booking.pay_messages_about":
+		"While there are no messages.",
+	"community.booking.pay_message_percent":
+		"A line among the messages: somebody proposed a refund. {0} is a percent.",
+	"community.booking.pay_dispute_agree":
+		"While a problem is open. {0} is a date and time.",
+	"community.booking.pay_dispute_team":
+		"While EkosLive looks at the problem.",
+	"community.booking.pay_dispute_taken_back":
+		"When PayPal gave the renter the money back.",
+	"community.booking.pay_offer_mine":
+		"{0} is a percent, {1} an amount.",
+	"community.booking.pay_offer_theirs":
+		"{0} is a percent, {1} an amount.",
+	"community.booking.pay_offer_accept":
+		"Button. {0} is a percent.",
+	"community.booking.pay_offer_accept_sure":
+		"Question after pay_offer_accept. {0} is a percent, {1} an amount.",
+	"community.booking.pay_percent":
+		"Hint in an empty number field.",
+	"community.booking.pay_propose":
+		"Button beside that field.",
+	"community.booking.pay_propose_sure":
+		"Question after pay_propose. {0} is a percent, {1} an amount.",
+	"community.booking.pay_refund_all_sure":
+		"The same question for an owner who gives everything back. {0} is an amount.",
+	"community.booking.pay_solved":
+		"Button for the renter: takes the report back.",
+	"community.booking.pay_escalate":
+		"Button: EkosLive decides about the refund.",
+	"community.booking.survey_release":
+		"Question in the survey, for the renter.",
+	"community.booking.survey_pay":
+		"Answer to survey_release.",
+	"community.booking.survey_problem":
+		"Answer to survey_release.",
+	"community.booking.survey_frozen":
+		"In the survey, once survey_problem is chosen.",
 	"community.booking.job_about_owner":
 		"To the observatory's owner, on the page of a booking that is an imaging job.",
 	"community.booking.job_about_renter":
 		"To the renter, on the page of a booking that is an imaging job.",
-	"community.booking.job_approve_on_website":
-		"To the owner, in place of the Approve button's action, until they looked at the job in their schedule on the website.",
 	"community.booking.job_load_failed":
 		"Shown on the booking page in place of the imaging job's progress.",
 	"community.booking.job_state_waiting":
@@ -356,8 +466,6 @@ const context = {
 		"Button that sends the survey.",
 	"community.booking.survey_thanks":
 		"Shown in place of the survey once it is sent.",
-	"community.booking.survey_on_website":
-		"Shown in place of the survey when it can only be answered on the website.",
 	"community.booking.session_ending_soon":
 		"The same warning as session_ending, in the last minute.",
 	"community.messages.attach_file":
