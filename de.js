@@ -855,6 +855,7 @@ const de = {
 			remove_day: "Diesen Tag entfernen",
 			minimum_hours_note: "Mindeststunden an jedem gebuchten Tag: {0}",
 			locked_hours: "Der Eigentümer bucht das gesamte Zeitfenster für dich.",
+			gap_note: "Zwischen zwei Buchungen lassen wir {0} Minuten, um das Teleskop vorzubereiten.",
 			book_all_days: "Buche alle ausgewählten Tage und akzeptiere die Richtlinien, um die Anfrage zu senden.",
 			days_left_to_book: "Noch zu buchende Tage: {0}",
 			accept_to_continue: "Akzeptiere die Nutzungsrichtlinien, um fortzufahren.",

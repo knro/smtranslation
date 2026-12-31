@@ -822,6 +822,7 @@
 			remove_day: "移除此日",
 			minimum_hours_note: "每个预约日的最少小时数：{0}",
 			locked_hours: "所有者会为您预约整个时段。",
+			gap_note: "我们会在两次预约之间留出 {0} 分钟，用于准备望远镜。",
 			book_all_days: "预约所有选定日期并接受指南后即可发送申请。",
 			days_left_to_book: "尚未预约的天数：{0}",
 			accept_to_continue: "请接受使用指南后继续。",

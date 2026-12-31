@@ -852,6 +852,7 @@ const en = {
 			remove_day: "Remove this day",
 			minimum_hours_note: "Minimum hours on each booked day: {0}",
 			locked_hours: "The owner books the whole window for you.",
+			gap_note: "We leave {0} minutes between bookings to get the telescope ready.",
 			book_all_days: "Book every selected day and accept the guidelines to send the request.",
 			days_left_to_book: "Days still to book: {0}",
 			accept_to_continue: "Accept the usage guidelines to continue.",
