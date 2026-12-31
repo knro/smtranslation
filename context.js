@@ -231,19 +231,129 @@ const context = {
 	"community.booking.status_completed":
 		"Status of a booking whose time is over. Short, shown in a small pill.",
 	"community.booking.pay_renter":
-		"To the person who rents an observatory, on the booking page, above the pay_on_website button.",
+		"To the person who rents an observatory, on the booking page.",
 	"community.booking.pay_owner":
 		"To the observatory's owner, on the booking page, while the renter has not paid yet.",
-	"community.booking.pay_on_website":
-		"Button that opens the website ekoslive.com, where the renter pays.",
-	"community.booking.open_website":
-		"Button that opens this booking on the website ekoslive.com.",
+	"community.booking.pay_title":
+		"Title of the card with a booking's payment.",
+	"community.booking.pay_line":
+		"{0} is an amount, {1} a number of hours, {2} the price of an hour.",
+	"community.booking.pay_state_unpaid":
+		"State of a payment.",
+	"community.booking.pay_state_expired":
+		"State of a payment: the time to pay is over.",
+	"community.booking.pay_state_held":
+		"State of a payment: EkosLive has the money and pays the owner later.",
+	"community.booking.pay_state_settling":
+		"State of a payment.",
+	"community.booking.pay_state_disputed":
+		"State of a payment: the renter reported a problem.",
+	"community.booking.pay_state_released":
+		"State of a payment.",
+	"community.booking.pay_state_refunded":
+		"State of a payment.",
+	"community.booking.pay_state_partially_refunded":
+		"State of a payment.",
+	"community.booking.pay_refunded_amount":
+		"{0} is an amount.",
+	"community.booking.pay_owner_share":
+		"To the observatory's owner. {0} is their amount, {1} a percent and {2} EkosLive's amount.",
+	"community.booking.pay_processing":
+		"PayPal has not finished the payment yet.",
+	"community.booking.pay_until_renter":
+		"{0} is a date and time.",
+	"community.booking.pay_until_owner":
+		"{0} is a date and time.",
+	"community.booking.pay_with_paypal":
+		"Button. {0} is an amount.",
+	"community.booking.pay_from_wallet":
+		"Button: pays from the user's EkosLive balance.",
+	"community.booking.pay_wallet_sure":
+		"Question after pay_from_wallet. {0} and {1} are amounts.",
+	"community.booking.pay_safe":
+		"Under the pay buttons.",
+	"community.booking.pay_release_job":
+		"While an imaging job is not finished.",
+	"community.booking.pay_release_at":
+		"{0} is a date and time.",
+	"community.booking.pay_on_hold":
+		"PayPal checks a payment, e.g. after a complaint.",
+	"community.booking.pay_confirm":
+		"Button for the renter once the rental is over.",
+	"community.booking.pay_confirm_sure":
+		"Question after pay_confirm. {0} is an amount.",
+	"community.booking.pay_report":
+		"Button for the renter.",
+	"community.booking.pay_report_hint":
+		"Hint in the empty text box of a report.",
+	"community.booking.pay_report_send":
+		"Button that sends the report.",
+	"community.booking.pay_cancel_unpaid":
+		"Question before a booking is canceled.",
+	"community.booking.pay_cancel_paid":
+		"The same question for a paid booking. {0} is the amount that goes back, {1} the whole price.",
+	"community.booking.pay_back_paypal":
+		"Under pay_cancel_paid: where the money goes.",
+	"community.booking.pay_back_wallet":
+		"As pay_back_paypal.",
+	"community.booking.pay_done":
+		"After paying.",
+	"community.booking.pay_pending":
+		"After paying, when PayPal needs more time.",
+	"community.booking.pay_closed":
+		"After coming back from PayPal too late.",
+	"community.booking.pay_not_finished":
+		"After coming back from PayPal without paying.",
+	"community.booking.pay_unsure":
+		"When the answer about a payment did not arrive.",
+	"community.booking.pay_failed":
+		"When something about a payment did not work.",
+	"community.booking.pay_load_failed":
+		"In place of the payment.",
+	"community.booking.pay_messages":
+		"Title above the messages of the renter and the owner about one rental.",
+	"community.booking.pay_messages_about":
+		"While there are no messages.",
+	"community.booking.pay_message_percent":
+		"A line among the messages: somebody proposed a refund. {0} is a percent.",
+	"community.booking.pay_dispute_agree":
+		"While a problem is open. {0} is a date and time.",
+	"community.booking.pay_dispute_team":
+		"While EkosLive looks at the problem.",
+	"community.booking.pay_dispute_taken_back":
+		"When PayPal gave the renter the money back.",
+	"community.booking.pay_offer_mine":
+		"{0} is a percent, {1} an amount.",
+	"community.booking.pay_offer_theirs":
+		"{0} is a percent, {1} an amount.",
+	"community.booking.pay_offer_accept":
+		"Button. {0} is a percent.",
+	"community.booking.pay_offer_accept_sure":
+		"Question after pay_offer_accept. {0} is a percent, {1} an amount.",
+	"community.booking.pay_percent":
+		"Hint in an empty number field.",
+	"community.booking.pay_propose":
+		"Button beside that field.",
+	"community.booking.pay_propose_sure":
+		"Question after pay_propose. {0} is a percent, {1} an amount.",
+	"community.booking.pay_refund_all_sure":
+		"The same question for an owner who gives everything back. {0} is an amount.",
+	"community.booking.pay_solved":
+		"Button for the renter: takes the report back.",
+	"community.booking.pay_escalate":
+		"Button: EkosLive decides about the refund.",
+	"community.booking.survey_release":
+		"Question in the survey, for the renter.",
+	"community.booking.survey_pay":
+		"Answer to survey_release.",
+	"community.booking.survey_problem":
+		"Answer to survey_release.",
+	"community.booking.survey_frozen":
+		"In the survey, once survey_problem is chosen.",
 	"community.booking.job_about_owner":
 		"To the observatory's owner, on the page of a booking that is an imaging job.",
 	"community.booking.job_about_renter":
 		"To the renter, on the page of a booking that is an imaging job.",
-	"community.booking.job_approve_on_website":
-		"To the owner, in place of the Approve button's action, until they looked at the job in their schedule on the website.",
 	"community.booking.job_load_failed":
 		"Shown on the booking page in place of the imaging job's progress.",
 	"community.booking.job_state_waiting":
@@ -260,6 +370,208 @@ const context = {
 		"State of an imaging job: it ended without a single photo.",
 	"community.booking.job_on_hold":
 		"State of an imaging job: stopped for now by bad weather, it goes on later.",
+	"community.booking.job_look_title":
+		"Title of a card on the booking page, for the observatory's owner: how an imaging job they were asked for fits among their own.",
+	"community.booking.job_look_about":
+		"In that card, before the owner pressed job_look.",
+	"community.booking.job_look":
+		"Button that asks the owner's equipment when the job would run. It starts nothing. Short.",
+	"community.booking.job_look_again":
+		"The same button once it was pressed. Short.",
+	"community.booking.job_look_failed":
+		"In that card, when the equipment or the server gave no answer.",
+	"community.booking.job_busy":
+		"In that card, while the equipment is taking photos and can't plan.",
+	"community.booking.job_no_plan":
+		"In that card, when only the length of the job is known.",
+	"community.booking.job_runs":
+		"{0} is a day with a start and an end time, e.g. \"Mon, Dec 28, 07:28 PM - 09:14 PM\".",
+	"community.booking.job_no_time":
+		"In that card, when the job has no time in the nights the equipment plans ahead.",
+	"community.booking.job_invalid":
+		"In that card, when the equipment refuses the job.",
+	"community.booking.job_parts_planned":
+		"A job has a part for each target or mosaic tile. {0} is how many have a time, {1} how many there are.",
+	"community.booking.job_alone":
+		"In that card, when the owner has no other jobs.",
+	"community.booking.job_unchanged":
+		"In that card, when the new job moves none of the owner's other jobs.",
+	"community.booking.job_changed":
+		"Heading of the list of the owner's own jobs that the new one moves. Each has job_now and job_with under its name.",
+	"community.booking.job_now":
+		"When one of the owner's jobs runs without the new job. {0} is a day with times, or job_entry_no_time.",
+	"community.booking.job_with":
+		"When the same job runs once the new one is approved. {0} as in job_now.",
+	"community.booking.job_entry_no_time":
+		"In place of a day with times, in job_now and job_with. Short.",
+	"community.booking.job_times_note":
+		"Small note under the times in that card.",
+	"community.booking.job_length":
+		"{0} is a length of time, e.g. \"2 h 15 min\": how long the job needs the equipment.",
+	"community.booking.job_length_about":
+		"As job_length, while it is an estimate.",
+	"community.booking.job_price":
+		"{0} is an amount, e.g. \"$42.50\".",
+	"community.booking.job_price_about":
+		"As job_price, while it is an estimate.",
+	"community.booking.job_deadline":
+		"{0} is a day, e.g. \"Mon, Dec 28\". The job ends by itself after it.",
+	"community.booking.job_limit_altitude":
+		"One of the conditions a photo is taken under, in a list with commas. {0} is degrees above the horizon.",
+	"community.booking.job_limit_moon":
+		"Another of these conditions. {0} is the angle between the target and the moon.",
+	"community.booking.job_limit_moon_altitude":
+		"Another of these conditions. {0} is how high the moon may be.",
+	"community.booking.job_mosaic":
+		"{0} is a target's name, {1} columns and {2} rows, e.g. \"M 31, mosaic 2 × 1\".",
+	"community.booking.job_history":
+		"Heading of a list of what happened to the job, with times.",
+	"community.booking.job_see_photos":
+		"Button that opens the app's photo viewer. Short.",
+	"community.booking.job_photos_where":
+		"{0} is how many photos reached the renter's storage.",
+	"community.booking.job_cancel":
+		"Button on the page of an approved imaging job, for the renter and the owner. Short.",
+	"community.booking.job_confirm_cancel":
+		"Question after job_cancel, with Yes and No.",
+	"community.booking.plan_title":
+		"Title of the page where a renter plans photos a rig takes by itself, and the button that opens it.",
+	"community.booking.plan_about":
+		"Beside that button.",
+	"community.booking.plan_not_free":
+		"In place of the page while paying is not possible in the app.",
+	"community.booking.plan_step_review":
+		"Name of the third step: a last look before sending.",
+	"community.booking.plan_pick":
+		"Title above a list of galaxies, nebulae and so on.",
+	"community.booking.plan_search":
+		"Hint in the empty search box. M 31 and Orion are names of objects.",
+	"community.booking.plan_kind_nebulae":
+		"A kind of object in the sky.",
+	"community.booking.plan_kind_clusters":
+		"A kind of object in the sky: star clusters.",
+	"community.booking.plan_kind_dark":
+		"A kind of object in the sky.",
+	"community.booking.plan_hours_up":
+		"{0} is a number of hours the object is high enough to be photographed.",
+	"community.booking.plan_not_found":
+		"When a search finds nothing. The example is in hours and degrees.",
+	"community.booking.plan_add":
+		"Button. {0} is the name of an object.",
+	"community.booking.plan_in_job":
+		"Title above the objects the user has picked.",
+	"community.booking.plan_full":
+		"{0} is a number.",
+	"community.booking.plan_move":
+		"Under a picture of the sky with a frame that shows what is photographed.",
+	"community.booking.plan_sky_failed":
+		"In its place when the picture did not load.",
+	"community.booking.plan_fixed_angle":
+		"For a rig without a rotator.",
+	"community.booking.plan_adjust":
+		"Opens settings for the frame on the sky.",
+	"community.booking.plan_coordinates":
+		"J2000 is a standard for coordinates; keep it.",
+	"community.booking.plan_coordinates_bad":
+		"After typing coordinates.",
+	"community.booking.plan_angle":
+		"How much the camera is turned, in degrees.",
+	"community.booking.plan_columns":
+		"Of a mosaic: how many photos beside each other.",
+	"community.booking.plan_rows":
+		"Of a mosaic: how many photos above each other.",
+	"community.booking.plan_overlap":
+		"How much the photos of a mosaic overlap, in percent.",
+	"community.booking.plan_next_photos":
+		"Button to the second step.",
+	"community.booking.plan_next_review":
+		"Button to the third step.",
+	"community.booking.plan_starter_lrgb":
+		"Ready settings for photos of a galaxy. LRGB are filters; keep it.",
+	"community.booking.plan_starter_sho":
+		"Ready settings for photos of a nebula. SHO are filters; keep it.",
+	"community.booking.plan_starter_color":
+		"Ready settings for a rig with a color camera and no filters.",
+	"community.booking.plan_same_as":
+		"{0} is the name of another object in the job, whose photo settings are used.",
+	"community.booking.plan_no_photos":
+		"Under an object without photo settings.",
+	"community.booking.plan_edit":
+		"Button.",
+	"community.booking.plan_add_line":
+		"Button: adds photos through another filter.",
+	"community.booking.plan_earlier":
+		"Button and title: photo settings of the user's earlier jobs.",
+	"community.booking.plan_use":
+		"Button beside each of those.",
+	"community.booking.plan_use_all":
+		"Button.",
+	"community.booking.plan_type":
+		"Above the choices Light, Flat, Dark and Bias.",
+	"community.booking.plan_seconds":
+		"Exposure time.",
+	"community.booking.plan_count":
+		"Above a number.",
+	"community.booking.plan_pick_filter":
+		"When a filter is not chosen yet.",
+	"community.booking.plan_was":
+		"{0} is the name of a filter on another rig.",
+	"community.booking.plan_temperature":
+		"Of the camera.",
+	"community.booking.plan_dither":
+		"After how many photos the telescope moves a little, which gives cleaner pictures.",
+	"community.booking.plan_delay":
+		"Between two photos.",
+	"community.booking.plan_as_rig":
+		"Hint in an empty number box: the setting is left as it is. Keep it very short.",
+	"community.booking.plan_checking":
+		"While the server checks the job.",
+	"community.booking.plan_good":
+		"When the check found nothing wrong.",
+	"community.booking.plan_total":
+		"{0} is a length of time, {1} a number of photos.",
+	"community.booking.plan_when":
+		"Title above the limits for the photos.",
+	"community.booking.plan_min_altitude":
+		"Above a number of degrees.",
+	"community.booking.plan_moon_distance":
+		"Above a number of degrees.",
+	"community.booking.plan_moon_altitude":
+		"Above a number of degrees.",
+	"community.booking.plan_limits_about":
+		"Under those three.",
+	"community.booking.plan_note":
+		"Above a text box.",
+	"community.booking.plan_next_title":
+		"Title above four short texts.",
+	"community.booking.plan_next_owner":
+		"What happens after sending the request, 1 of 4.",
+	"community.booking.plan_next_wait":
+		"2 of 4.",
+	"community.booking.plan_next_rig":
+		"3 of 4.",
+	"community.booking.plan_next_cancel":
+		"4 of 4.",
+	"community.booking.plan_sent":
+		"Title of a message after sending.",
+	"community.booking.plan_sent_about":
+		"Text of that message.",
+	"community.booking.plan_bad_photos":
+		"A problem with the job. {0} is the name of an object.",
+	"community.booking.plan_bad_tiles":
+		"A problem with the job. {0} is the name of an object, {1} a number.",
+	"community.booking.plan_bad_mosaic":
+		"A problem with the job. {0} is the name of an object.",
+	"community.booking.plan_bad_exposure":
+		"A problem with the job. {0} is the name of an object, {1} a number.",
+	"community.booking.plan_bad_filter":
+		"A problem with the job. {0} is the name of an object.",
+	"community.booking.plan_bad_calibration":
+		"A problem with the job. Darks, flats and bias are photos that clean up the others.",
+	"community.booking.plan_bad_low":
+		"A problem with the job. {0} is the name of an object, {1} a number.",
+	"community.booking.plan_bad_long":
+		"A problem with the job. {0} is a number.",
 	"community.booking.reviews":
 		"Title of the section with what renters wrote about an observatory.",
 	"community.booking.no_reviews":
@@ -294,8 +606,6 @@ const context = {
 		"Button that sends the survey.",
 	"community.booking.survey_thanks":
 		"Shown in place of the survey once it is sent.",
-	"community.booking.survey_on_website":
-		"Shown in place of the survey when it can only be answered on the website.",
 	"community.booking.session_ending_soon":
 		"The same warning as session_ending, in the last minute.",
 	"community.messages.attach_file":
@@ -1840,6 +2150,188 @@ const context = {
 		"Error when acquisition data has no filter.",
 	"community.booking.hourly_rate":
 		"What renting an observatory costs. {0} is the price of one hour, with its currency or in credits.",
+	"community.rental.tab_rental":
+		"Name of a tab in an observatory's settings: how it is rented out.",
+	"community.rental.tab_jobs":
+		"Name of a tab in an observatory's settings: photos the rig takes by itself for renters.",
+	"community.rental.load_failed":
+		"When these settings could not be read.",
+	"community.rental.profile_title":
+		"Title over the choice of the equipment profile renters get.",
+	"community.rental.profile_about":
+		"Under that title.",
+	"community.rental.calendar_title":
+		"Title over a calendar where the owner closes days.",
+	"community.rental.calendar_about":
+		"Under that title.",
+	"community.rental.calendar_legend":
+		"Under the calendar. Closed days are drawn with a line through them.",
+	"community.rental.close_days":
+		"Button. Renters can't ask for the picked days any more.",
+	"community.rental.open_days":
+		"Button. Renters can ask for the picked days again.",
+	"community.rental.rules_title":
+		"Title over the rules a booking has to follow.",
+	"community.rental.hourly_price":
+		"Name of a number the owner sets. $ is US dollars.",
+	"community.rental.fewest_days":
+		"Name of a number the owner sets.",
+	"community.rental.most_days":
+		"Name of a number the owner sets.",
+	"community.rental.any_days":
+		"In place of the most days, when the owner set none. Keep it very short.",
+	"community.rental.fewest_hours":
+		"Title over the choices 1, 2, 3 or the whole night.",
+	"community.rental.auto_shutdown":
+		"Name of a switch in the owner's booking rules.",
+	"community.rental.auto_shutdown_about":
+		"Under that switch. The shutdown steps are what the owner set in the rig's schedule, such as closing the roof. With the switch off, only the last sentence happens.",
+	"community.rental.whole_night":
+		"One of those choices: a renter takes the whole night.",
+	"community.rental.guidelines_about":
+		"Over the box where the owner writes rules for renters.",
+	"community.rental.guidelines_formatted":
+		"A warning. The text has bold words, headings or links that the app can't keep.",
+	"community.rental.accept_jobs":
+		"Name of a switch.",
+	"community.rental.accept_about":
+		"Under that switch.",
+	"community.rental.job_rate":
+		"Under that switch, once paying is possible. {0} is a price such as $20.00.",
+	"community.rental.rig_title":
+		"Title over what the rig says of itself.",
+	"community.rental.rig_about":
+		"Under that title.",
+	"community.rental.sync":
+		"Button: read the rig now.",
+	"community.rental.synced_at":
+		"{0} is a date and time.",
+	"community.rental.not_synced":
+		"In place of that date.",
+	"community.rental.synced":
+		"After reading the rig.",
+	"community.rental.synced_partly":
+		"After reading the rig, when something is still missing.",
+	"community.rental.unknown":
+		"In place of a value the rig has not told.",
+	"community.rental.train_about":
+		"Under the choice of the optical train.",
+	"community.rental.gear":
+		"Name of a value read from the rig.",
+	"community.rental.view":
+		"Name of a value read from the rig, such as 2.1° × 1.4°.",
+	"community.rental.view_about":
+		"Under it.",
+	"community.rental.camera_values":
+		"Name of a value read from the rig, such as Gain 100, Offset 50, -10°C.",
+	"community.rental.camera_about":
+		"Under it.",
+	"community.rental.rotator_yes":
+		"Under the line that says the rig has a rotator, a device that turns the camera.",
+	"community.rental.rotator_no":
+		"Under the line that says the rig has none.",
+	"community.rental.camera_angle":
+		"Name of a value read from the rig, in degrees.",
+	"community.rental.angle_about":
+		"Under it. A plate solve finds where the telescope points from a photo.",
+	"community.rental.limits_title":
+		"Title over the numbers that limit what renters may ask.",
+	"community.rental.lim_minAltitude":
+		"Name of a number, in degrees above the horizon.",
+	"community.rental.lim_moonDistance":
+		"Name of a number, in degrees.",
+	"community.rental.lim_maxExposure":
+		"Name of a number.",
+	"community.rental.lim_maxHours":
+		"Name of a number.",
+	"community.rental.lim_maxTargets":
+		"Name of a number.",
+	"community.rental.lim_maxTiles":
+		"Name of a number. A mosaic is one picture made of several parts.",
+	"community.rental.filters_title":
+		"Title over a list of the filters in the rig.",
+	"community.rental.filters_about":
+		"Under that title.",
+	"community.rental.filters_none":
+		"In place of the list.",
+	"community.rental.type_choose":
+		"In the choice of what a filter is, before anything is chosen.",
+	"community.rental.type_other":
+		"The last of the filter types: none of the others.",
+	"community.rental.type_sure":
+		"Under a filter whose type was found by its name.",
+	"community.rental.type_likely":
+		"Under a filter whose type is a guess. {0} is a type such as Luminance.",
+	"community.rental.type_ask":
+		"Under a filter whose type nobody knows.",
+	"community.rental.calibration":
+		"Name of a switch. Darks, flats and bias are photos that clean up the others.",
+	"community.rental.calibration_about":
+		"Under that switch.",
+	"community.rental.unsaved":
+		"Beside the Save button.",
+	"community.rental.ready_title":
+		"Title over a list of checks.",
+	"community.rental.ready_about":
+		"Under that title.",
+	"community.rental.ready_sync":
+		"In that list, before the rig was read.",
+	"community.rental.location_yes":
+		"A check that is fine: the observatory has a location.",
+	"community.rental.location_no":
+		"A check that is not fine. General is the name of a tab.",
+	"community.rental.public_yes":
+		"A check that is fine.",
+	"community.rental.public_no":
+		"A check that is not fine. General is the name of a tab.",
+	"community.rental.approved_yes":
+		"A check that is fine.",
+	"community.rental.approved_no":
+		"A check that is not fine yet.",
+	"community.rental.photo_yes":
+		"A check that is fine.",
+	"community.rental.photo_no":
+		"A check that is not fine. General is the name of a tab.",
+	"community.rental.equipment_yes":
+		"A check that is fine.",
+	"community.rental.equipment_no":
+		"A check that is not fine.",
+	"community.rental.types_yes":
+		"A check that is fine.",
+	"community.rental.types_no":
+		"A check that is not fine. {0} is a number.",
+	"community.rental.online_yes":
+		"A check that is fine.",
+	"community.rental.online_no":
+		"A check that is not fine.",
+	"community.rental.startup_yes":
+		"A check that is fine: the rig opens by itself.",
+	"community.rental.startup_no":
+		"A check that is not fine.",
+	"community.rental.shutdown_yes":
+		"A check that is fine: the rig closes by itself.",
+	"community.rental.shutdown_no":
+		"A check that is not fine.",
+	"community.rental.test_title":
+		"Title over a test of the rig.",
+	"community.rental.test_about":
+		"Under that title.",
+	"community.rental.test_start":
+		"Button.",
+	"community.rental.test_stop":
+		"Button.",
+	"community.rental.test_ask_title":
+		"Title of a question before the test starts.",
+	"community.rental.test_ask":
+		"The question before the test starts. The telescope moves by itself then, so people must be away from it.",
+	"community.rental.test_starting":
+		"The state of the test, before the rig says more.",
+	"community.rental.test_done":
+		"The end of the test.",
+	"community.rental.test_part":
+		"The end of the test. {0} and {1} are numbers.",
+	"community.rental.test_failed":
+		"The end of the test, when the rig gave no reason.",
 	"community.equipment.types":
 		"Title of the page with the kinds of equipment, such as cameras and mounts.",
 	"community.equipment.search_title":
