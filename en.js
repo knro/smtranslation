@@ -1444,6 +1444,8 @@ const en = {
 	ekos: {
 		steps: {
 			polar: "Polar",
+			focus: "Focus",
+			scheduler: "Scheduler",
 			skipped: "Skipped",
 			off_by: "{0} off",
 			next_step: "Next: {0}",

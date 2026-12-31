@@ -24,6 +24,10 @@ const context = {
 		"Accessible name of the settings (tune) icon in a Unified mode card's title row: opens that module's settings page over the image. {0} is the module's name (Capture, Focus, Align, Guide, Scheduler).",
 	"ekos.steps.polar":
 		"Polar Alignment's name under its round dial on the image's left edge (Unified mode): one word, about 9 characters at most.",
+	"ekos.steps.focus":
+		"The Focus module's name under its round dial on the image's left edge (Unified mode); its card has the full title, tourGuide.title_focus. One short word, about 9 characters at most: a longer one is cut with \"...\".",
+	"ekos.steps.scheduler":
+		"The Scheduler's name under its round dial (a calendar) on the image's left edge (Unified mode); its card has the full title, tourGuide.title_scheduler. One short word, about 9 characters at most, such as \"Agenda\": a longer one is cut with \"...\".",
 	"ekos.steps.skipped":
 		"Under a module's dial: the user chose Skip for this step. About 12 characters at most.",
 	"ekos.steps.off_by":

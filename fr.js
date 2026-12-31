@@ -1425,6 +1425,8 @@ const fr = {
 	ekos: {
 		steps: {
 			polar: "Polaire",
+			focus: "Focus",
+			scheduler: "Planning",
 			skipped: "Passé",
 			off_by: "écart {0}",
 			next_step: "Suivant : {0}",

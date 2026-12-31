@@ -112,7 +112,7 @@ const ja = {
 		switch_camera_busy: "カメラを切り替えるには撮影を停止してください",
 		card_settings: "{0}の設定",
 		graphs: "グラフ",
-		accessories: "アクセサリー",
+		accessories: "アクセサリ",
 		prep: "準備",
 		run: "実行",
 		stage: "段階",
@@ -1080,7 +1080,7 @@ const ja = {
 		run: "実行",
 		Aborted: "中止",
 		"Calibration error": "キャリブレーションエラー",
-		Capturing: "キャプチャ中",
+		Capturing: "撮影中",
 		Streaming: "ストリーミング中",
 		"In Progress": "進行中",
 		"Setting Temperature": "設定温度",
@@ -1406,6 +1406,8 @@ const ja = {
 	ekos: {
 		steps: {
 			polar: "極軸",
+			focus: "フォーカス",
+			scheduler: "予定",
 			skipped: "スキップ",
 			off_by: "誤差 {0}",
 			next_step: "次：{0}",

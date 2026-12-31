@@ -425,7 +425,7 @@
 		title_capture: "拍摄",
 		title_mount: "赤道仪",
 		title_observatory: "天文台",
-		title_scheduler: "序列",
+		title_scheduler: "调度器",
 		title_indi: "INDI控制面板",
 		title_quick_controls: "快速控制",
 		title_preview: "预览图像",
@@ -1378,6 +1378,8 @@
 	ekos: {
 		steps: {
 			polar: "极轴",
+			focus: "调焦",
+			scheduler: "调度",
 			skipped: "已跳过",
 			off_by: "偏差 {0}",
 			next_step: "下一步：{0}",
