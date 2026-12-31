@@ -2822,6 +2822,7 @@ const de = {
 		level: "Benachrichtigungs-Level",
 		settings: "EkosLive Pro Einstellungen",
 		pushover: {
+			paid_only: "Push-Benachrichtigungen sind in EkosLive Pro und Ultimate enthalten.",
 			intro: "Erhalten Sie eine Meldung auf Ihrem Telefon, wenn eine Sitzung fehlschlägt, auch wenn diese App geschlossen ist.",
 			step_install: "Installieren Sie die Pushover App und erstellen Sie ein Konto. Nach einer kostenlosen Testphase zahlen Sie einmalig.",
 			get_pushover: "Pushover holen",

@@ -2720,6 +2720,7 @@
 		level: "通知级别",
 		settings: "EkosLive Pro设置",
 		pushover: {
+			paid_only: "推送通知包含在 EkosLive Pro 和 Ultimate 中。",
 			intro: "拍摄任务失败时，即使本应用已关闭，您的手机也会收到提醒。",
 			step_install: "安装 Pushover 应用并创建账户。可免费试用，之后一次性付费。",
 			get_pushover: "获取 Pushover",

@@ -2877,6 +2877,7 @@ const en = {
 		level: "Notification Level",
 		settings: "EkosLive Pro Settings",
 		pushover: {
+			paid_only: "Push notifications come with EkosLive Pro and Ultimate.",
 			intro: "Get an alert on your phone when a session fails, even when this app is closed.",
 			step_install: "Install the Pushover app and create an account. It has a free trial, then a one-time price.",
 			get_pushover: "Get Pushover",

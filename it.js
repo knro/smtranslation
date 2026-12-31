@@ -2877,6 +2877,7 @@ const it = {
 		level: "Livello di notifica",
 		settings: "Impostazioni EkosLive Pro",
 		pushover: {
+			paid_only: "Le notifiche push sono incluse in EkosLive Pro e Ultimate.",
 			intro: "Ricevi un avviso sul telefono quando una sessione fallisce, anche se questa app è chiusa.",
 			step_install: "Installa l'app Pushover e crea un account. Ha una prova gratuita, poi un pagamento unico.",
 			get_pushover: "Scarica Pushover",

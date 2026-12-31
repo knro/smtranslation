@@ -2802,6 +2802,7 @@ const ja = {
 		level: "通知レベル",
 		settings: "EkosLive Pro 設定",
 		pushover: {
+			paid_only: "プッシュ通知は EkosLive Pro と Ultimate に含まれます。",
 			intro: "このアプリを閉じていても、撮影が失敗したときにスマートフォンへ通知します。",
 			step_install: "Pushover アプリをインストールしてアカウントを作成します。無料試用の後は買い切りです。",
 			get_pushover: "Pushover を入手",
