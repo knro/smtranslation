@@ -432,6 +432,144 @@ const context = {
 		"Button on the page of an approved imaging job, for the renter and the owner. Short.",
 	"community.booking.job_confirm_cancel":
 		"Question after job_cancel, with Yes and No.",
+	"community.booking.plan_title":
+		"Title of the page where a renter plans photos a rig takes by itself, and the button that opens it.",
+	"community.booking.plan_about":
+		"Beside that button.",
+	"community.booking.plan_not_free":
+		"In place of the page while paying is not possible in the app.",
+	"community.booking.plan_step_review":
+		"Name of the third step: a last look before sending.",
+	"community.booking.plan_pick":
+		"Title above a list of galaxies, nebulae and so on.",
+	"community.booking.plan_search":
+		"Hint in the empty search box. M 31 and Orion are names of objects.",
+	"community.booking.plan_kind_nebulae":
+		"A kind of object in the sky.",
+	"community.booking.plan_kind_clusters":
+		"A kind of object in the sky: star clusters.",
+	"community.booking.plan_kind_dark":
+		"A kind of object in the sky.",
+	"community.booking.plan_hours_up":
+		"{0} is a number of hours the object is high enough to be photographed.",
+	"community.booking.plan_not_found":
+		"When a search finds nothing. The example is in hours and degrees.",
+	"community.booking.plan_add":
+		"Button. {0} is the name of an object.",
+	"community.booking.plan_in_job":
+		"Title above the objects the user has picked.",
+	"community.booking.plan_full":
+		"{0} is a number.",
+	"community.booking.plan_move":
+		"Under a picture of the sky with a frame that shows what is photographed.",
+	"community.booking.plan_sky_failed":
+		"In its place when the picture did not load.",
+	"community.booking.plan_fixed_angle":
+		"For a rig without a rotator.",
+	"community.booking.plan_adjust":
+		"Opens settings for the frame on the sky.",
+	"community.booking.plan_coordinates":
+		"J2000 is a standard for coordinates; keep it.",
+	"community.booking.plan_coordinates_bad":
+		"After typing coordinates.",
+	"community.booking.plan_angle":
+		"How much the camera is turned, in degrees.",
+	"community.booking.plan_columns":
+		"Of a mosaic: how many photos beside each other.",
+	"community.booking.plan_rows":
+		"Of a mosaic: how many photos above each other.",
+	"community.booking.plan_overlap":
+		"How much the photos of a mosaic overlap, in percent.",
+	"community.booking.plan_next_photos":
+		"Button to the second step.",
+	"community.booking.plan_next_review":
+		"Button to the third step.",
+	"community.booking.plan_starter_lrgb":
+		"Ready settings for photos of a galaxy. LRGB are filters; keep it.",
+	"community.booking.plan_starter_sho":
+		"Ready settings for photos of a nebula. SHO are filters; keep it.",
+	"community.booking.plan_starter_color":
+		"Ready settings for a rig with a color camera and no filters.",
+	"community.booking.plan_same_as":
+		"{0} is the name of another object in the job, whose photo settings are used.",
+	"community.booking.plan_no_photos":
+		"Under an object without photo settings.",
+	"community.booking.plan_edit":
+		"Button.",
+	"community.booking.plan_add_line":
+		"Button: adds photos through another filter.",
+	"community.booking.plan_earlier":
+		"Button and title: photo settings of the user's earlier jobs.",
+	"community.booking.plan_use":
+		"Button beside each of those.",
+	"community.booking.plan_use_all":
+		"Button.",
+	"community.booking.plan_type":
+		"Above the choices Light, Flat, Dark and Bias.",
+	"community.booking.plan_seconds":
+		"Exposure time.",
+	"community.booking.plan_count":
+		"Above a number.",
+	"community.booking.plan_pick_filter":
+		"When a filter is not chosen yet.",
+	"community.booking.plan_was":
+		"{0} is the name of a filter on another rig.",
+	"community.booking.plan_temperature":
+		"Of the camera.",
+	"community.booking.plan_dither":
+		"After how many photos the telescope moves a little, which gives cleaner pictures.",
+	"community.booking.plan_delay":
+		"Between two photos.",
+	"community.booking.plan_as_rig":
+		"Hint in an empty number box: the setting is left as it is. Keep it very short.",
+	"community.booking.plan_checking":
+		"While the server checks the job.",
+	"community.booking.plan_good":
+		"When the check found nothing wrong.",
+	"community.booking.plan_total":
+		"{0} is a length of time, {1} a number of photos.",
+	"community.booking.plan_when":
+		"Title above the limits for the photos.",
+	"community.booking.plan_min_altitude":
+		"Above a number of degrees.",
+	"community.booking.plan_moon_distance":
+		"Above a number of degrees.",
+	"community.booking.plan_moon_altitude":
+		"Above a number of degrees.",
+	"community.booking.plan_limits_about":
+		"Under those three.",
+	"community.booking.plan_note":
+		"Above a text box.",
+	"community.booking.plan_next_title":
+		"Title above four short texts.",
+	"community.booking.plan_next_owner":
+		"What happens after sending the request, 1 of 4.",
+	"community.booking.plan_next_wait":
+		"2 of 4.",
+	"community.booking.plan_next_rig":
+		"3 of 4.",
+	"community.booking.plan_next_cancel":
+		"4 of 4.",
+	"community.booking.plan_sent":
+		"Title of a message after sending.",
+	"community.booking.plan_sent_about":
+		"Text of that message.",
+	"community.booking.plan_bad_photos":
+		"A problem with the job. {0} is the name of an object.",
+	"community.booking.plan_bad_tiles":
+		"A problem with the job. {0} is the name of an object, {1} a number.",
+	"community.booking.plan_bad_mosaic":
+		"A problem with the job. {0} is the name of an object.",
+	"community.booking.plan_bad_exposure":
+		"A problem with the job. {0} is the name of an object, {1} a number.",
+	"community.booking.plan_bad_filter":
+		"A problem with the job. {0} is the name of an object.",
+	"community.booking.plan_bad_calibration":
+		"A problem with the job. Darks, flats and bias are photos that clean up the others.",
+	"community.booking.plan_bad_low":
+		"A problem with the job. {0} is the name of an object, {1} a number.",
+	"community.booking.plan_bad_long":
+		"A problem with the job. {0} is a number.",
 	"community.booking.reviews":
 		"Title of the section with what renters wrote about an observatory.",
 	"community.booking.no_reviews":
