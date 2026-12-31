@@ -3238,6 +3238,7 @@ const it = {
 		done_aye: "Agli ordini! Il comando è in viaggio.",
 		done_stars: "Comando inviato. Le stelle sono state avvisate.",
 		all_stop: "Arresto totale. La montatura ha ricevuto l'ordine di fermarsi.",
+		scheduler_running: "Il pianificatore è in esecuzione. Fermalo prima, poi potrò cancellare i lavori.",
 	},
 	social: {
 		social_profile: "Profilo sociale",

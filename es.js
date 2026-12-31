@@ -3243,6 +3243,7 @@ const es = {
 		done_aye: "¡A la orden! El comando va en camino.",
 		done_stars: "Orden enviada. Las estrellas ya están avisadas.",
 		all_stop: "Alto total. La montura ha recibido la orden de detenerse.",
+		scheduler_running: "La programadora está en marcha. Deténgala primero y después podré borrar los trabajos.",
 	},
 	social: {
 		social_profile: "Perfil social",

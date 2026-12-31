@@ -3238,6 +3238,7 @@ const en = {
 		done_aye: "Aye aye! The command is on its way.",
 		done_stars: "Command sent. The stars have been notified.",
 		all_stop: "All stop. The mount has been told to halt.",
+		scheduler_running: "The scheduler is running. Please stop it first, then I can clear the jobs.",
 	},
 	social: {
 		social_profile: "Social Profile",

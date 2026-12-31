@@ -3075,6 +3075,7 @@
 		done_aye: "遵命！指令已经上路。",
 		done_stars: "指令已发送。星星们已收到通知。",
 		all_stop: "全面停止。已命令赤道仪停下。",
+		scheduler_running: "调度器正在运行。请先停止它，然后我就可以清除任务。",
 	},
 	social: {
 		social_profile: "社交资料",

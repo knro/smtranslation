@@ -3181,6 +3181,7 @@ const de = {
 		done_aye: "Aye, aye! Der Befehl ist unterwegs.",
 		done_stars: "Befehl gesendet. Die Sterne wissen Bescheid.",
 		all_stop: "Alle Maschinen stopp. Die Montierung hat den Haltebefehl.",
+		scheduler_running: "Der Scheduler läuft gerade. Bitte stoppe ihn zuerst, dann kann ich die Jobs löschen.",
 	},
 	social: {
 		social_profile: "Soziales Profil",

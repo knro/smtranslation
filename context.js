@@ -2120,6 +2120,8 @@ const context = {
 		"One of three replies, picked at random, shown and SPOKEN when a command was sent to the equipment.",
 	"stella.all_stop":
 		"Stella's reply, shown and SPOKEN, when she was told to stop the mount at once. Calm and short, no joke beyond the ship's \"All stop\".",
+	"stella.scheduler_running":
+		"Stella's reply, shown and SPOKEN, when she is asked to delete all the Scheduler's jobs while the Scheduler is running or paused: nothing was deleted. Scheduler is the Ekos module that runs a night's imaging jobs. Short and clear.",
 };
 
 export default context;
