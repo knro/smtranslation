@@ -258,6 +258,70 @@ const context = {
 		"State of an imaging job: it ended without a single photo.",
 	"community.booking.job_on_hold":
 		"State of an imaging job: stopped for now by bad weather, it goes on later.",
+	"community.booking.job_look_title":
+		"Title of a card on the booking page, for the observatory's owner: how an imaging job they were asked for fits among their own.",
+	"community.booking.job_look_about":
+		"In that card, before the owner pressed job_look.",
+	"community.booking.job_look":
+		"Button that asks the owner's equipment when the job would run. It starts nothing. Short.",
+	"community.booking.job_look_again":
+		"The same button once it was pressed. Short.",
+	"community.booking.job_look_failed":
+		"In that card, when the equipment or the server gave no answer.",
+	"community.booking.job_busy":
+		"In that card, while the equipment is taking photos and can't plan.",
+	"community.booking.job_no_plan":
+		"In that card, when only the length of the job is known.",
+	"community.booking.job_runs":
+		"{0} is a day with a start and an end time, e.g. \"Mon, Dec 28, 07:28 PM - 09:14 PM\".",
+	"community.booking.job_no_time":
+		"In that card, when the job has no time in the nights the equipment plans ahead.",
+	"community.booking.job_invalid":
+		"In that card, when the equipment refuses the job.",
+	"community.booking.job_parts_planned":
+		"A job has a part for each target or mosaic tile. {0} is how many have a time, {1} how many there are.",
+	"community.booking.job_alone":
+		"In that card, when the owner has no other jobs.",
+	"community.booking.job_unchanged":
+		"In that card, when the new job moves none of the owner's other jobs.",
+	"community.booking.job_changed":
+		"Heading of the list of the owner's own jobs that the new one moves. Each has job_now and job_with under its name.",
+	"community.booking.job_now":
+		"When one of the owner's jobs runs without the new job. {0} is a day with times, or job_entry_no_time.",
+	"community.booking.job_with":
+		"When the same job runs once the new one is approved. {0} as in job_now.",
+	"community.booking.job_entry_no_time":
+		"In place of a day with times, in job_now and job_with. Short.",
+	"community.booking.job_times_note":
+		"Small note under the times in that card.",
+	"community.booking.job_length":
+		"{0} is a length of time, e.g. \"2 h 15 min\": how long the job needs the equipment.",
+	"community.booking.job_length_about":
+		"As job_length, while it is an estimate.",
+	"community.booking.job_price":
+		"{0} is an amount, e.g. \"$42.50\".",
+	"community.booking.job_price_about":
+		"As job_price, while it is an estimate.",
+	"community.booking.job_deadline":
+		"{0} is a day, e.g. \"Mon, Dec 28\". The job ends by itself after it.",
+	"community.booking.job_limit_altitude":
+		"One of the conditions a photo is taken under, in a list with commas. {0} is degrees above the horizon.",
+	"community.booking.job_limit_moon":
+		"Another of these conditions. {0} is the angle between the target and the moon.",
+	"community.booking.job_limit_moon_altitude":
+		"Another of these conditions. {0} is how high the moon may be.",
+	"community.booking.job_mosaic":
+		"{0} is a target's name, {1} columns and {2} rows, e.g. \"M 31, mosaic 2 × 1\".",
+	"community.booking.job_history":
+		"Heading of a list of what happened to the job, with times.",
+	"community.booking.job_see_photos":
+		"Button that opens the app's photo viewer. Short.",
+	"community.booking.job_photos_where":
+		"{0} is how many photos reached the renter's storage.",
+	"community.booking.job_cancel":
+		"Button on the page of an approved imaging job, for the renter and the owner. Short.",
+	"community.booking.job_confirm_cancel":
+		"Question after job_cancel, with Yes and No.",
 	"community.booking.reviews":
 		"Title of the section with what renters wrote about an observatory.",
 	"community.booking.no_reviews":
