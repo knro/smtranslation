@@ -1346,6 +1346,7 @@ const ja = {
 				will_be_replaced: "これらのドライバーは下の機材のドライバーに置き換わります",
 				equipment_drivers: "機材とINDIドライバー:",
 				create_and_sync: "作成して同期",
+				other_rig: "{0} のものではない別の KStars に接続しています。プロファイルを同期するには、{0} の KStars に接続してください。",
 			},
 		},
 		feed: "フィード",
@@ -3409,6 +3410,7 @@ const ja = {
 		done_aye: "了解！コマンドを送り出しました。",
 		done_stars: "コマンドを送信しました。星たちにも連絡済みです。",
 		all_stop: "全停止。架台に停止を指示しました。",
+		scheduler_running: "スケジューラが実行中です。先に停止していただければ、ジョブを消去できます。",
 	},
 	social: {
 		social_profile: "ソーシャルプロフィール",

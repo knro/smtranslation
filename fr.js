@@ -1367,6 +1367,7 @@ const fr = {
 				will_be_replaced: "Ces pilotes seront remplacés par ceux de l'équipement ci-dessous",
 				equipment_drivers: "Équipement et pilotes INDI :",
 				create_and_sync: "Créer et synchroniser",
+				other_rig: "Vous êtes connecté à un autre KStars que celui de {0}. Connectez-vous à son propre KStars pour synchroniser ses profils.",
 			},
 		},
 		feed: "Actualités",
@@ -3451,6 +3452,7 @@ const fr = {
 		done_aye: "À vos ordres ! La commande est partie.",
 		done_stars: "Commande envoyée. Les étoiles sont prévenues.",
 		all_stop: "Arrêt complet. La monture a reçu l'ordre de s'arrêter.",
+		scheduler_running: "Le planificateur est en cours d'exécution. Arrêtez-le d'abord, je pourrai ensuite effacer les tâches.",
 	},
 	social: {
 		social_profile: "Profil social",

@@ -1369,6 +1369,7 @@ const it = {
 				will_be_replaced: "Questi driver verranno sostituiti da quelli dell'attrezzatura qui sotto",
 				equipment_drivers: "Attrezzatura e driver INDI:",
 				create_and_sync: "Crea e sincronizza",
+				other_rig: "Sei connesso a un altro KStars, non a quello di {0}. Connettiti al suo KStars per sincronizzarne i profili.",
 			},
 		},
 		feed: "Feed",
@@ -3487,6 +3488,7 @@ const it = {
 		done_aye: "Agli ordini! Il comando è in viaggio.",
 		done_stars: "Comando inviato. Le stelle sono state avvisate.",
 		all_stop: "Arresto totale. La montatura ha ricevuto l'ordine di fermarsi.",
+		scheduler_running: "Il pianificatore è in esecuzione. Fermalo prima, poi potrò cancellare i lavori.",
 	},
 	social: {
 		social_profile: "Profilo sociale",

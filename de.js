@@ -1366,6 +1366,7 @@ const de = {
 				will_be_replaced: "Diese Treiber werden durch die Treiber der Ausrüstung unten ersetzt",
 				equipment_drivers: "Ausrüstung und INDI-Treiber:",
 				create_and_sync: "Anlegen und synchronisieren",
+				other_rig: "Du bist mit einem anderen KStars verbunden, nicht mit dem von {0}. Verbinde dich mit dem zugehörigen KStars, um die Profile zu synchronisieren.",
 			},
 		},
 		feed: "Feed",
@@ -3429,6 +3430,7 @@ const de = {
 		done_aye: "Aye, aye! Der Befehl ist unterwegs.",
 		done_stars: "Befehl gesendet. Die Sterne wissen Bescheid.",
 		all_stop: "Alle Maschinen stopp. Die Montierung hat den Haltebefehl.",
+		scheduler_running: "Der Scheduler läuft gerade. Bitte stoppe ihn zuerst, dann kann ich die Jobs löschen.",
 	},
 	social: {
 		social_profile: "Soziales Profil",

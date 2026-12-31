@@ -1367,6 +1367,7 @@ const es = {
 				will_be_replaced: "Estos controladores se sustituirán por los del equipo de abajo",
 				equipment_drivers: "Equipo y controladores INDI:",
 				create_and_sync: "Crear y sincronizar",
+				other_rig: "Está conectado a otro KStars, no al de {0}. Conéctese a su propio KStars para sincronizar sus perfiles.",
 			},
 		},
 		feed: "Novedades",
@@ -3491,6 +3492,7 @@ const es = {
 		done_aye: "¡A la orden! El comando va en camino.",
 		done_stars: "Orden enviada. Las estrellas ya están avisadas.",
 		all_stop: "Alto total. La montura ha recibido la orden de detenerse.",
+		scheduler_running: "La programadora está en marcha. Deténgala primero y después podré borrar los trabajos.",
 	},
 	social: {
 		social_profile: "Perfil social",

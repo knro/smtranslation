@@ -1335,6 +1335,7 @@
 				will_be_replaced: "这些驱动将被下方设备的驱动替换",
 				equipment_drivers: "设备与 INDI 驱动：",
 				create_and_sync: "创建并同步",
+				other_rig: "您当前连接的是其他 KStars，而不是 {0} 的 KStars。请连接到它自己的 KStars 以同步其配置文件。",
 			},
 		},
 
@@ -3323,6 +3324,7 @@
 		done_aye: "遵命！指令已经上路。",
 		done_stars: "指令已发送。星星们已收到通知。",
 		all_stop: "全面停止。已命令赤道仪停下。",
+		scheduler_running: "调度器正在运行。请先停止它，然后我就可以清除任务。",
 	},
 	social: {
 		social_profile: "社交资料",
