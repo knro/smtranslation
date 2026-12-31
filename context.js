@@ -843,6 +843,449 @@ const context = {
 		"Settings, Push Notification, Pushover page (a separate phone app that receives the same alerts). Label of the switch that sends every alert to Pushover as well.",
 	"ekosLivePro.pushover.backup_hint":
 		"Settings, Push Notification, Pushover page (a separate phone app that receives the same alerts). Small line under to_pushover while that switch is off.",
+
+	// The Ekos dashboard of the EkosLive website: module cards at the left, the camera image in the middle, a column of icons
+	// at the right. The StellarMate App does not show these. An "accessible name" is read by screen readers and shown as a tooltip.
+	"dashboard.status_bar_details":
+		"EkosLive website, Ekos dashboard. Accessible name of the bar under the image that shows the mount's and the camera's readings.",
+	"dashboard.ekos_idle":
+		"EkosLive website, Ekos dashboard. In the module column while no equipment profile runs. The profile card is above this text.",
+	"dashboard.ekos_offline":
+		"EkosLive website, Ekos dashboard. In the module column while no equipment profile runs but the Scheduler can already be used.",
+	"dashboard.close_map":
+		"EkosLive website, Ekos dashboard. Accessible name of the X that closes the map of cloud cover.",
+	"dashboard.no_profile_access":
+		"EkosLive website, Ekos dashboard. In place of the profile card, for a guest or renter without that permission.",
+	"dashboard.no_capture_access":
+		"EkosLive website, Ekos dashboard. In place of the Capture card, for a guest or renter without that permission.",
+	"dashboard.no_scheduler_access":
+		"EkosLive website, Ekos dashboard. In place of the Scheduler card, for a guest or renter without that permission.",
+	"dashboard.live_view":
+		"EkosLive website, Ekos dashboard. Accessible name of the area with the latest camera image.",
+	"dashboard.fold":
+		"EkosLive website, Ekos dashboard. Accessible name of the arrow that folds a card or a group of images. {0} is its title.",
+	"dashboard.unfold":
+		"EkosLive website, Ekos dashboard. Accessible name of the arrow that opens a folded card or group of images. {0} is its title.",
+	"dashboard.close_named":
+		"EkosLive website, Ekos dashboard. Accessible name of the X of a card or panel. {0} is its title.",
+	"dashboard.modules_strip":
+		"EkosLive website, Ekos dashboard. Accessible name of the column of round module buttons (Capture, Focus, Align ...).",
+	"dashboard.panels":
+		"EkosLive website, Ekos dashboard. Accessible name of the column of icons on the right that open side panels.",
+	"dashboard.back_to_bookings":
+		"EkosLive website, Ekos dashboard. Link for a renter, back to the page with their observatory bookings.",
+	"dashboard.image_tools":
+		"EkosLive website, Ekos dashboard. Accessible name of the row of tools over the image (crosshair, histogram ...).",
+	"dashboard.image_foot":
+		"EkosLive website, Ekos dashboard. Accessible name of the area at the image's bottom edge where tools and quick controls open.",
+	"dashboard.solver_frame":
+		"EkosLive website, Ekos dashboard. Name beside the outline, on the sky map, of the last image that was plate solved. FOV is field of view. Short.",
+	"dashboard.refresh_images":
+		"EkosLive website, Ekos dashboard. Button of the images panel.",
+	"dashboard.no_images":
+		"EkosLive website, Ekos dashboard. In the images panel while it is empty.",
+	"dashboard.live":
+		"EkosLive website, Ekos dashboard. Button that goes back from an older image to the latest one, as it arrives. Very short.",
+	"dashboard.optical_train":
+		"EkosLive website, Ekos dashboard. Label of the menu that picks a module's optical train (telescope, camera, focuser ...).",
+	"dashboard.new_preset":
+		"EkosLive website, Ekos dashboard. Button: saves the capture settings under a new name.",
+	"dashboard.edit_preset":
+		"EkosLive website, Ekos dashboard. Button: changes the chosen capture preset.",
+	"dashboard.delete_preset":
+		"EkosLive website, Ekos dashboard. Button: deletes the chosen capture preset.",
+	"dashboard.add_to_sequence":
+		"EkosLive website, Ekos dashboard. Button of the Capture card: adds its settings as a job to the capture sequence.",
+	"dashboard.no_sequence_jobs":
+		"EkosLive website, Ekos dashboard. In the Jobs panel, under the capture sequence, while it is empty.",
+	"dashboard.no_scheduler_jobs":
+		"EkosLive website, Ekos dashboard. In the Jobs panel, under the Scheduler, while it has no jobs.",
+	"dashboard.photos_of":
+		"EkosLive website, Ekos dashboard. Progress of a capture job: {0} photos taken of {1}.",
+	"dashboard.jobs_left":
+		"EkosLive website, Ekos dashboard. Accessible name of the Jobs button. {0} is how many capture jobs are not finished.",
+	"dashboard.edit_job":
+		"EkosLive website, Ekos dashboard. Accessible name of a job's edit button. {0} is its number in the list.",
+	"dashboard.remove_job":
+		"EkosLive website, Ekos dashboard. Accessible name of a job's delete button. {0} is its number in the list.",
+	"dashboard.scheduler_mark":
+		"EkosLive website, Ekos dashboard. Tooltip of the mark on a target that has a Scheduler job. {0} is the job's number, {1} its state (Idle, Complete ...).",
+	"dashboard.start_scheduler":
+		"EkosLive website, Ekos dashboard. Accessible name of the Scheduler card's Start button.",
+	"dashboard.stop_scheduler":
+		"EkosLive website, Ekos dashboard. Accessible name of the Scheduler card's Stop button.",
+	"dashboard.below_min_altitude":
+		"EkosLive website, Ekos dashboard. Warning on a Scheduler job: its target is now lower in the sky than the job allows.",
+	"dashboard.find_coordinates":
+		"EkosLive website, Ekos dashboard. Button beside a Scheduler job's target name: looks up where it is in the sky.",
+	"dashboard.looking_up":
+		"EkosLive website, Ekos dashboard. While the target's coordinates are being looked up. KStars is the planetarium program.",
+	"dashboard.not_in_kstars":
+		"EkosLive website, Ekos dashboard. After looking up a target's coordinates. {0} is the name typed.",
+	"dashboard.stop_title":
+		"EkosLive website, Ekos dashboard. Title of the question before a running capture is stopped.",
+	"dashboard.stop_body":
+		"EkosLive website, Ekos dashboard. Text under stop_title.",
+	"dashboard.focus_readings":
+		"EkosLive website, Ekos dashboard. Accessible name of the Focus card's readings (position, star size ...).",
+	"dashboard.last_solution":
+		"EkosLive website, Ekos dashboard. Accessible name of the Align card's result of the last plate solve.",
+	"dashboard.capture_tools":
+		"EkosLive website, Ekos dashboard. Accessible name of the Capture card's wrench menu (dark library, filters, rotator ...).",
+	"dashboard.flats_first":
+		"EkosLive website, Ekos dashboard. Why \"Dark flats\" is disabled in the Capture tools. A flat is a calibration image.",
+	"dashboard.refresh_by":
+		"EkosLive website, Ekos dashboard. Polar Alignment card: label of the choice between Plate solve and Move star, the two ways it measures again.",
+	"dashboard.plate_solve":
+		"EkosLive website, Ekos dashboard. Polar Alignment card: one of the two ways it measures again, finding where the camera points from the stars in the image.",
+	"dashboard.refresh_rate":
+		"EkosLive website, Ekos dashboard. Polar Alignment card: seconds between two measurements.",
+	"dashboard.solver_action":
+		"EkosLive website, Ekos dashboard. Align card: label of the menu with what to do after a plate solve (Sync, Slew to target, Nothing).",
+	"dashboard.accuracy":
+		"EkosLive website, Ekos dashboard. Align card: how close to the target is good enough, in arcseconds (″).",
+	"dashboard.load_slew_title":
+		"EkosLive website, Ekos dashboard. Align card: tooltip of the Load & Slew button. To slew is to move the telescope.",
+	"dashboard.load_slew_sent":
+		"EkosLive website, Ekos dashboard. After Load & Slew. {0} is the image's file name.",
+	"dashboard.load_slew_failed":
+		"EkosLive website, Ekos dashboard. After Load & Slew. {0} is the image's file name.",
+	"dashboard.edit_trains":
+		"EkosLive website, Ekos dashboard. Button beside the optical train menu.",
+	"dashboard.clear_gain":
+		"EkosLive website, Ekos dashboard. Tooltip of the X beside the Gain field (the camera's sensitivity).",
+	"dashboard.module_view":
+		"EkosLive website, Ekos dashboard. Accessible name of the floating panel with a module's last image and its graph, and of the button that opens it.",
+	"dashboard.module":
+		"EkosLive website, Ekos dashboard. Accessible name of the choice between Align, Focus and Guide in that panel.",
+	"dashboard.full_screen":
+		"EkosLive website, Ekos dashboard. Button that shows that panel larger.",
+	"dashboard.preview_title":
+		"EkosLive website, Ekos dashboard. Tooltip of the big round Preview button. A preview is one photo that is not part of the sequence.",
+	"dashboard.exposure_progress":
+		"EkosLive website, Ekos dashboard. Accessible name of the ring that fills around Preview while a photo is taken.",
+	"dashboard.camera_busy":
+		"EkosLive website, Ekos dashboard. Tooltip of the Preview button while it cannot be pressed.",
+	"dashboard.guide_status":
+		"EkosLive website, Ekos dashboard. Accessible name of the Guide card's three lights (Idle, Prep, Run).",
+	"dashboard.delay":
+		"EkosLive website, Ekos dashboard. Guide card: seconds to wait between two guide exposures. Short.",
+	"dashboard.ai_assistant":
+		"EkosLive website, Ekos dashboard. Guide card: button that opens the AI guiding assistant's page.",
+	"dashboard.frames.align":
+		"EkosLive website, Ekos dashboard. Text in place of the Align module's last image, for screen readers.",
+	"dashboard.frames.guide":
+		"EkosLive website, Ekos dashboard. Text in place of the Guide module's last image, for screen readers.",
+	"dashboard.frames.focus":
+		"EkosLive website, Ekos dashboard. Text in place of the Focus module's last image, for screen readers.",
+	"dashboard.quick.row":
+		"EkosLive website, Ekos dashboard. Accessible name of the buttons at the image's top right that open the mount's and the camera's controls.",
+	"dashboard.quick.mount":
+		"EkosLive website, Ekos dashboard. Button: the mount's direction pads and speed, over the image.",
+	"dashboard.quick.camera":
+		"EkosLive website, Ekos dashboard. Button: the camera's loop, stop and preview settings, over the image.",
+	"dashboard.tools.crosshair":
+		"EkosLive website, Ekos dashboard. Button over the image: shows a cross at its center.",
+	"dashboard.tools.target_goto":
+		"EkosLive website, Ekos dashboard. Button over the image: then a click on the image moves the telescope there. GOTO is the usual word for it.",
+	"dashboard.tools.histogram":
+		"EkosLive website, Ekos dashboard. Button over the image: the brightness histogram and its sliders.",
+	"dashboard.tools.goto_needs_solve":
+		"EkosLive website, Ekos dashboard. Tooltip of target_goto while it is disabled. A plate solved image is one whose place in the sky is known.",
+	"dashboard.tools.histogram_needs_image":
+		"EkosLive website, Ekos dashboard. Tooltip of histogram while it is disabled.",
+	"dashboard.logs.modules":
+		"EkosLive website, Ekos dashboard. Accessible name of the tabs of the logs, one per module.",
+	"dashboard.logs.clear":
+		"EkosLive website, Ekos dashboard. Button of the logs.",
+	"dashboard.logs.copy":
+		"EkosLive website, Ekos dashboard. Button of the logs: copies them to the clipboard.",
+	"dashboard.logs.copied":
+		"EkosLive website, Ekos dashboard. In place of logs.copy for a moment after it was pressed.",
+	"dashboard.logs.larger":
+		"EkosLive website, Ekos dashboard. Button of the logs: larger letters.",
+	"dashboard.logs.smaller":
+		"EkosLive website, Ekos dashboard. Button of the logs: smaller letters.",
+	"dashboard.logs.empty":
+		"EkosLive website, Ekos dashboard. In the logs while a module has none.",
+	"dashboard.goto.hint":
+		"EkosLive website, Ekos dashboard. Over the image after pressing Target GOTO.",
+	"dashboard.goto.marked":
+		"EkosLive website, Ekos dashboard. Question after a click on the image. To slew is to move the telescope.",
+	"dashboard.goto.parked":
+		"EkosLive website, Ekos dashboard. In place of the question while the mount is parked.",
+	"dashboard.goto.capturing":
+		"EkosLive website, Ekos dashboard. In place of the question while a photo is taken.",
+	"dashboard.images.search":
+		"EkosLive website, Ekos dashboard. Accessible name of the images panel's search box.",
+	"dashboard.images.search_hint":
+		"EkosLive website, Ekos dashboard. Placeholder in that search box: what it searches in. Short (about 35 characters).",
+	"dashboard.images.clear_search":
+		"EkosLive website, Ekos dashboard. Accessible name of the search box's X.",
+	"dashboard.images.ask_stella":
+		"EkosLive website, Ekos dashboard. Button in the search box. Stella is the app's AI assistant.",
+	"dashboard.images.stella_pick":
+		"EkosLive website, Ekos dashboard. Shown while the list holds only the images Stella found. {0} is how many.",
+	"dashboard.images.filters_on":
+		"EkosLive website, Ekos dashboard. Button that opens the filters. {0} is how many are in force.",
+	"dashboard.images.clear_all":
+		"EkosLive website, Ekos dashboard. Button: removes the search and every filter.",
+	"dashboard.images.remove_filter":
+		"EkosLive website, Ekos dashboard. Accessible name of a filter in force, which a press removes. {0} is the filter, such as \"M 31\" or \"Last hour\".",
+	"dashboard.images.frame":
+		"EkosLive website, Ekos dashboard. What kind of photo an image is: Light, Dark, Bias or Flat. Short.",
+	"dashboard.images.taken":
+		"EkosLive website, Ekos dashboard. When an image was taken.",
+	"dashboard.images.sort_by":
+		"EkosLive website, Ekos dashboard. Label of a menu: Date, Target, Filter ...",
+	"dashboard.images.direction":
+		"EkosLive website, Ekos dashboard. Accessible name of the button that turns the sort order around.",
+	"dashboard.images.any_target":
+		"EkosLive website, Ekos dashboard. First choice of the Target filter: no filter.",
+	"dashboard.images.any_filter":
+		"EkosLive website, Ekos dashboard. First choice of the Filter menu (the colored filter in front of the camera): any of them.",
+	"dashboard.images.any_frame":
+		"EkosLive website, Ekos dashboard. First choice of the Frame menu (Light, Dark ...): any of them.",
+	"dashboard.images.count":
+		"EkosLive website, Ekos dashboard. How many images are shown of all, or which image is open: {0} of {1}. Very short.",
+	"dashboard.images.no_match":
+		"EkosLive website, Ekos dashboard. In the images panel when a search or filter leaves none.",
+	"dashboard.images.select_all":
+		"EkosLive website, Ekos dashboard. Checkbox while images are being selected.",
+	"dashboard.images.select_section":
+		"EkosLive website, Ekos dashboard. Accessible name of a group's checkbox. {0} is the group's title, such as \"Last night\" or \"M 31\".",
+	"dashboard.images.download_title":
+		"EkosLive website, Ekos dashboard. Tooltip of the Download button.",
+	"dashboard.images.delete_title":
+		"EkosLive website, Ekos dashboard. Tooltip of the Delete button, and the title of the question it asks.",
+	"dashboard.images.delete_named":
+		"EkosLive website, Ekos dashboard. Question before an image is deleted. {0} is its file name.",
+	"dashboard.images.delete_unnamed":
+		"EkosLive website, Ekos dashboard. The same question for an image without a file name.",
+	"dashboard.images.delete_many":
+		"EkosLive website, Ekos dashboard. The same question for {0} images, two or more.",
+	"dashboard.images.deleted_one":
+		"EkosLive website, Ekos dashboard. After one image was deleted.",
+	"dashboard.images.deleted_many":
+		"EkosLive website, Ekos dashboard. After {0} images, two or more, were deleted.",
+	"dashboard.images.delete_failed":
+		"EkosLive website, Ekos dashboard. Error message.",
+	"dashboard.images.download_failed":
+		"EkosLive website, Ekos dashboard. Error message.",
+	"dashboard.images.cannot_delete":
+		"EkosLive website, Ekos dashboard. Tooltip of the disabled Delete button. The plan is the user's subscription.",
+	"dashboard.images.previous":
+		"EkosLive website, Ekos dashboard. Button beside the open image.",
+	"dashboard.images.next":
+		"EkosLive website, Ekos dashboard. Button beside the open image.",
+	"dashboard.images.details":
+		"EkosLive website, Ekos dashboard. Title of the panel with an image's file name, exposure, camera ...",
+	"dashboard.images.close_details":
+		"EkosLive website, Ekos dashboard. Accessible name of that panel's X.",
+	"dashboard.images.more_title":
+		"EkosLive website, Ekos dashboard. Tooltip of the More button beside the open image.",
+	"dashboard.images.share":
+		"EkosLive website, Ekos dashboard. Menu entry: shares a web address of the image, or copies it.",
+	"dashboard.images.link_copied":
+		"EkosLive website, Ekos dashboard. After sharing, when the address was copied to the clipboard.",
+	"dashboard.images.share_failed":
+		"EkosLive website, Ekos dashboard. Error message.",
+	"dashboard.images.open_full":
+		"EkosLive website, Ekos dashboard. Menu entry: the image in its full size, in a new tab.",
+	"dashboard.images.add_tag":
+		"EkosLive website, Ekos dashboard. Placeholder of a text field: a tag is a word of the user's own to find the image by.",
+	"dashboard.images.remove_tag":
+		"EkosLive website, Ekos dashboard. Accessible name of a tag's X. {0} is the tag.",
+	"dashboard.images.no_tags":
+		"EkosLive website, Ekos dashboard. In an image's details while it has none.",
+	"dashboard.images.telescope":
+		"EkosLive website, Ekos dashboard. Label in an image's details.",
+	"dashboard.images.any_time":
+		"EkosLive website, Ekos dashboard. First choice of the Taken filter: no filter.",
+	"dashboard.images.last_hour":
+		"EkosLive website, Ekos dashboard. Choice of the Taken filter.",
+	"dashboard.images.last_day":
+		"EkosLive website, Ekos dashboard. Choice of the Taken filter.",
+	"dashboard.images.last_week":
+		"EkosLive website, Ekos dashboard. Choice of the Taken filter.",
+	"dashboard.images.last_month":
+		"EkosLive website, Ekos dashboard. Choice of the Taken filter.",
+	"dashboard.images.last_year":
+		"EkosLive website, Ekos dashboard. Choice of the Taken filter: the last 365 days.",
+	"dashboard.images.newest_first":
+		"EkosLive website, Ekos dashboard. Sort order of dates.",
+	"dashboard.images.oldest_first":
+		"EkosLive website, Ekos dashboard. Sort order of dates.",
+	"dashboard.images.largest_first":
+		"EkosLive website, Ekos dashboard. Sort order of numbers: exposure or file size.",
+	"dashboard.images.smallest_first":
+		"EkosLive website, Ekos dashboard. Sort order of numbers: exposure or file size.",
+	"dashboard.images.z_to_a":
+		"EkosLive website, Ekos dashboard. Sort order of names.",
+	"dashboard.images.a_to_z":
+		"EkosLive website, Ekos dashboard. Sort order of names.",
+	"dashboard.images.tonight":
+		"EkosLive website, Ekos dashboard. Title of a group of images: those of the night under way.",
+	"dashboard.images.last_night":
+		"EkosLive website, Ekos dashboard. Title of a group of images: those of the night before.",
+	"dashboard.images.night_of":
+		"EkosLive website, Ekos dashboard. Title of a group of images. {0} is the evening's date, such as \"Sun, Dec 14\".",
+	"dashboard.images.date_unknown":
+		"EkosLive website, Ekos dashboard. Title of a group of images whose date is not known.",
+	"dashboard.images.no_target":
+		"EkosLive website, Ekos dashboard. Title of a group of images whose target is not known.",
+	"dashboard.images.no_filter":
+		"EkosLive website, Ekos dashboard. Title of a group of images taken without a filter in front of the camera.",
+	"dashboard.images.no_frame":
+		"EkosLive website, Ekos dashboard. Title of a group of images whose kind (Light, Dark ...) is not known.",
+	"dashboard.images.no_exposure":
+		"EkosLive website, Ekos dashboard. Title of a group of images whose exposure time is not known.",
+	"dashboard.sky.loading":
+		"EkosLive website, Ekos dashboard. While the sky map opens.",
+	"dashboard.sky.center":
+		"EkosLive website, Ekos dashboard. Accessible name of the coordinates in the sky map's corner.",
+	"dashboard.sky.not_found":
+		"EkosLive website, Ekos dashboard. After a search on the sky map. {0} is what was typed.",
+	"dashboard.sky.zoom_in":
+		"EkosLive website, Ekos dashboard. Button of the sky map.",
+	"dashboard.sky.zoom_out":
+		"EkosLive website, Ekos dashboard. Button of the sky map.",
+	"dashboard.sky.follow_mount":
+		"EkosLive website, Ekos dashboard. Button of the sky map: keeps the view where the telescope points.",
+	"dashboard.sky.slew_here":
+		"EkosLive website, Ekos dashboard. Button: moves the telescope to the object chosen on the sky map.",
+	"dashboard.sky.stop_mount":
+		"EkosLive website, Ekos dashboard. Button of the sky map: stops the telescope's movement.",
+	"dashboard.sky.alt_az":
+		"EkosLive website, Ekos dashboard. Tooltip of a toggle: on, the horizon is level; off, celestial north is up.",
+	"dashboard.sky.atmosphere_toggle":
+		"EkosLive website, Ekos dashboard. Tooltip of a toggle of the sky map.",
+	"dashboard.sky.layers":
+		"EkosLive website, Ekos dashboard. Title of the panel that chooses what the sky map draws.",
+	"dashboard.sky.mount_controls":
+		"EkosLive website, Ekos dashboard. Button and title of the panel that moves the telescope from the sky map.",
+	"dashboard.sky.framing":
+		"EkosLive website, Ekos dashboard. Button and title of the panel that places the camera's frame on the sky.",
+	"dashboard.sky.mosaic":
+		"EkosLive website, Ekos dashboard. Button and title of the panel that plans one large picture from several photos side by side.",
+	"dashboard.sky.push_to":
+		"EkosLive website, Ekos dashboard. Button and title of the panel that guides a telescope moved by hand to its target. Push-to is the usual word for it.",
+	"dashboard.sky.horizon":
+		"EkosLive website, Ekos dashboard. Button and title of the panel with the user's own horizon (trees, walls), and the name of that layer.",
+	"dashboard.sky.projection":
+		"EkosLive website, Ekos dashboard. Label of the menu with the ways the round sky is drawn flat.",
+	"dashboard.projections.lambert":
+		"EkosLive website, Ekos dashboard. Map projection, as KStars names it (View › Projection).",
+	"dashboard.projections.equidistant":
+		"EkosLive website, Ekos dashboard. Map projection, as KStars names it (View › Projection).",
+	"dashboard.projections.orthographic":
+		"EkosLive website, Ekos dashboard. Map projection, as KStars names it (View › Projection).",
+	"dashboard.projections.stereographic":
+		"EkosLive website, Ekos dashboard. Map projection, as KStars names it (View › Projection).",
+	"dashboard.projections.gnomonic":
+		"EkosLive website, Ekos dashboard. Map projection, as KStars names it (View › Projection).",
+	"dashboard.layers.deep_sky":
+		"EkosLive website, Ekos dashboard. What the sky map draws: galaxies, nebulae, clusters.",
+	"dashboard.layers.solar_system":
+		"EkosLive website, Ekos dashboard. What the sky map draws.",
+	"dashboard.layers.milky_way":
+		"EkosLive website, Ekos dashboard. What the sky map draws.",
+	"dashboard.layers.constellations":
+		"EkosLive website, Ekos dashboard. What the sky map draws.",
+	"dashboard.layers.labels":
+		"EkosLive website, Ekos dashboard. What the sky map draws: the objects' names.",
+	"dashboard.layers.grid":
+		"EkosLive website, Ekos dashboard. What the sky map draws.",
+	"dashboard.layers.meridian":
+		"EkosLive website, Ekos dashboard. What the sky map draws: the line from north to south through the point overhead.",
+	"dashboard.layers.ecliptic":
+		"EkosLive website, Ekos dashboard. What the sky map draws: the Sun's path.",
+	"dashboard.layers.ground":
+		"EkosLive website, Ekos dashboard. What the sky map draws: the land below the horizon.",
+	"dashboard.layers.atmosphere":
+		"EkosLive website, Ekos dashboard. What the sky map draws: daylight and twilight.",
+	"dashboard.layers.survey":
+		"EkosLive website, Ekos dashboard. What the sky map draws: real photos of the sky. DSS is the Digitized Sky Survey's short name.",
+	"dashboard.layers.dome":
+		"EkosLive website, Ekos dashboard. What the sky map draws: the opening of the observatory's dome.",
+	"dashboard.layers.night_vision":
+		"EkosLive website, Ekos dashboard. Toggle: the sky map in red, which keeps the eyes used to the dark.",
+	"dashboard.object.ra_j2000":
+		"EkosLive website, Ekos dashboard. Coordinate of an object chosen on the sky map: right ascension for the year 2000.",
+	"dashboard.object.de_j2000":
+		"EkosLive website, Ekos dashboard. Coordinate of an object chosen on the sky map: declination for the year 2000.",
+	"dashboard.object.ra_now":
+		"EkosLive website, Ekos dashboard. Right ascension for today's date.",
+	"dashboard.object.de_now":
+		"EkosLive website, Ekos dashboard. Declination for today's date.",
+	"dashboard.object.hour_angle":
+		"EkosLive website, Ekos dashboard. How far an object is past the meridian.",
+	"dashboard.object.zenith":
+		"EkosLive website, Ekos dashboard. How far an object is from the point overhead.",
+	"dashboard.object.below_horizon":
+		"EkosLive website, Ekos dashboard. Warning on an object that is not up.",
+	"dashboard.object.go":
+		"EkosLive website, Ekos dashboard. Button of an object chosen on the sky map: moves the telescope to it. Very short.",
+	"dashboard.object.go_title":
+		"EkosLive website, Ekos dashboard. Tooltip of object.go. To slew is to move the telescope; plate solving measures where it points.",
+	"dashboard.object.slew_title":
+		"EkosLive website, Ekos dashboard. Tooltip of the Slew button of an object chosen on the sky map.",
+	"dashboard.object.sync_title":
+		"EkosLive website, Ekos dashboard. Tooltip of the Sync button: the telescope does not move, only its idea of where it points changes.",
+	"dashboard.object.schedule_title":
+		"EkosLive website, Ekos dashboard. Tooltip of the Schedule button of an object chosen on the sky map.",
+	"dashboard.object.close":
+		"EkosLive website, Ekos dashboard. Accessible name of the X on the panel of the object chosen on the sky map.",
+	"dashboard.object.slewing":
+		"EkosLive website, Ekos dashboard. State after object.go: the telescope is moving.",
+	"dashboard.object.solving":
+		"EkosLive website, Ekos dashboard. State after object.go: measuring where the telescope points.",
+	"dashboard.object.on_target":
+		"EkosLive website, Ekos dashboard. State after object.go: finished well.",
+	"dashboard.object.failed":
+		"EkosLive website, Ekos dashboard. State after object.go: it was stopped or went wrong.",
+	"dashboard.framing.hint":
+		"EkosLive website, Ekos dashboard. In the Framing panel of the sky map.",
+	"dashboard.framing.no_frame":
+		"EkosLive website, Ekos dashboard. In the Framing panel while no field of view (FOV) is chosen. Targets is another page, FOV a menu there.",
+	"dashboard.framing.rotation":
+		"EkosLive website, Ekos dashboard. Slider: how far the camera should be turned, in degrees.",
+	"dashboard.framing.current_rotation":
+		"EkosLive website, Ekos dashboard. How far the camera is turned now.",
+	"dashboard.framing.start":
+		"EkosLive website, Ekos dashboard. Button: moves the telescope to the frame and turns the camera.",
+	"dashboard.framing.target":
+		"EkosLive website, Ekos dashboard. Label of the coordinates of the frame's center.",
+	"dashboard.framing.use":
+		"EkosLive website, Ekos dashboard. Button when planning photos on somebody else's telescope: keeps this framing for the plan.",
+	"dashboard.mosaic.scheduler_busy":
+		"EkosLive website, Ekos dashboard. In the Mosaic panel of the sky map while the Scheduler runs.",
+	"dashboard.mosaic.no_frame":
+		"EkosLive website, Ekos dashboard. In the Mosaic panel while no field of view (FOV) is chosen. Targets is another page, FOV a menu there.",
+	"dashboard.push_to.hint":
+		"EkosLive website, Ekos dashboard. In the Push-to panel of the sky map. Ekos measures from photos where the telescope points.",
+	"dashboard.push_to.start":
+		"EkosLive website, Ekos dashboard. Button of the Push-to panel.",
+	"dashboard.push_to.stop":
+		"EkosLive website, Ekos dashboard. Button of the Push-to panel.",
+	"dashboard.push_to.delay":
+		"EkosLive website, Ekos dashboard. Tooltip of a number field of the Push-to panel. To solve is to measure from a photo where the telescope points.",
+	"dashboard.push_to.target_view":
+		"EkosLive website, Ekos dashboard. Button of the Push-to panel.",
+	"dashboard.push_to.target_chosen":
+		"EkosLive website, Ekos dashboard. Button of the Push-to panel: the object chosen on the sky map.",
+	"dashboard.push_to.target_set":
+		"EkosLive website, Ekos dashboard. In the Push-to panel. {0} is the target's name or coordinates.",
+	"dashboard.push_to.solves":
+		"EkosLive website, Ekos dashboard. Tooltip: how many times ({0}) Ekos measured where the telescope points.",
+	"dashboard.push_to.next":
+		"EkosLive website, Ekos dashboard. Accessible name of the bar that fills until the next measurement. {0} is seconds.",
+	"dashboard.push_to.graph":
+		"EkosLive website, Ekos dashboard. Accessible name of a small target-like graph.",
+	"dashboard.push_to.total":
+		"EkosLive website, Ekos dashboard. How far the target is. {0} is an angle such as 12.5′.",
+	"dashboard.horizon_picking":
+		"EkosLive website, Ekos dashboard. On the sky map while the user's own horizon is drawn point by point. {0} is how many points there are.",
 };
 
 export default context;
