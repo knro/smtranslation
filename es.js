@@ -1119,6 +1119,7 @@ const es = {
 				will_be_replaced: "Estos controladores se sustituirán por los del equipo de abajo",
 				equipment_drivers: "Equipo y controladores INDI:",
 				create_and_sync: "Crear y sincronizar",
+				other_rig: "Está conectado a otro KStars, no al de {0}. Conéctese a su propio KStars para sincronizar sus perfiles.",
 			},
 		},
 		feed: "Novedades",

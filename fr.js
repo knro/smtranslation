@@ -1119,6 +1119,7 @@ const fr = {
 				will_be_replaced: "Ces pilotes seront remplacés par ceux de l'équipement ci-dessous",
 				equipment_drivers: "Équipement et pilotes INDI :",
 				create_and_sync: "Créer et synchroniser",
+				other_rig: "Vous êtes connecté à un autre KStars que celui de {0}. Connectez-vous à son propre KStars pour synchroniser ses profils.",
 			},
 		},
 		feed: "Actualités",

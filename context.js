@@ -2008,6 +2008,8 @@ const context = {
 		"Heading over the table of devices and their INDI drivers.",
 	"community.observatory.sync.create_and_sync":
 		"Button: makes the new KStars profile and fills it. Short.",
+	"community.observatory.sync.other_rig":
+		"Alert under community.observatory.sync.cannot. {0} is the observatory's name.",
 	"connect.quips.q1":
 		"One of the jokes shown, one at a time, while the app connects to the device; \"...\" is added after it. Translate freely.",
 	"connect.quips.q2":

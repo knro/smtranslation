@@ -1120,6 +1120,7 @@ const it = {
 				will_be_replaced: "Questi driver verranno sostituiti da quelli dell'attrezzatura qui sotto",
 				equipment_drivers: "Attrezzatura e driver INDI:",
 				create_and_sync: "Crea e sincronizza",
+				other_rig: "Sei connesso a un altro KStars, non a quello di {0}. Connettiti al suo KStars per sincronizzarne i profili.",
 			},
 		},
 		feed: "Feed",

@@ -1098,6 +1098,7 @@ const ja = {
 				will_be_replaced: "これらのドライバーは下の機材のドライバーに置き換わります",
 				equipment_drivers: "機材とINDIドライバー:",
 				create_and_sync: "作成して同期",
+				other_rig: "{0} のものではない別の KStars に接続しています。プロファイルを同期するには、{0} の KStars に接続してください。",
 			},
 		},
 		feed: "フィード",

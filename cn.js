@@ -1087,6 +1087,7 @@
 				will_be_replaced: "这些驱动将被下方设备的驱动替换",
 				equipment_drivers: "设备与 INDI 驱动：",
 				create_and_sync: "创建并同步",
+				other_rig: "您当前连接的是其他 KStars，而不是 {0} 的 KStars。请连接到它自己的 KStars 以同步其配置文件。",
 			},
 		},
 

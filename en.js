@@ -1119,6 +1119,7 @@ const en = {
 				will_be_replaced: "These drivers will be replaced with the equipment drivers below",
 				equipment_drivers: "Equipment & INDI Drivers:",
 				create_and_sync: "Create & Sync",
+				other_rig: "You are connected to another KStars, not the one of {0}. Connect to its own KStars to sync its profiles.",
 			},
 		},
 		feed: "Feed",
