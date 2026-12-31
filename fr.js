@@ -1354,6 +1354,15 @@ const fr = {
 			enter_new_password: "Saisissez le nouveau mot de passe",
 			confirm_new_password: "Confirmez le nouveau mot de passe"
 		},
+		two_step: {
+			title: "Connexion en deux étapes",
+			app_text: "Ouvrez votre application d'authentification et saisissez le code qu'elle affiche pour EkosLive.",
+			app_label: "Code à 6 chiffres",
+			backup_text: "Saisissez l'un des codes de secours que vous avez enregistrés. Chaque code ne fonctionne qu'une fois.",
+			backup_label: "Code de secours",
+			use_backup: "Utiliser un code de secours",
+			use_app: "Utiliser l'application d'authentification",
+		},
 		device_manager: {
 			alert_confirm_remove_title: "Confirmer la suppression",
 			alert_confirm_remove_body: "Voulez-vous vraiment supprimer cet appareil?",

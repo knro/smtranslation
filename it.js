@@ -1359,6 +1359,15 @@ const it = {
 			enter_new_password: "Inserisci nuova password",
 			confirm_new_password: "Conferma nuova password"
 		},
+		two_step: {
+			title: "Accesso in due passaggi",
+			app_text: "Apri l'app di autenticazione e digita il codice che mostra per EkosLive.",
+			app_label: "Codice a 6 cifre",
+			backup_text: "Digita uno dei codici di backup che hai salvato. Ogni codice funziona una sola volta.",
+			backup_label: "Codice di backup",
+			use_backup: "Usa un codice di backup",
+			use_app: "Usa l'app di autenticazione",
+		},
 		device_manager: {
 			alert_confirm_remove_title: "Conferma rimozione",
 			alert_confirm_remove_body:

@@ -730,6 +730,20 @@ const context = {
 	// Register StellarMate screen (Setup)
 	"connect.register_session_expired":
 		"Warning notification when registering a StellarMate fails because the user's stellarmate.com sign-in has run out and could not be renewed. The App then signs the user out and shows the sign-in page, so \"sign in again\" is the next step. \"StellarMate\" is the device: keep it untranslated. Two short sentences.",
+	"connect.two_step.title":
+		"Title of the box that asks for a second code after signing in (two-factor authentication). Short (about 30 characters).",
+	"connect.two_step.app_text":
+		"In the two-step sign-in box: tells the user to open an authenticator app on their phone (e.g. Google Authenticator). \"EkosLive\" is the service: keep it untranslated.",
+	"connect.two_step.app_label":
+		"Label and placeholder of the field for the authenticator app's code. Short (about 20 characters).",
+	"connect.two_step.backup_text":
+		"In the two-step sign-in box, after choosing connect.two_step.use_backup: the user got ten one-time codes when they turned two-step sign-in on.",
+	"connect.two_step.backup_label":
+		"Label and placeholder of the field for a backup code. Short (about 20 characters).",
+	"connect.two_step.use_backup":
+		"Link in the two-step sign-in box for a user without their phone: asks for a backup code instead. Short (about 30 characters).",
+	"connect.two_step.use_app":
+		"The same link after it was pressed: goes back to asking for the authenticator app's code. Short (about 30 characters).",
 
 	// Stella
 	"stella.ekos_expert_only":
