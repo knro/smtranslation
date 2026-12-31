@@ -2148,6 +2148,184 @@ const context = {
 		"Error when acquisition data has no filter.",
 	"community.booking.hourly_rate":
 		"What renting an observatory costs. {0} is the price of one hour, with its currency or in credits.",
+	"community.rental.tab_rental":
+		"Name of a tab in an observatory's settings: how it is rented out.",
+	"community.rental.tab_jobs":
+		"Name of a tab in an observatory's settings: photos the rig takes by itself for renters.",
+	"community.rental.load_failed":
+		"When these settings could not be read.",
+	"community.rental.profile_title":
+		"Title over the choice of the equipment profile renters get.",
+	"community.rental.profile_about":
+		"Under that title.",
+	"community.rental.calendar_title":
+		"Title over a calendar where the owner closes days.",
+	"community.rental.calendar_about":
+		"Under that title.",
+	"community.rental.calendar_legend":
+		"Under the calendar. Closed days are drawn with a line through them.",
+	"community.rental.close_days":
+		"Button. Renters can't ask for the picked days any more.",
+	"community.rental.open_days":
+		"Button. Renters can ask for the picked days again.",
+	"community.rental.rules_title":
+		"Title over the rules a booking has to follow.",
+	"community.rental.hourly_price":
+		"Name of a number the owner sets. $ is US dollars.",
+	"community.rental.fewest_days":
+		"Name of a number the owner sets.",
+	"community.rental.most_days":
+		"Name of a number the owner sets.",
+	"community.rental.any_days":
+		"In place of the most days, when the owner set none. Keep it very short.",
+	"community.rental.fewest_hours":
+		"Title over the choices 1, 2, 3 or the whole night.",
+	"community.rental.whole_night":
+		"One of those choices: a renter takes the whole night.",
+	"community.rental.guidelines_about":
+		"Over the box where the owner writes rules for renters.",
+	"community.rental.guidelines_formatted":
+		"A warning. The text has bold words, headings or links that the app can't keep.",
+	"community.rental.accept_jobs":
+		"Name of a switch.",
+	"community.rental.accept_about":
+		"Under that switch.",
+	"community.rental.job_rate":
+		"Under that switch, once paying is possible. {0} is a price such as $20.00.",
+	"community.rental.rig_title":
+		"Title over what the rig says of itself.",
+	"community.rental.rig_about":
+		"Under that title.",
+	"community.rental.sync":
+		"Button: read the rig now.",
+	"community.rental.synced_at":
+		"{0} is a date and time.",
+	"community.rental.not_synced":
+		"In place of that date.",
+	"community.rental.synced":
+		"After reading the rig.",
+	"community.rental.synced_partly":
+		"After reading the rig, when something is still missing.",
+	"community.rental.unknown":
+		"In place of a value the rig has not told.",
+	"community.rental.train_about":
+		"Under the choice of the optical train.",
+	"community.rental.gear":
+		"Name of a value read from the rig.",
+	"community.rental.view":
+		"Name of a value read from the rig, such as 2.1° × 1.4°.",
+	"community.rental.view_about":
+		"Under it.",
+	"community.rental.camera_values":
+		"Name of a value read from the rig, such as Gain 100, Offset 50, -10°C.",
+	"community.rental.camera_about":
+		"Under it.",
+	"community.rental.rotator_yes":
+		"Under the line that says the rig has a rotator, a device that turns the camera.",
+	"community.rental.rotator_no":
+		"Under the line that says the rig has none.",
+	"community.rental.camera_angle":
+		"Name of a value read from the rig, in degrees.",
+	"community.rental.angle_about":
+		"Under it. A plate solve finds where the telescope points from a photo.",
+	"community.rental.limits_title":
+		"Title over the numbers that limit what renters may ask.",
+	"community.rental.lim_minAltitude":
+		"Name of a number, in degrees above the horizon.",
+	"community.rental.lim_moonDistance":
+		"Name of a number, in degrees.",
+	"community.rental.lim_maxExposure":
+		"Name of a number.",
+	"community.rental.lim_maxHours":
+		"Name of a number.",
+	"community.rental.lim_maxTargets":
+		"Name of a number.",
+	"community.rental.lim_maxTiles":
+		"Name of a number. A mosaic is one picture made of several parts.",
+	"community.rental.filters_title":
+		"Title over a list of the filters in the rig.",
+	"community.rental.filters_about":
+		"Under that title.",
+	"community.rental.filters_none":
+		"In place of the list.",
+	"community.rental.type_choose":
+		"In the choice of what a filter is, before anything is chosen.",
+	"community.rental.type_other":
+		"The last of the filter types: none of the others.",
+	"community.rental.type_sure":
+		"Under a filter whose type was found by its name.",
+	"community.rental.type_likely":
+		"Under a filter whose type is a guess. {0} is a type such as Luminance.",
+	"community.rental.type_ask":
+		"Under a filter whose type nobody knows.",
+	"community.rental.calibration":
+		"Name of a switch. Darks, flats and bias are photos that clean up the others.",
+	"community.rental.calibration_about":
+		"Under that switch.",
+	"community.rental.unsaved":
+		"Beside the Save button.",
+	"community.rental.ready_title":
+		"Title over a list of checks.",
+	"community.rental.ready_about":
+		"Under that title.",
+	"community.rental.ready_sync":
+		"In that list, before the rig was read.",
+	"community.rental.location_yes":
+		"A check that is fine: the observatory has a location.",
+	"community.rental.location_no":
+		"A check that is not fine. General is the name of a tab.",
+	"community.rental.public_yes":
+		"A check that is fine.",
+	"community.rental.public_no":
+		"A check that is not fine. General is the name of a tab.",
+	"community.rental.approved_yes":
+		"A check that is fine.",
+	"community.rental.approved_no":
+		"A check that is not fine yet.",
+	"community.rental.photo_yes":
+		"A check that is fine.",
+	"community.rental.photo_no":
+		"A check that is not fine. General is the name of a tab.",
+	"community.rental.equipment_yes":
+		"A check that is fine.",
+	"community.rental.equipment_no":
+		"A check that is not fine.",
+	"community.rental.types_yes":
+		"A check that is fine.",
+	"community.rental.types_no":
+		"A check that is not fine. {0} is a number.",
+	"community.rental.online_yes":
+		"A check that is fine.",
+	"community.rental.online_no":
+		"A check that is not fine.",
+	"community.rental.startup_yes":
+		"A check that is fine: the rig opens by itself.",
+	"community.rental.startup_no":
+		"A check that is not fine.",
+	"community.rental.shutdown_yes":
+		"A check that is fine: the rig closes by itself.",
+	"community.rental.shutdown_no":
+		"A check that is not fine.",
+	"community.rental.test_title":
+		"Title over a test of the rig.",
+	"community.rental.test_about":
+		"Under that title.",
+	"community.rental.test_start":
+		"Button.",
+	"community.rental.test_stop":
+		"Button.",
+	"community.rental.test_ask_title":
+		"Title of a question before the test starts.",
+	"community.rental.test_ask":
+		"The question before the test starts. The telescope moves by itself then, so people must be away from it.",
+	"community.rental.test_starting":
+		"The state of the test, before the rig says more.",
+	"community.rental.test_done":
+		"The end of the test.",
+	"community.rental.test_part":
+		"The end of the test. {0} and {1} are numbers.",
+	"community.rental.test_failed":
+		"The end of the test, when the rig gave no reason.",
 	"community.equipment.types":
 		"Title of the page with the kinds of equipment, such as cameras and mounts.",
 	"community.equipment.search_title":
