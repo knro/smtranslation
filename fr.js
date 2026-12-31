@@ -1109,6 +1109,8 @@ const fr = {
 			most_days: "Nombre maximal de jours par réservation",
 			any_days: "Libre",
 			fewest_hours: "Nombre minimal d'heures par jour",
+			auto_shutdown: "Arrêt automatique après une location",
+			auto_shutdown_about: "À la fin d'une location, votre équipement exécute les étapes d'arrêt de son planning, comme la fermeture du toit. Sauf si la location suivante commence dans les 30 minutes. La monture se gare toujours.",
 			whole_night: "Nuit entière",
 			guidelines_about: "Les locataires les lisent et les acceptent avant de réserver.",
 			guidelines_formatted: "Vos consignes contiennent une mise en forme, comme du gras ou des liens. Si vous les modifiez ici, seuls le texte et les listes simples sont conservés.",

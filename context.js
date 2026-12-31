@@ -2180,6 +2180,10 @@ const context = {
 		"In place of the most days, when the owner set none. Keep it very short.",
 	"community.rental.fewest_hours":
 		"Title over the choices 1, 2, 3 or the whole night.",
+	"community.rental.auto_shutdown":
+		"Name of a switch in the owner's booking rules.",
+	"community.rental.auto_shutdown_about":
+		"Under that switch. The shutdown steps are what the owner set in the rig's schedule, such as closing the roof. With the switch off, only the last sentence happens.",
 	"community.rental.whole_night":
 		"One of those choices: a renter takes the whole night.",
 	"community.rental.guidelines_about":

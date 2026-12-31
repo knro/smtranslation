@@ -1109,6 +1109,8 @@ const es = {
 			most_days: "Máximo de días por reserva",
 			any_days: "Sin tope",
 			fewest_hours: "Mínimo de horas por día",
+			auto_shutdown: "Apagado automático tras un alquiler",
+			auto_shutdown_about: "Cuando termina un alquiler, tu equipo ejecuta los pasos de apagado de su agenda, como cerrar el techo. No lo hace si el siguiente alquiler empieza en menos de 30 minutos. La montura siempre se aparca.",
 			whole_night: "Toda la noche",
 			guidelines_about: "Los inquilinos las leen y aceptan antes de reservar.",
 			guidelines_formatted: "Tus normas tienen formato, como negritas o enlaces. Si las cambias aquí, solo se conservan el texto y las listas simples.",

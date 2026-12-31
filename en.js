@@ -1106,6 +1106,8 @@ const en = {
 			most_days: "Most days in a booking",
 			any_days: "Any",
 			fewest_hours: "Fewest hours on each day",
+			auto_shutdown: "Auto-shutdown after a rental",
+			auto_shutdown_about: "When a rental ends, your rig runs the shutdown steps set in its schedule, such as closing the roof. Not when the next rental starts within 30 minutes. The mount always parks.",
 			whole_night: "Whole night",
 			guidelines_about: "Renters read and accept these before they book.",
 			guidelines_formatted: "Your guidelines have formatting such as bold text or links. If you change them here, only the text and simple lists are kept.",

@@ -1111,6 +1111,8 @@ const it = {
 			most_days: "Massimo di giorni per prenotazione",
 			any_days: "Libero",
 			fewest_hours: "Minimo di ore per giorno",
+			auto_shutdown: "Spegnimento automatico dopo un noleggio",
+			auto_shutdown_about: "Quando finisce un noleggio, il tuo setup esegue i passaggi di spegnimento del suo programma, come chiudere il tetto. Non lo fa se il noleggio successivo inizia entro 30 minuti. La montatura si parcheggia sempre.",
 			whole_night: "Notte intera",
 			guidelines_about: "I noleggiatori le leggono e le accettano prima di prenotare.",
 			guidelines_formatted: "Le tue linee guida hanno una formattazione, come grassetto o link. Se le modifichi qui, restano solo il testo e gli elenchi semplici.",

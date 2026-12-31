@@ -1109,6 +1109,8 @@ const de = {
 			most_days: "Höchstzahl der Tage pro Buchung",
 			any_days: "Beliebig",
 			fewest_hours: "Mindeststunden pro Tag",
+			auto_shutdown: "Nach einer Vermietung automatisch herunterfahren",
+			auto_shutdown_about: "Wenn eine Vermietung endet, führt dein Rig die Abschaltschritte aus seinem Zeitplan aus, zum Beispiel das Schließen des Dachs. Nicht, wenn die nächste Vermietung innerhalb von 30 Minuten beginnt. Die Montierung parkt immer.",
 			whole_night: "Ganze Nacht",
 			guidelines_about: "Mieter lesen und akzeptieren sie, bevor sie buchen.",
 			guidelines_formatted: "Deine Richtlinien enthalten Formatierungen wie fetten Text oder Links. Wenn du sie hier änderst, bleiben nur Text und einfache Listen erhalten.",

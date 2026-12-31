@@ -1076,6 +1076,8 @@
 			most_days: "每次预订的最多天数",
 			any_days: "不限",
 			fewest_hours: "每天的最少小时数",
+			auto_shutdown: "租用结束后自动关闭",
+			auto_shutdown_about: "租用结束后，您的设备会执行其计划中设置的关闭步骤，例如关闭屋顶。如果下一次租用在30分钟内开始，则不会执行。赤道仪始终会归位停放。",
 			whole_night: "整夜",
 			guidelines_about: "租用者在预订前会阅读并同意这些内容。",
 			guidelines_formatted: "您的指南包含粗体或链接等格式。如果在此修改，只会保留文字和简单列表。",
