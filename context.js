@@ -2574,6 +2574,40 @@ const context = {
 		"Message when the server could not store the backup sent to the cloud.",
 	"notifications.upload_successful":
 		"Message when the backup was stored in the cloud.",
+	"stella.action_failed":
+		"Stella could not do what was asked. Shown and SPOKEN aloud. Stella is a ship's computer with dry humour: this nods to HAL 9000 (\"I'm afraid I can't do that\"). Use the line as known from the film in your language if it has one. Keep the advice clear.",
+	"stella.ekos_offline":
+		"Stella's reply, shown and SPOKEN, when a command needs Ekos and it is not running. \"The bridge\" is a starship's bridge, a light joke: replace it if it does not work in your language.",
+	"stella.camera_busy":
+		"Stella's reply, shown and SPOKEN, when a preview is asked for while the camera is already capturing.",
+	"stella.no_profile":
+		"Stella's reply, shown and SPOKEN, when Ekos should start but no equipment profile is selected. The ship is a light joke.",
+	"stella.no_dome":
+		"Stella's reply, shown and SPOKEN, when the equipment has no observatory dome. \"Cloaked\" is the invisible ship of science fiction.",
+	"stella.no_cap":
+		"Stella's reply, shown and SPOKEN, when the equipment has no motorized dust cap.",
+	"stella.dome_cannot_move":
+		"Stella's reply, shown and SPOKEN, when the dome cannot be turned as asked: it does not support it, or no angle was understood.",
+	"stella.no_shutter":
+		"Stella's reply, shown and SPOKEN, when the dome has no shutter to open or close. The pod bay doors are from the film 2001: A Space Odyssey: use the words known from the film in your language if it has them.",
+	"stella.stream_failed":
+		"Stella's reply, shown and SPOKEN, when the live video of a planet did not start.",
+	"stella.go_solve_action":
+		"Stella's reply, shown and SPOKEN, when the telescope already points at the target and only a plate solve is started.",
+	"stella.already_there":
+		"Stella's reply, shown and SPOKEN, when asked to go to the target the telescope already points at. Nothing moves.",
+	"stella.already_done":
+		"Stella's reply, shown and SPOKEN, when there was nothing to do: the Scheduler already runs, or there are no jobs to delete.",
+	"stella.navigating":
+		"Stella's reply, shown and SPOKEN, when she opens a page of the app. \"Course laid in\" is what a starship's helm says.",
+	"stella.done_engage":
+		"One of three replies, picked at random, shown and SPOKEN when something was started (a slew, focusing, guiding ...). \"Engage!\" is Captain Picard's order: use the word of the dubbed Star Trek if there is one.",
+	"stella.done_aye":
+		"One of three replies, picked at random, shown and SPOKEN when a command was sent to the equipment. A crew member answering an order. Do not assume the user's gender.",
+	"stella.done_stars":
+		"One of three replies, picked at random, shown and SPOKEN when a command was sent to the equipment.",
+	"stella.all_stop":
+		"Stella's reply, shown and SPOKEN, when she was told to stop the mount at once. Calm and short, no joke beyond the ship's \"All stop\".",
 };
 
 export default context;
