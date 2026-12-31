@@ -1099,7 +1099,7 @@ const fr = {
 		run: "Exécution",
 		Aborted: "Avorté",
 		"Calibration error": "Erreur d'étalonnage",
-		Capturing: "Capturer",
+		Capturing: "Capture",
 		Streaming: "Streaming",
 		"In Progress": "En cours",
 		"Setting Temperature": "Réglage de la température",
